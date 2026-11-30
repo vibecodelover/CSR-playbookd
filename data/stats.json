@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-30",
  "note": "Official figures: MCA National CSR Portal / Parliament replies. Latest year marked 'analyst' is from reports built on MCA filings and is replaced when MCA publishes official numbers.",
  "trend": [
   {
@@ -68,8 +68,9 @@
    "fy": "FY25",
    "value": 40794,
    "analyst": true,
-   "src": "Sattva State of CSR 2026 (MCA filings)",
-   "url": "https://www.outlookbusiness.com/spotlight/pr-wire/indias-csr-spending-reaches-rs-40794-crore-in-fy25-funding-remains-unevenly-distributed-against-need-sattva-consulting-report"
+   "src": "IICA India CSR Factbook 2024-25 (MCA portal data, 29,544 companies); Sattva State of CSR 2026",
+   "url": "https://iica.nic.in/images/Report-2026/IICA_CSR_Factbook_2024%E2%80%932025.pdf",
+   "companies": 29544
   }
  ],
  "sectorYears": [
@@ -706,11 +707,11 @@
    "sdg": 4
   },
   {
-   "big": "193",
-   "t": "Districts that receive three-quarters of all CSR",
-   "s": "Only 3 of 54 high-poverty districts are among the top recipients.",
-   "src": "Sattva via Newslaundry",
-   "url": "https://www.newslaundry.com/2025/12/22/how-indias-rs-34000-crore-csr-spending-is-distributed",
+   "big": "7.4%",
+   "t": "Of district-level CSR reaching Aspirational Districts",
+   "s": "The 112 Aspirational Districts got ₹2,739 crore in FY25, while Maharashtra alone took 21%.",
+   "src": "IICA, India CSR Factbook 2024-25",
+   "url": "https://iica.nic.in/images/Report-2026/IICA_CSR_Factbook_2024%E2%80%932025.pdf",
    "sdg": 10
   },
   {
@@ -775,9 +776,9 @@
    {
     "big": "₹40,794 cr",
     "t": "Mandatory CSR spend",
-    "s": "Record year; up 17% on FY24",
-    "src": "Sattva, State of CSR 2026",
-    "url": "https://www.outlookbusiness.com/spotlight/pr-wire/indias-csr-spending-reaches-rs-40794-crore-in-fy25-funding-remains-unevenly-distributed-against-need-sattva-consulting-report",
+    "s": "Record year; up 16.9% on FY24; 29,544 companies filed",
+    "src": "IICA India CSR Factbook 2024-25 (MCA portal)",
+    "url": "https://iica.nic.in/images/Report-2026/IICA_CSR_Factbook_2024%E2%80%932025.pdf",
     "sdg": 16
    },
    {
@@ -974,6 +975,59 @@
     [
      "2024 first edition (PDF)",
      "https://give.do/givegrants/wp-content/uploads/2024/04/dus-spoke-India-Inc_Report.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "iica-factbook",
+   "name": "India CSR Factbook 2024-25",
+   "sub": "First annual factbook on company-wise CSR disclosures",
+   "org": "Indian Institute of Corporate Affairs (IICA), Ministry of Corporate Affairs",
+   "date": "2026-10",
+   "sdg": 17,
+   "url": "https://iica.nic.in/images/Report-2026/IICA_CSR_Factbook_2024%E2%80%932025.pdf",
+   "sample": "Company-wise CSR disclosures on the MCA National CSR Portal for FY 2024-25 (29,544 companies, about 1.24 lakh project rows), extracted 20 Sep 2026; filings not audited",
+   "stats": [
+    [
+     "₹40,794 cr",
+     "CSR disclosed in FY 2024-25 — up 16.9% on FY24 and the highest since 2014"
+    ],
+    [
+     "29,544",
+     "Companies that filed CSR disclosures; average spend about ₹1.68 crore each"
+    ],
+    [
+     "54.9%",
+     "Share of spend going to education (₹13,877 cr) and health care (₹8,531 cr)"
+    ],
+    [
+     "42.4%",
+     "Share of spend from 93 companies that each spent ₹50 crore or more"
+    ],
+    [
+     "21.2%",
+     "Maharashtra's share (₹8,631 cr); the top five states take 54.1%"
+    ],
+    [
+     "7.4%",
+     "Share of district-attributed CSR reaching the 112 Aspirational Districts (₹2,739 cr)"
+    ]
+   ],
+   "take": [
+    "The eight North-Eastern states received ₹855 crore (2.1%), and Assam alone accounts for 71% of that.",
+    "295 PSUs spent ₹5,957 crore (14.6%), averaging about ₹20 crore each against roughly ₹1.5 crore for other companies.",
+    "Contributions to government funds such as PMNRF and Swachh Bharat Kosh fell to ₹943 crore, just 2.3% of spend.",
+    "Environmental sustainability is now the third-largest theme at ₹3,397 crore, ahead of livelihoods and rural development."
+   ],
+   "act": "Benchmark your state and district footprint against these MCA-portal figures and look beyond the top five states — Aspirational Districts and the North-East remain under-served.",
+   "src": [
+    [
+     "IICA, India CSR Factbook 2024-25 (PDF)",
+     "https://iica.nic.in/images/Report-2026/IICA_CSR_Factbook_2024%E2%80%932025.pdf"
+    ],
+    [
+     "National CSR Portal (MCA)",
+     "https://www.csr.gov.in"
     ]
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
   {
@@ -21,6 +21,15 @@
    "url": "https://taxguru.in/income-tax/rs-31-68-crore-csr-donations-eligible-section-80g-axis-bank-wins-section-263-appeal.html"
   },
   {
+   "date": "2026-11-25",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Bangalore: CSR spend bar in Section 37(1) does not block Section 80G (Infinera India, AY 2020-21)",
+   "summary": "Tribunal quashed a PCIT Section 263 revision that called the AO's ₹46 lakh Section 80G allowance on CSR donations erroneous, holding the business-expense bar on CSR does not by itself deny 80G when its conditions are met.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/section-37-1-csr-restriction-not-bar-section-80g-deduction-itat-bangalore.html"
+  },
+  {
    "date": "2026-11-23",
    "type": "Enforcement",
    "status": "Order",
@@ -28,6 +37,15 @@
    "summary": "A special PMLA court in Mumbai allowed the ED to arrest Juhu resident Dharmendra Singh, who allegedly posed as a doctor and ran trusts that drew CSR money from about 40 PSUs, public sector banks and private firms and routed it through linked entities. Probe continues; a reminder to verify implementing agencies before releasing CSR funds.",
    "source": "Free Press Journal",
    "url": "https://www.freepressjournal.in/mumbai/csr-fund-fraud-case-ed-gets-court-nod-to-arrest-juhu-resident-who-allegedly-posed-as-doctor-in-200-crore-money-laundering-probe"
+  },
+  {
+   "date": "2026-11-23",
+   "type": "Rule",
+   "status": "Draft",
+   "title": "Draft CSR Rules set out exit and cancellation process for implementing agencies (CSR-1)",
+   "summary": "Analysis of the 11 Nov draft: voluntary de-registration needs a CA utilisation certificate, transfer of unspent funds and an affidavit; cancellation (fraud, diversion, insolvency, etc.) needs a 30-day show-cause notice and brings a fund freeze and 3-year bar; changed particulars must be filed in CSR-1 within 30 days with professional certification. Comments due 11 Dec 2026. Draft only.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/company-law/mca-draft-csr-amendment-rules-2026-key-csr-1-impact-assessment-schedule-vii.html"
   },
   {
    "date": "2026-11-19",

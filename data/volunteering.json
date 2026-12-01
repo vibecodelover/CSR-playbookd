@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-12-01",
  "bench": [
   {
    "big": "25%",
@@ -444,6 +444,62 @@
   }
  ],
  "cases": [
+  {
+   "co": "Oracle India — Oracle Volunteers",
+   "reg": "India",
+   "model": "Year-round employee-led virtual and in-person projects with nonprofits and public institutions, organised around global focus seasons: environment (Mar–Apr), education (Aug–Sep), community and health (Nov–Dec)",
+   "sdg": 3,
+   "stats": [
+    [
+     "17,047",
+     "Oracle Volunteers in India in FY25, giving 54,275 hours"
+    ],
+    [
+     "452",
+     "projects completed with 128 nonprofits"
+    ],
+    [
+     "1,500+",
+     "units of blood donated at office camps; 4,000+ trees planted"
+    ]
+   ],
+   "why": "Fixed thematic seasons give employees a predictable calendar while letting them lead projects locally, which keeps both reach and project count high.",
+   "src": [
+    [
+     "Oracle India — Volunteering",
+     "https://www.oracle.com/in/social-impact/volunteering/"
+    ]
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "co": "IDFC FIRST Bank — Lend-a-Shoulder",
+   "reg": "India",
+   "model": "Bank-wide employee volunteering programme spanning education, healthcare, skilling and environment initiatives, disclosed as a BRSR leadership indicator",
+   "sdg": 4,
+   "stats": [
+    [
+     "15,558",
+     "employees volunteered in FY 2025-26"
+    ],
+    [
+     "21,575",
+     "volunteering hours"
+    ],
+    [
+     "1.28 lakh+",
+     "people reported as positively impacted"
+    ]
+   ],
+   "why": "A single named programme reported in the BRSR gives a large branch-based workforce one clear way to take part and makes participation auditable year on year.",
+   "src": [
+    [
+     "IDFC FIRST Bank BRSR FY 2025-26",
+     "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/annual-report/Business-Responsibility-and-Sustainability-Report-FY-2025-2026.pdf"
+    ]
+   ],
+   "added": "2026-12-01"
+  },
   {
    "co": "HCLTech — Power of One",
    "reg": "India",

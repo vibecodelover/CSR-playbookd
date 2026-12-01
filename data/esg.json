@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-12-01",
  "note": "Monthly refresh: status lines, new frameworks or rule changes.",
  "frameworks": [
   {
@@ -269,8 +269,8 @@
    "reg": "EU",
    "man": "Mandatory",
    "d": "EU sustainability reporting with double materiality under ESRS.",
-   "status": "Scope now >1,000 employees and >€450m turnover; non-EU groups with €450m EU turnover; simplified ESRS delegated act adopted 3 Jul 2026, applies from FY2027 (FY2026 early use allowed).",
-   "url": "https://dcycle.io/blog/csrd-omnibus-approved-2026"
+   "status": "Scope now >1,000 employees and >€450m turnover; non-EU groups with €450m EU turnover; revised ESRS (Reg. 2026/1563) in the Official Journal 21 Sep 2026, in force 10 Nov 2026, mandatory for years from 1 Jan 2027 (FY2026 may use old ESRS, reliefs or revised set); voluntary standard for out-of-scope firms.",
+   "url": "https://sustainablefutures.linklaters.com/post/102o1ou/eu-csrd-revised-esrs-and-voluntary-reporting-standard-are-published-in-the-offic"
   },
   {
    "n": "EU CSDDD",
@@ -313,9 +313,9 @@
    "cat": "Regulation",
    "reg": "UK",
    "man": "Voluntary",
-   "d": "UK-endorsed versions of IFRS S1 and S2.",
-   "status": "Published 25 Feb 2026; FCA consulting on listing-rule use.",
-   "url": "https://www.frc.org.uk/docs/9191/html/"
+   "d": "UK-endorsed versions of IFRS S1 and S2; FCA rules apply them to listed issuers on a comply-or-explain basis.",
+   "status": "Published 25 Feb 2026; FCA PS26/19 (30 Sep 2026) requires listed issuers to report against UK SRS or explain for periods from 1 Jan 2027 (first reports 2028), with one-year Scope 3 and two-year S1 reliefs.",
+   "url": "https://www.fca.org.uk/publications/policy-statements/ps26-19-aligning-listed-issuers-sustainability-disclosures-international-standards"
   },
   {
    "n": "US SEC climate rule",

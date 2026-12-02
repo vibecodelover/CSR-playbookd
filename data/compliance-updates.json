@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-01",
+   "type": "Enforcement",
+   "status": "Drive",
+   "title": "ED moves Bombay High Court for custody in ₹200 crore CSR diversion case",
+   "summary": "After a special PMLA court refused custody (it noted his statements were already recorded in October), the Enforcement Directorate has asked the Bombay High Court for custodial questioning of the alleged fake doctor accused of routing PSU and private CSR money through his trusts. ED wants to trace vendors, intermediaries, inflated bills and cash returned on commission. Allegations only; no ruling yet.",
+   "source": "Medical Dialogues",
+   "url": "https://medicaldialogues.in/news/health/doctors/rs-200-crore-csr-money-laundering-case-ed-moves-bombay-hc-over-custody-of-alleged-fake-doctor-184323"
+  },
   {
    "date": "2026-11-25",
    "type": "Enforcement",

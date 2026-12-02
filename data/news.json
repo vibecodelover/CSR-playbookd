@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-01",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "EU agrees to extend CBAM carbon border tax to 417 downstream products",
+   "summary": "A provisional deal between EU lawmakers and member states widens the Carbon Border Adjustment Mechanism well beyond the Commission's 180-product proposal, more than doubling covered imports to about €265 billion a year. The new products would be covered from 2028, pending formal adoption — relevant for Indian steel and aluminium exporters.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products/"
+  },
+  {
+   "date": "2026-12-01",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Net-Zero Asset Owner Alliance keeps its pledge but drops the explicit 2050 portfolio requirement",
+   "summary": "The 85-member, $10.5 trillion alliance adopted governance reforms, including an observer status giving asset owners three years to become full signatories. Its new commitment statement retains net zero as a goal while removing the explicit 2050 portfolio target, as other climate alliances have disbanded or scaled back.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/10-5-trillion-asset-owner-alliance-retains-net-zero-portfolio-commitment/"
+  },
+  {
+   "date": "2026-12-01",
+   "tag": "CSR",
+   "region": "India",
+   "title": "MakeMyTrip Foundation and Varanasi Smart City sign up for the 'Nirmal Kashi' sanitation project",
+   "summary": "Under an MoU, the foundation will design and install 15 biodigester public toilet blocks at the ghats and 500 large stainless-steel dustbins, while Varanasi Smart City Limited takes over cleaning, maintenance and waste collection — a split that builds in post-handover upkeep.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/makemytrip-foundation-varanasi-smart-city-partner-to-strengthen-waste-management-and-sanitation"
+  },
+  {
+   "date": "2026-12-01",
+   "tag": "Event",
+   "region": "India",
+   "title": "Vedanta Pink City Half Marathon draws 15,500 runners and a 2-million-meal pledge",
+   "summary": "The 11th edition in Jaipur on 29 November tied each kilometre run to a meal under the Anil Agarwal Foundation's Run for Zero Hunger campaign. The report notes that credible impact reporting will depend on disclosing how the pledged meals are actually delivered.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/vedanta-pink-city-half-marathon-2-million-meals-jaipur/"
+  },
+  {
+   "date": "2026-12-01",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Goa's Mandrem and Galgibaga beaches win Blue Flag certification for 2026-27",
+   "summary": "The international jury and the Foundation for Environmental Education confirmed the awards after Goa's tourism department met water-quality conditions. Galgibaga is a nesting site for Olive Ridley turtles, making ongoing coastal management a natural fit for CSR and community partnerships.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/goa-s-mandrem-and-galgibaga-beaches-receive-international-blue-flag-awards-for-2026-27"
+  },
+  {
+   "date": "2026-12-01",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "IKEA's parent invests in RetourMat to build Denmark's first large mattress recycling plant",
+   "summary": "Ingka Investments backs Europe's largest mattress recycler to open a facility near Copenhagen able to process up to 250,000 mattresses a year, against roughly 650,000 discarded annually in Denmark. It forms part of Ingka's €1 billion recycling investment plan.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/ikea-invests-in-mattress-recycling-platform-retourmat/"
+  },
   {
    "date": "2026-11-30",
    "tag": "ESG",
@@ -667,42 +721,6 @@
    "summary": "Median community investment rose, driven by top givers; 42% of companies expect 2026 budgets to fall.",
    "source": "CECP via 3BL",
    "url": "https://www.3blmedia.com/news/cecps-giving-numbersr-2026-edition-finds-corporate-giving-holding-steady-despite-most"
-  },
-  {
-   "date": "2026-10-07",
-   "tag": "CSR",
-   "region": "India",
-   "title": "ED uncovers ₹200 crore CSR racket routed through healthcare trusts",
-   "summary": "About 40 PSUs and public sector banks donated to trusts allegedly used to turn CSR money into cash.",
-   "source": "Business Today",
-   "url": "https://www.businesstoday.in/india/story/rs-200-crore-40-psus-ed-uncovers-csr-racket-funds-routed-through-trusts-promoted-by-class-xii-dropout-560077-2026-10-07"
-  },
-  {
-   "date": "2026-10",
-   "tag": "CSR",
-   "region": "India",
-   "title": "IICA's first India CSR Factbook puts FY 2024-25 CSR at ₹40,794 crore from 29,544 companies",
-   "summary": "The MCA institute's factbook, built on National CSR Portal filings, finds education and health take 55% of spend, the top five states 54%, and Aspirational Districts 7.4%.",
-   "source": "IICA",
-   "url": "https://iica.nic.in/images/Report-2026/IICA_CSR_Factbook_2024%E2%80%932025.pdf"
-  },
-  {
-   "date": "2026-08-20",
-   "tag": "CSR",
-   "region": "Global",
-   "title": "Corporate foundations are managing more money without more staff (CECP)",
-   "summary": "Median transfer from a company to its foundation reached $10 million in 2025.",
-   "source": "CECP via 3BL",
-   "url": "https://www.3blmedia.com/news/new-cecp-research-corporate-foundations-are-managing-more-money-without-more-staff"
-  },
-  {
-   "date": "2026-07-18",
-   "tag": "CSR",
-   "region": "India",
-   "title": "India's CSR spend hits a record ₹40,794 crore in FY 2024-25",
-   "summary": "Up 17% year on year; education took the largest share and Maharashtra the largest state allocation.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/?p=193955"
   }
  ]
 }

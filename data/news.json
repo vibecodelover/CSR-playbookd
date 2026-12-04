@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-03",
+   "tag": "ESG",
+   "region": "India",
+   "title": "10,000 hotel keys across 65 projects now registered under IGBC's green hotels rating",
+   "summary": "A Ministry of Tourism official urged developers to build sustainability in at the planning stage as branded hotel supply is projected to grow from about 1.6 lakh to 5 lakh keys; industry voices pointed to operating-cost savings and the need for measurable standards.",
+   "source": "ESG News",
+   "url": "https://www.esgnews.earth/latest-news/10000-hotel-keys-adopt-green-ratings/23409.html"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "US SEC says investment advisers can agree with clients not to vote proxies",
+   "summary": "New guidance supplementing the 2019 fiduciary-duty framework lets advisers decline proxy-voting authority or adopt limited, mirror or pass-through voting, the latest in a series of SEC moves on proxy advisers and shareholder proposals.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/sec-says-investment-advisers-not-required-to-vote-proxies-if-clients-agree/"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "EcoVadis and Accenture launch a framework to put a return figure on sustainable procurement",
+   "summary": "Pilots with more than 10 global companies in seven industries modelled net value of roughly $287,000 to $3 million and estimated ROI of 162% to 874%, combining supplier data with Accenture benchmarks.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/ecovadis-launched-new-framework-to-calculate-roi-of-sustainable-procurement/"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "HSBC opens a $1 billion transition credit facility for clean power and EV firms in Mexico",
+   "summary": "The Plan México Sustainability & Transition Credit Facility targets clean generation and transport electrification; HSBC says it mobilised a record $102 billion in sustainable finance in 2025.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies/"
+  },
+  {
+   "date": "2026-12-02",
+   "tag": "CSR",
+   "region": "India",
+   "title": "ICICI Foundation commits ₹500 crore to IISc for cancer care and research",
+   "summary": "Under an MoU signed in Bengaluru, the grant funds about 70,000 sq ft at IISc's upcoming hospital, including an advanced oncology research centre, an oncology ward, nuclear medicine and equipment such as an MR-Linac, PET-CT and SPECT-CT, plus digital links between patient records and research.",
+   "source": "The Pioneer",
+   "url": "https://dailypioneer.com/india/icici-foundation-commits-rs-500-cr-to-iisc-for-cancer-care-research"
+  },
+  {
+   "date": "2026-12-02",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "EFRAG weighs a global-by-default approach in CSRD standards for non-EU companies",
+   "summary": "The EFRAG board asked its technical group to replace the draft 'mixed approach' with a legal-entity model where entities not materially contributing to the EU market could be excluded only with evidence; final advice to the Commission is due in January 2027.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies/"
+  },
+  {
+   "date": "2026-12-02",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "EIB launches ClimateSET, a free physical climate-risk screening tool for investors",
+   "summary": "Built with ECMWF on Copernicus data, the tool screens up to ten locations for four hazard categories under two climate scenarios; the EIB pitches it alongside its plan for at least €30 billion of adaptation finance by 2030.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/eib-launches-free-physical-climate-risk-assessment-solution-for-investors/"
+  },
   {
    "date": "2026-12-02",
    "tag": "CSR",
@@ -46,6 +109,15 @@
    "summary": "A new government primary school building in Surajpur serves 300+ pupils, two courts in Anupshahr target 4,000+ girls, and 16 CCTV cameras cover about 50,000 residents.",
    "source": "The CSR Universe",
    "url": "https://thecsruniverse.com/articles/india-yamaha-motor-strengthens-education-and-community-infrastructure-in-uttar-pradesh"
+  },
+  {
+   "date": "2026-12-01",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Global CCS Institute report flags India's ₹20,000 crore five-year carbon-capture outlay",
+   "summary": "India's commitment covers five hard-to-abate sectors, yet the country still has no commercial-scale CCS plant on the global roster, which grew 13% to 832 projects with 113 operating facilities capturing 68 Mtpa.",
+   "source": "ESG News",
+   "url": "https://www.esgnews.earth/latest-news/india-bets-%E2%82%B920000-crore-on-carbon/23350.html"
   },
   {
    "date": "2026-12-01",
@@ -649,78 +721,6 @@
    "summary": "Development finance institutions pool efforts on climate capital for emerging economies, a group that includes India.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/bii-norfund-findev-canada-partner-to-mobilize-10-billion-in-climate-finance-to-emerging-markets/"
-  },
-  {
-   "date": "2026-11-15",
-   "tag": "Event",
-   "region": "India",
-   "title": "16th India CSR Summit & Awards set for New Delhi on 21 November",
-   "summary": "The summit's theme is future-ready CSR; useful for networking and award benchmarking.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/"
-  },
-  {
-   "date": "2026-11-15",
-   "tag": "ESG",
-   "region": "India",
-   "title": "K Raheja Corp earns a 4-star GRESB rating for 2026",
-   "summary": "Real-estate developer's benchmark result, reported alongside other Indian corporate sustainability updates.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/"
-  },
-  {
-   "date": "2026-11-15",
-   "tag": "ESG",
-   "region": "India",
-   "title": "SAMHI Hotels publishes its first sustainability report",
-   "summary": "A first-time reporter in hospitality — a sign that ESG reporting is spreading beyond the BRSR-mandated top 1,000.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/"
-  },
-  {
-   "date": "2026-11-14",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Feeding India's 'Unboxing Joy' drive reaches 1.1 lakh children",
-   "summary": "The campaign delivered play and learning gift boxes to children across the country.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/feeding-india-unboxing-joy-children-gifts-play-learning/"
-  },
-  {
-   "date": "2026-11-13",
-   "tag": "CSR",
-   "region": "India",
-   "title": "National CSR Conclave on skills, education and the future workforce — Mumbai, 24 November",
-   "summary": "The programme will cover new CSR regulations and Social Stock Exchange (ZCZP) instruments.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/national-csr-conclave-skills-education-future-workforce/"
-  },
-  {
-   "date": "2026-11-13",
-   "tag": "Event",
-   "region": "India",
-   "title": "48th Jamnalal Bajaj Awards to honour Gandhian social workers",
-   "summary": "Annual awards recognise selfless service and social impact.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/48th-jamnalal-bajaj-awards-gandhian-warriors/"
-  },
-  {
-   "date": "2026-11-09",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "COP31 runs 9–20 November in Antalya, Türkiye",
-   "summary": "Climate negotiations under the Turkish presidency, with Australia leading negotiations.",
-   "source": "Uniqus — Sustainability & Climate Pulse",
-   "url": "https://uniqus.com/sustainability-climate-pulse-november-2026/"
-  },
-  {
-   "date": "2026-11-09",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Muthoot Finance commits ₹1 crore to school sanitation, plus 11 community projects",
-   "summary": "Toilet units for government schools with a focus on girls' menstrual hygiene; launched for the late M. G. George Muthoot's birth anniversary.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/muthoot-finance-school-sanitation-initiative/"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -360,6 +360,15 @@
    "result": "Police case registered; investigation underway.",
    "url": "https://indiacsr.in/csr-scam-in-noida-spiritual-trust-defrauded-of-rs-1-10-cr-in-fake-csr-fund-deal/",
    "src": "India CSR"
+  },
+  {
+   "date": "2025-02-06",
+   "who": "Clairvoyant India Pvt Ltd — ROC Pune / RD Western Region (FY 2020-21)",
+   "type": "Unspent not transferred",
+   "what": "No CSR Committee was formed, and ₹8.93 lakh of FY 2020-21 CSR was neither spent nor moved to a Schedule VII fund by 30 Sep 2021; it was paid to PMNRF only in Sep 2022.",
+   "result": "ROC Pune (Apr 2024) levied ₹17.87 lakh under s.135(5) plus ₹2 lakh under s.135(1) on the company and ₹89,311 on each of three officers. On appeal the RD upheld the ₹17.87 lakh, cut the s.135(1) penalty and dropped the officer penalties because they joined after the default.",
+   "url": "https://taxguru.in/company-law/csr-penalty-waives-director-fines-reduces-company-penalty-procedural-errors.html",
+   "src": "TaxGuru"
   },
   {
    "date": "2025-01",

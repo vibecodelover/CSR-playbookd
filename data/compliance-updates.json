@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
   {
@@ -10,6 +10,24 @@
    "summary": "After a special PMLA court refused custody (it noted his statements were already recorded in October), the Enforcement Directorate has asked the Bombay High Court for custodial questioning of the alleged fake doctor accused of routing PSU and private CSR money through his trusts. ED wants to trace vendors, intermediaries, inflated bills and cash returned on commission. Allegations only; no ruling yet.",
    "source": "Medical Dialogues",
    "url": "https://medicaldialogues.in/news/health/doctors/rs-200-crore-csr-money-laundering-case-ed-moves-bombay-hc-over-custody-of-alleged-fake-doctor-184323"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Delhi upholds Section 80G claim on CSR-linked donations (Agilent Technologies, AY 2018-19)",
+   "summary": "Following the InterGlobe line of rulings, the tribunal allowed a ₹55.4 lakh Section 80G deduction on donations counted towards CSR and sent transfer-pricing figures back for recomputation.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/itat-delhi-section-80g-deduction-eligible-csr-donations-directs-transfer-pricing-recalculation.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Delhi deletes ₹95.8 lakh Section 80G disallowance on CSR donations (Triveni Turbine, AY 2018-19)",
+   "summary": "The tribunal held that eligible donations made to meet the CSR obligation can still be claimed under Section 80G; a separate R&D (Section 35(2AA)) claim was remanded to the AO.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/eligible-csr-donations-qualify-section-80g-deduction-itat-delhi.html"
   },
   {
    "date": "2026-11-25",
@@ -138,6 +156,15 @@
    "url": "https://taxguru.in/?p=1099101"
   },
   {
+   "date": "2026-10-30",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Mumbai dismisses Revenue appeals on Section 80G for CSR donations (Sunteck Realty, AY 2019-20 and 2020-21)",
+   "summary": "The CSR spending mandate was held not to bar Section 80G on donations to qualifying institutions; the deduction allowed at the appeal stage was upheld for both years.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/csr-obligation-not-bar-section-80g-deduction-eligible-donations-itat-mumbai.html"
+  },
+  {
    "date": "2026-10-27",
    "type": "Enforcement",
    "status": "Order",
@@ -181,6 +208,15 @@
    "summary": "Delegated Regulations (EU) 2026/1563 (simplified ESRS, in force 10 Nov 2026, mandatory for financial years from 1 Jan 2027) and 2026/1560 (voluntary standard for out-of-scope companies) complete Omnibus I. Relevant to Indian groups with EU subsidiaries or EU customers asking for ESG data.",
    "source": "Linklaters",
    "url": "https://sustainablefutures.linklaters.com/post/102o1ou/eu-csrd-revised-esrs-and-voluntary-reporting-standard-are-published-in-the-offic"
+  },
+  {
+   "date": "2026-09-08",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Mumbai quashes Section 263 revision over 80G claim on CSR spend (Blue Dart Express, AY 2017-18)",
+   "summary": "The tribunal held that the Section 37(1) bar on deducting CSR as a business expense does not stop a Section 80G claim on eligible donations, and set aside the PCIT's revision order.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/csr-expenditure-eligible-section-80g-deduction-section-37-1-disallowance-itat-mumbai.html"
   },
   {
    "date": "2026-08-08",

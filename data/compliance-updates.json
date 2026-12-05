@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-03",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Parliament's special sitting ends without taking up the Corporate Laws (Amendment) Bill, 2026",
+   "summary": "Both Houses were adjourned sine die on 3 Dec 2026 after a 30 Nov–3 Dec sitting convened for the women's-reservation and delimitation bills. Reports of the sitting do not mention the Corporate Laws (Amendment) Bill, 2026 (JPC report tabled Aug 2026) or the Companies (Amendment) Bill, 2025, so the proposed CSR changes remain pending and are not law.",
+   "source": "India.com",
+   "url": "https://www.india.com/news/india/parliament-adjourned-sine-die-after-historic-special-sitting-convened-to-pass-women-quota-linked-bills-concludes-8550164/"
+  },
   {
    "date": "2026-12-01",
    "type": "Enforcement",
@@ -217,6 +226,24 @@
    "summary": "The tribunal held that the Section 37(1) bar on deducting CSR as a business expense does not stop a Section 80G claim on eligible donations, and set aside the PCIT's revision order.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/income-tax/csr-expenditure-eligible-section-80g-deduction-section-37-1-disallowance-itat-mumbai.html"
+  },
+  {
+   "date": "2026-08-27",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Delhi denies Section 80G deduction on CSR spend (Agilent Technologies, AY 2017-18)",
+   "summary": "An older Delhi bench order (pronounced Dec 2023, reported Aug 2026) refused the 80G claim on CSR expenditure and remanded a separate rental addition for verification. It runs against the later run of rulings allowing 80G on eligible CSR donations, so the point is not fully settled.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/itat-delhi-denies-section-80g-deduction-csr-remands-rental-addition-verification.html"
+  },
+  {
+   "date": "2026-08-15",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Mumbai deletes ₹66.5 lakh Section 80G disallowance on CSR donations (Standard Chartered Capital, AY 2020-21)",
+   "summary": "The Tribunal held that the CSR bar in Explanation 2 to Section 37(1) applies only to business expenditure and has no counterpart in Section 80G, so 50% of ₹1.33 crore given to 80G-approved bodies was allowed; interest issues were sent back to the AO.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/itat-mumbai-section-80g-deduction-csr-donations-remands-interest-issues.html"
   },
   {
    "date": "2026-08-08",

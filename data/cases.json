@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -386,6 +386,15 @@
    "what": "Failed to spend and transfer the CSR obligation within the statutory period.",
    "result": "₹1.02 crore on the company and ₹4 lakh on an officer.",
    "url": "https://taxguru.in/?p=923795",
+   "src": "TaxGuru"
+  },
+  {
+   "date": "2023-09-05",
+   "who": "Smith N Smith Chemicals Ltd — ROC Delhi & Haryana",
+   "type": "Late transfer",
+   "what": "FY 2020-21 CSR obligation of about ₹6.86 lakh was not spent or moved to a Schedule VII fund in time; the company paid PM CARES only in Feb 2023, roughly two years late, and admitted the default.",
+   "result": "₹13.73 lakh on the company (2× the amount) and ₹68,648 on each of four directors under Section 135(7).",
+   "url": "https://taxguru.in/company-law/csr-section-1355-violation-mca-imposes-rs-16-48-penalty.html",
    "src": "TaxGuru"
   },
   {

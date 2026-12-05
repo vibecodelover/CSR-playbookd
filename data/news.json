@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-04",
+   "tag": "ESG",
+   "region": "India",
+   "title": "India drops planned green hydrogen quota for oil refineries, opts for voluntary uptake",
+   "summary": "The government has shelved a proposed 10% green hydrogen mandate for refineries, saying it would have added about 24 paise a litre to petrol and diesel. Refiners use roughly 2 million tonnes of grey hydrogen a year; the ISTS transmission-charge waiver for green hydrogen stays until 2030.",
+   "source": "ESG News Earth",
+   "url": "https://www.esgnews.earth/latest-news/india-scraps-refinery-green-hydrogen-mandate/23444.html"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Steelmakers and buyers meet to build demand for green steel under CII–WWF coalition",
+   "summary": "At a demand-side meeting of the India Green Steel Coalition, L&T Construction said it aims to lift green steel to 25% of purchases by July 2027 from about 14% in FY26. Scrap supply, pricing and quality were key concerns; the coalition will form a Green Steel Demand Group for a sector producing about 12% of India's emissions.",
+   "source": "ESG News Earth",
+   "url": "https://www.esgnews.earth/latest-news/industry-rallies-to-accelerate-green-steel/23413.html"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Olam Agri commissions $75 million ethanol and sugar complex in Kolhapur",
+   "summary": "Olam Agri's first Indian biofuel plant at Rajgoli, Maharashtra, pairs a distillery of up to 90 million litres a year with an expanded 6,500-tonne-a-day sugar mill. The company says it links about 25,000 cane farmers and supports some 456 direct jobs.",
+   "source": "ESG News Earth",
+   "url": "https://www.esgnews.earth/latest-news/olam-agri-opens-first-indian-biofuel-plant/23440.html"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "ESG",
+   "region": "India",
+   "title": "A.P. Moller Capital launches India-focused clean energy infrastructure platform targeting 5 GW",
+   "summary": "The Maersk-linked infrastructure investor has set up a dedicated platform to develop renewable energy assets in India, with a stated target of 5 GW of capacity.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/a-p-moller-launches-india-focused-clean-energy-platform-with-5gw-target/"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Axis Bank funds multi-year palliative care programme with Manipal Academy of Higher Education",
+   "summary": "Axis Bank and MAHE have announced a multi-year CSR grant to expand palliative care services and capacity in India.",
+   "source": "ThePrint (ANI)",
+   "url": "https://theprint.in/ani-press-releases/mahe-and-axis-bank-partner-to-advance-palliative-care-in-india-through-multi-year-csr-grant/3117392/"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Jindal Asha marks Disability Day in Anugola with awareness rally and sports meet prizes",
+   "summary": "Jindal Foundation's programme for children with disabilities observed 3 December with cultural performances, a rally across Jindal Township and awards from its fifth annual sports meet.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/jindal-asha-disability-day-anugola-inclusion/"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "CDP's 2026 A List grows 18% to 1,023 companies",
+   "summary": "CDP says 1,023 companies earned at least one A score this cycle, about 6% of those scored versus 4% in 2025. The 'Triple A' group with top marks on climate, water and forests rose by over 40% to 39; Asia-Pacific logged 466 climate A scores.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores/"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "EU brokers €120 million of carbon removal purchases from buyers including Deloitte and Salesforce",
+   "summary": "An EU-facilitated scheme has lined up roughly €120 million in investment commitments for carbon removal projects from corporate buyers such as Deloitte and Salesforce.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce/"
+  },
   {
    "date": "2026-12-03",
    "tag": "ESG",
@@ -649,78 +721,6 @@
    "summary": "The provisional Parliament–Council deal lets fossil-expanding companies sit in Transition funds only if 20% of capex goes to Taxonomy-aligned activities under a time-bound Paris-aligned plan. Rules apply two years after publication once formally endorsed.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/sfdr-2-0-eu-strikes-deal-on-new-sustainable-investment-product-categories/"
-  },
-  {
-   "date": "2026-11-20",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "TNFD urges the ISSB to turn nature-related disclosure into a mandatory standard by 2030",
-   "summary": "Following the ISSB's November board meeting, the TNFD called for a full nature-related reporting standard rather than guidance, setting 2030 as its target date.",
-   "source": "ESG Dive",
-   "url": "https://www.esgdive.com/news/issb-urged-to-make-its-nature-related-disclosure-a-standard/875352/"
-  },
-  {
-   "date": "2026-11-19",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "COP31 second week: carbon-market (Article 6.4) guidance and finance remain divisive",
-   "summary": "Earth Negotiations Bulletin reports a decision on least developed countries, but splits over Article 6.4 supervisory-body guidance, the mitigation work programme and adaptation/loss-and-damage finance.",
-   "source": "IISD ENB",
-   "url": "https://enb.iisd.org/sites/default/files/2026-11/enb12910e.pdf"
-  },
-  {
-   "date": "2026-11-18",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Sattva's 8th CSR report flags five areas where CSR misses India's biggest needs",
-   "summary": "Catalytic CSR finds funding skewed to cancer over heart disease, to classroom skilling over work exposure, and away from the most groundwater-stressed states; it urges data-led, riskier bets.",
-   "source": "TheCSRUniverse",
-   "url": "https://thecsruniverse.com/articles/sattva-report-identifies-five-gaps-in-india-s-csr-funding-priorities"
-  },
-  {
-   "date": "2026-11-18",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Omnicom Global Solutions and Prayoga back hands-on STEM learning in government schools",
-   "summary": "Interview with OGS's CFO on a CSR partnership with Prayoga focused on experiential science learning rather than rote memorisation.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/ogs-prayoga-experiential-stem-education-government-schools/"
-  },
-  {
-   "date": "2026-11-17",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "ISSB meets in Frankfurt on 18–19 November; agenda papers published",
-   "summary": "The International Sustainability Standards Board has released the agenda and supporting papers for its November board meeting.",
-   "source": "BDO IFRS News",
-   "url": "https://www.bdo.global/en-gb/news/ifrs-news/issb-publishes-agenda-and-papers-for-november-meeting"
-  },
-  {
-   "date": "2026-11-17",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Amazon to invest US$7 billion more in Indian renewables by 2030",
-   "summary": "Adds four wind and solar projects (934 MW) in Karnataka, MP and Rajasthan; India contracted capacity will pass 2 GW.",
-   "source": "TheCSRUniverse",
-   "url": "https://thecsruniverse.com/articles/amazon-plans-us-7-billion-renewable-energy-investment-in-india-by-2030"
-  },
-  {
-   "date": "2026-11-16",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "ECB to run 'deep dives' on how banks manage climate and nature risks",
-   "summary": "Supervisory scrutiny of climate and nature risk at euro-area banks is stepping up.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/ecb-to-launch-deep-dives-into-banks-management-of-climate-and-nature-risks/"
-  },
-  {
-   "date": "2026-11-16",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "BII, Norfund and FinDev Canada team up to mobilise $10 billion of climate finance for emerging markets",
-   "summary": "Development finance institutions pool efforts on climate capital for emerging economies, a group that includes India.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/bii-norfund-findev-canada-partner-to-mobilize-10-billion-in-climate-finance-to-emerging-markets/"
   }
  ]
 }

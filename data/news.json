@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-05",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Analysis: ₹40,794 crore CSR pot still bypasses India's neediest districts",
+   "summary": "Business Today notes CSR spend rose from about ₹10,066 crore in FY15 to ₹40,794 crore in FY25, yet the 112 aspirational districts receive under 9% of district-level funds and roughly 84% of projects last only a single year.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/indias-rs-40794-crore-csr-economy-is-corporate-money-reaching-the-people-who-need-it-most-571435-2026-12-05"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "EU clears €2.1 billion state aid scheme for synthetic sustainable aviation fuel",
+   "summary": "The European Commission approved a joint German, Luxembourg and Austrian scheme to support e-SAF production, allocating support through a double-sided auction to help airlines meet ReFuelEU blending obligations.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production/"
+  },
   {
    "date": "2026-12-04",
    "tag": "ESG",
@@ -59,6 +77,51 @@
   {
    "date": "2026-12-03",
    "tag": "ESG",
+   "region": "India",
+   "title": "Prayas flags gaps in draft trading rules for India's carbon credit certificates",
+   "summary": "Prayas (Energy Group) urged BEE and Grid Controller of India to tighten the October draft CCC trading procedures, citing undefined categories such as non-obligated purchasers and calling for mandatory public disclosure on the Indian Carbon Market portal.",
+   "source": "ESG News (esgnews.earth)",
+   "url": "https://www.esgnews.earth/latest-news/energy-think-tank-flags-gaps-in-carbon-market-rules/23404.html"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Axis Bank Foundation's disability livelihood drive has trained over 38,000 people",
+   "summary": "On Disability Day, Axis Bank and its foundation reported that Mission4Million had trained 38,156 persons with disabilities across 18 states/UTs with Enable India and Youth4Jobs, alongside inclusive-school projects and support for 76 Asian Para Games athletes.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/axis-bank-and-axis-bank-foundation-expand-disability-inclusion-through-livelihoods-education-and-sport"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Daimler India CV gives ₹1 crore in grants to five social-impact startups via IIM Calcutta",
+   "summary": "DICV awarded ₹20 lakh each to five ventures from its Social Impact Incubation Programme with IIM Calcutta Innovation Park; the cohort nearly doubled its workforce and reports cutting over 32,500 tonnes of CO2e.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/dicv-awards-1-crore-in-grants-to-five-social-impact-startups-through-iim-calcutta-innovation-park-programme"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Lupin keeps CDP 'A' scores for climate and water for a second year",
+   "summary": "The drugmaker retained CDP's top grade in both Climate Change and Water Security, up from B and C ratings in 2023, as CDP's 2026 A List expanded sharply.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/lupin-receives-cdp-s-highest-a-ratings-for-climate-change-and-water-security-for-second-consecutive-year"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "NatWest launches transition loans for hard-to-abate decarbonisation projects",
+   "summary": "The UK bank introduced labelled transition loans for larger corporates whose emission-cutting projects do not yet qualify for green financing, aimed at heavy-emitting sectors.",
+   "source": "ESG News",
+   "url": "https://esgnews.com/natwest-transition-loan-hard-to-abate-sectors/"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "ESG",
    "region": "Global",
    "title": "CDP's 2026 A List grows 18% to 1,023 companies",
    "summary": "CDP says 1,023 companies earned at least one A score this cycle, about 6% of those scored versus 4% in 2025. The 'Triple A' group with top marks on climate, water and forests rose by over 40% to 39; Asia-Pacific logged 466 climate A scores.",
@@ -109,6 +172,15 @@
    "summary": "The Plan México Sustainability & Transition Credit Facility targets clean generation and transport electrification; HSBC says it mobilised a record $102 billion in sustainable finance in 2025.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies/"
+  },
+  {
+   "date": "2026-12-02",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Lenskart Foundation study: 82% of rural Drishti beneficiaries had never had an eye test",
+   "summary": "An impact assessment of 1,500 beneficiaries in Rajasthan, Bihar, Jharkhand and UP found most had never been screened; the programme's 1,000-plus 'Drishti Didis' have screened over 10.6 lakh people in 940 villages and handed out 48,000 free spectacles.",
+   "source": "Tripura Star News",
+   "url": "https://www.tripurastarnews.com/8-in-10-rural-beneficiaries-had-never-had-an-eye-test-lenskart-foundations-drishti-report-highlights-vision-care-gap-in-rural-india/"
   },
   {
    "date": "2026-12-02",
@@ -649,78 +721,6 @@
    "summary": "The 'Averrhoa NBS' strategy aims to cut 85 million tonnes of carbon over 40 years through forest, mangrove and wetland restoration. IFC, EIB, Proparco and British International Investment are among new investors, with Société Générale as anchor.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/ardian-raises-over-250-million-for-nature-based-solutions-fund/"
-  },
-  {
-   "date": "2026-11-23",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "COP31 ends in Antalya without a cover decision — first such failure since Copenhagen",
-   "summary": "After the longest COP on record, the EU, UK and dozens of climate-vulnerable nations rejected the proposed 'Antalya pact', which omitted fossil fuels and dropped the $120bn adaptation-finance tripling target. Technical decisions on just transition, the adaptation goal, a climate finance work programme and Article 6 carbon markets were still adopted.",
-   "source": "Carbon Brief",
-   "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya"
-  },
-  {
-   "date": "2026-11-21",
-   "tag": "Event",
-   "region": "India",
-   "title": "Microsoft, Samhita-CGF and NITI Aayog convene on AI adoption among MSMEs",
-   "summary": "Microsoft India and Samhita-CGF, with NITI Aayog's Atal Innovation Mission, held a discussion on how small businesses can take up AI tools.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/microsoft-samhita-cgf-and-niti-aayog-discuss-ai-adoption-among-msmes"
-  },
-  {
-   "date": "2026-11-21",
-   "tag": "Event",
-   "region": "India",
-   "title": "Kolkata CSR 'unconference' looks at funding West Bengal's impact economy",
-   "summary": "Hosted by Techno India University's Atal Innovation Mission-backed incubator, the event covered Schedule VII opportunities and regulatory pathways, with an impact pitch session for social enterprises and non-profits; Dr Bhaskar Chatterjee gave the keynote.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/stronger-csr-partnerships-to-power-bengals-impact-economy/"
-  },
-  {
-   "date": "2026-11-21",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Muthoot Finance launches 'ASHA Shakti', honouring 239 ASHA workers in Ernakulam",
-   "summary": "The new CSR programme recognises senior community health workers in Kerala's Ernakulam district, with ₹30 lakh earmarked for its first phase.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/muthoot-finance-asha-shakti-asha-workers-ernakulam/"
-  },
-  {
-   "date": "2026-11-21",
-   "tag": "CSR",
-   "region": "India",
-   "title": "MCA floats a sweeping rewrite of the CSR Rules and Schedule VII; comments due 11 December",
-   "summary": "Draft would bar CSR spend on one-off events, government schemes and corpus funds, make impact assessment voluntary, tighten implementing-agency registration and replace Schedule VII with a 14-item list.",
-   "source": "TheCSRUniverse",
-   "url": "https://thecsruniverse.com/articles/csr-rules-overhaul-bars-csr-spend-on-one-off-events-govt-schemes-and-corpus-funds-comments-open-till-december-11"
-  },
-  {
-   "date": "2026-11-21",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Unspent CSR at BSE 200 firms climbs to a record ₹2,290 crore in FY26",
-   "summary": "Hurun data show excess spending fell to ₹1,107 crore, leaving a net shortfall of ₹1,183 crore — the widest in over a decade — on total CSR spend of ₹18,922 crore.",
-   "source": "TheCSRUniverse",
-   "url": "https://thecsruniverse.com/articles/unspent-csr-at-bse-200-companies-hits-record-2-290-crore-as-excess-spending-shrinks-hurun"
-  },
-  {
-   "date": "2026-11-21",
-   "tag": "CSR",
-   "region": "India",
-   "title": "EdelGive Hurun Philanthropy List 2026: ₹11,554 crore given in FY26, highly concentrated",
-   "summary": "219 donors gave 11% more than last year; 19 donors of ₹100 crore+ accounted for 68%. Healthcare giving rose 82% and environment 86%; Shiv Nadar and family top the list.",
-   "source": "TheCSRUniverse",
-   "url": "https://thecsruniverse.com/articles/india-s-philanthropy-crosses-11-500-crore-but-19-donors-account-for-68-of-giving"
-  },
-  {
-   "date": "2026-11-20",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "SFDR 2.0: EU lawmakers agree new Sustainable, Transition and ESG Basics fund categories",
-   "summary": "The provisional Parliament–Council deal lets fossil-expanding companies sit in Transition funds only if 20% of capex goes to Taxonomy-aligned activities under a time-bound Paris-aligned plan. Rules apply two years after publication once formally endorsed.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/sfdr-2-0-eu-strikes-deal-on-new-sustainable-investment-product-categories/"
   }
  ]
 }

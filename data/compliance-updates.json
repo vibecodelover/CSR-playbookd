@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
   {
@@ -318,6 +318,15 @@
    "url": "https://taxguru.in/?p=1058998"
   },
   {
+   "date": "2026-07-06",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Delhi upholds Section 80G deduction on CSR contributions (Ernst & Young Services)",
+   "summary": "The Delhi bench allowed Ernst & Young Services Pvt Ltd's Section 80G claim on donations counted towards its CSR obligation, adding to the run of tribunal rulings that the Section 37(1) CSR bar does not block 80G.",
+   "source": "Taxscan",
+   "url": "https://www.taxscan.in/top-stories/itat-upholds-income-tax-deduction-claimed-us-80g-by-ernst-young-for-csr-contributions-1448633"
+  },
+  {
    "date": "2026-06-30",
    "type": "Enforcement",
    "status": "Order",
@@ -379,6 +388,15 @@
    "summary": "CSR proposals: ₹10 crore profit trigger, 90 days (from 30) to fund the Unspent CSR Account, committee exemption raised to ₹1 crore.",
    "source": "AZB & Partners",
    "url": "https://www.azbpartners.com/bank/corporate-laws-amendment-bill-2026-introduced/"
+  },
+  {
+   "date": "2026-03-02",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Ahmedabad upholds ₹29 lakh Section 80G relief on CSR donation (Adani Logistics, AY 2020-21)",
+   "summary": "Dismissing the Revenue's appeal, the tribunal confirmed that a CSR donation to an eligible trust can still be deducted under Section 80G for AY 2020-21.",
+   "source": "Taxscan",
+   "url": "https://www.taxscan.in/top-stories/no-bar-on-deduction-us-80g-for-csr-donation-to-eligible-trust-itat-upholds-29-lakh-relief-to-adani-logistics-1443536"
   },
   {
    "date": "2026-02-24",

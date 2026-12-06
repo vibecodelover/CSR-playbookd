@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -36,6 +36,15 @@
    "result": "PMLA searches at 8 locations; cash, documents and devices seized; probe ongoing. Lesson: politically recommended partners still need due diligence. Nov 2026: after a special PMLA court allowed it, ED arrested the main accused (reported 25 Nov 2026). Dec 2026: a special court refused ED custody; ED has moved the Bombay High Court (reported 1 Dec 2026).",
    "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/63cd2884-4d87-4619-b05a-cd1f3183ad08_PR_CSR%20case_3.pdf",
    "src": "Enforcement Directorate"
+  },
+  {
+   "date": "2026-09-28",
+   "who": "Shri Bajrang Power and Ispat Ltd — ED Raipur (CGPSC case)",
+   "type": "Misuse of funds",
+   "what": "ED's PMLA complaint alleges ₹45 lakh (₹20 lakh + ₹25 lakh) was paid through the company's CSR channel to Gramin Vikas Samiti, an NGO allegedly controlled by former CGPSC chairman Taman Singh Sonwani.",
+   "result": "ED Raipur filed a prosecution complaint before the Special PMLA Court on 23 Sep 2026; allegations not yet adjudicated. Lesson: check who controls an implementing agency before routing CSR to it.",
+   "url": "https://indiacsr.in/cgpsc-case-ed-alleges-csr-route-shri-bajrang-power/",
+   "src": "India CSR"
   },
   {
    "date": "2026-08-11",
@@ -147,10 +156,10 @@
   },
   {
    "date": "2026-06-25",
-   "who": "Company — ROC Bilaspur",
+   "who": "R.K. Associates & Hoteliers Pvt Ltd — ROC Chhattisgarh (Bilaspur)",
    "type": "CSR-2 not filed",
    "what": "Form CSR-2 for FY 2020-21 filed only in 2026, before the show-cause notice.",
-   "result": "Penalised anyway — late filing is still a default.",
+   "result": "Penalised anyway — late filing is still a default: ₹2 lakh on the company and ₹50,000 on each of five officers (order dated 25 Jun 2026).",
    "url": "https://taxguru.in/?p=1058083",
    "src": "TaxGuru"
   },

@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-05",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Winter Session of Parliament called for 21–30 December 2026",
+   "summary": "Parliamentary Affairs Minister Kiren Rijiju announced on 5 Dec 2026 that both Houses will sit from 21 to 30 Dec (about seven working days). The government has not yet published its list of bills, and early reports do not name the Corporate Laws (Amendment) Bill, 2026 or the Companies (Amendment) Bill, 2025. The proposed CSR changes in those bills remain pending and are not law.",
+   "source": "Nation Press",
+   "url": "https://www.nationpress.com/national/winter-session-from-dec-21-to-30-says-rijiju"
+  },
   {
    "date": "2026-12-03",
    "type": "Bill",

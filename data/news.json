@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-07",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Adani Foundation health camp in Dhamra treats 419 rural patients",
+   "summary": "Adani Foundation ran a multi-specialty medical camp in Dhamra, Odisha, bringing specialist consultations to 419 patients from surrounding villages.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/adani-foundation-multi-specialty-health-camp-dhamra/"
+  },
+  {
+   "date": "2026-12-06",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Opinion: transition capital is arriving faster than buyers and offtake contracts",
+   "summary": "An ESG News column argues money for clean energy is flowing but demand-side contracts lag, pointing to India's roughly 41 GW of clean capacity without buyers and the small share of authorised Article 6 credits actually transferred.",
+   "source": "ESG News",
+   "url": "https://esgnews.com/how-i-see-it-the-money-showed-up-the-buyers-didnt/"
+  },
+  {
+   "date": "2026-12-05",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Lodha Group pledges ₹2 crore to Maharashtra CM's Relief Fund for drought mitigation",
+   "summary": "The real-estate developer committed ₹2 crore to the state relief fund as Maharashtra faces one of its most severe droughts in decades.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/lodha-group-maharashtra-chief-minister-relief-fund-drought-mitigation/"
+  },
+  {
+   "date": "2026-12-05",
+   "tag": "CSR",
+   "region": "India",
+   "title": "CG Power spent ₹21.33 crore on CSR in FY2025-26, reaching over 2.33 lakh people",
+   "summary": "CG Power and Industrial Solutions' FY2025-26 CSR outlay exceeded its statutory requirement, with programmes reaching more than 2.33 lakh beneficiaries.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/cg-power-csr-spending-report-2026/"
+  },
   {
    "date": "2026-12-05",
    "tag": "CSR",
@@ -685,42 +721,6 @@
    "summary": "The philanthropic arm of Singapore's CapitaLand selected 12 non-profits across China, India, Singapore and Vietnam to receive support under its Community Resilience Initiative 2026.",
    "source": "The CSR Universe",
    "url": "https://thecsruniverse.com/articles/capitaland-selects-12-ngos-for-community-resilience-initiative-2026"
-  },
-  {
-   "date": "2026-11-23",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Rangeet teams up with Muktangan and other NGOs to take its SEEK social-emotional curriculum into classrooms",
-   "summary": "Mumbai-based education social enterprise Rangeet is partnering with the non-profit Muktangan and other NGOs to bring its SEEK curriculum to more schools.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/rangeet-partners-with-muktangan-and-ngos-to-bring-seek-curriculum-to-classrooms"
-  },
-  {
-   "date": "2026-11-23",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "EU and UK agree to link their emissions trading systems from 2028",
-   "summary": "Allowances from either ETS would count for compliance in both markets once the link starts at the beginning of 2028. The UK will also extend its scheme to maritime and aviation, adding roughly 10 Mt CO2, and estimates the deal could add up to £3.8bn a year to its economy by 2040.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/eu-uk-agree-to-link-carbon-markets-from-2028/"
-  },
-  {
-   "date": "2026-11-23",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "US Labor Department proposes stripping ESG language from its 401(k) investment rule",
-   "summary": "The proposal would reverse the 2022 ERISA rule that let retirement-plan fiduciaries weigh ESG factors, and put more scrutiny on fund managers' shareholder engagement and proxy voting. A 60-day comment period opens on Federal Register publication.",
-   "source": "ESG Dive",
-   "url": "https://www.esgdive.com/news/labor-dept-proposes-removing-esg-references-from-401k-rule/875492/"
-  },
-  {
-   "date": "2026-11-23",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Ardian raises €230 million for nature-based carbon removal strategy",
-   "summary": "The 'Averrhoa NBS' strategy aims to cut 85 million tonnes of carbon over 40 years through forest, mangrove and wetland restoration. IFC, EIB, Proparco and British International Investment are among new investors, with Société Générale as anchor.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/ardian-raises-over-250-million-for-nature-based-solutions-fund/"
   }
  ]
 }

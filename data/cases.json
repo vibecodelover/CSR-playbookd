@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -28,6 +28,15 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-07",
+   "who": "Educational institution, Dholpur (Rajasthan) — Dholpur Cyber Police",
+   "type": "Fraud invoking CSR",
+   "what": "People linked to a Lucknow 'foundation' promised CSR funds, projects and government grants; the institution moved ₹75 lakh to the fake trust's bank account.",
+   "result": "Main accused's brother, said to be the fake trust's cashier, arrested from Hardoi (UP); ₹55 lakh held in suspect accounts; other accused still being traced. Lesson: verify a CSR funder before paying anything.",
+   "url": "https://www.etvbharat.com/hi/state/dholpur-cyber-police-arrested-accused-from-hardoi-in-75-lakh-csr-fund-fraud-rjs26120708237",
+   "src": "ETV Bharat (Hindi)"
+  },
   {
    "date": "2026-10-05",
    "who": "Healthcare trusts linked to Dharmendra Kumar Chandradev Singh — ED Mumbai",
@@ -396,6 +405,15 @@
    "result": "₹1.02 crore on the company and ₹4 lakh on an officer.",
    "url": "https://taxguru.in/?p=923795",
    "src": "TaxGuru"
+  },
+  {
+   "date": "2023-12-20",
+   "who": "Unnamed company (subsidiary of FMC Technologies group) — ROC Telangana",
+   "type": "Late transfer",
+   "what": "Unspent CSR of ₹26.66 lakh for FY 2020-21, due to a Schedule VII fund by 30 Sep 2021, was paid to PM CARES only in Nov 2022.",
+   "result": "₹53.32 lakh on the company (twice the unspent sum) and ₹2 lakh on each of four directors, ₹61.32 lakh in all; penalty upheld on appeal under Section 454(5).",
+   "url": "https://www.taxscan.in/non-utilization-of-csr-funds-mca-confirms-penalty-of-rs-61-31-lakhs-on-pvt-ltd-company-and-directors/354869",
+   "src": "Taxscan"
   },
   {
    "date": "2023-09-05",

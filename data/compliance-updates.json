@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
   {
@@ -208,6 +208,15 @@
    "summary": "The tribunal quashed a Section 263 revision that sought to deny ₹1.43 crore of 80G deduction on CSR payments to PM CARES and six institutions, holding the AO had enquired adequately. CSR itself stays non-deductible under Section 37(1); the 80G question is still litigated, so check your own facts.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/?p=1092118"
+  },
+  {
+   "date": "2026-10-20",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Delhi: CSR-obligation donations can still earn Section 80G deduction (ION Trading India, AY 2018-19)",
+   "summary": "Alongside a transfer-pricing ruling, the Delhi bench held that donations made to meet CSR obligations may qualify for Section 80G if the statutory conditions are met; the issue concerned a ₹10.14 lakh 80G disallowance.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/csr-donations-eligible-section-80g-deduction-cad-company-excluded-tp-comparables-itat-delhi.html"
   },
   {
    "date": "2026-10-05",

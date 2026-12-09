@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-08",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Skill minister Jayant Chaudhary asks companies to steer CSR money into skilling and local communities",
+   "summary": "Speaking at a CII skills summit, the minister cited estimates that India's CSR spend could top ₹62,000 crore by 2030 and urged industry to back vocational trainers and training centres, and to build flatter organisations where blue-collar staff can rise into management.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/economy/news/skill-minister-urges-companies-to-use-csr-funds-for-skilling-communities-126120801357_1.html"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "ESG",
+   "region": "India",
+   "title": "AIIB signs $1.25 billion in climate on-lending deals with seven Indian lenders",
+   "summary": "Under a new India Climate Mitigation On-Lending Program, AIIB is channelling funds for renewables, battery storage and clean transport through NaBFID ($300M), NABARD, IIFCL and Union Bank ($200M each), RBL Bank ($150M), and AU Small Finance and IDFC FIRST ($100M each).",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india/"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "Event",
+   "region": "India",
+   "title": "Nominations open for the 3rd Maharashtra CSR Awards, deadline 23 December",
+   "summary": "The awards will be presented at the 3rd Maharashtra CSR Summit at Yashwantrao Chavan Centre, Mumbai, on 21 January 2027. Corporates, CSR foundations, non-profits and individuals can enter, with fees from ₹10,000 to ₹25,000.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/maharashtra-csr-awards-2027/"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Canada concedes it will miss its 2030 climate target and resets its net-zero plan",
+   "summary": "PM Mark Carney's new Net-Zero Action Agenda expects roughly a 25% emissions cut by 2030 and swaps regulation for investment and incentives, aiming to double electricity supply, electricity's share of energy use and energy productivity by 2050.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy/"
+  },
+  {
+   "date": "2026-12-07",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "GRI pushes a combined 'GRI+ISSB' model as the basis for a global reporting system",
+   "summary": "A GRI briefing paper argues for covering both impact and financial materiality, noting the EU, China and India (38% of world GDP) already mandate both, and that 80% of companies reporting under ISSB also reference GRI.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/gri-calls-for-global-sustainability-reporting-system-based-on-griissb-model/"
+  },
+  {
+   "date": "2026-12-07",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "EU opens €5.2 billion Innovation Fund round for clean tech and industrial decarbonisation",
+   "summary": "Paid for from EU ETS revenues, the calls include €3.3 billion for net-zero technologies, a €1 billion industrial heat auction, €500 million via the European Hydrogen Bank, and €200 million each for SMEs and maritime projects.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects/"
+  },
+  {
+   "date": "2026-12-07",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Mars and Barry Callebaut launch five-year cocoa decarbonisation programme in Ecuador",
+   "summary": "The 2026–2030 effort will support 1,093 farmers on about 3,700 hectares, with targets for 1,200 ha of agroforestry, 1,000 ha of low-carbon fertiliser use and 1,500 ha of aerobic composting.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/mars-barry-callebaut-launch-program-to-decarbonize-cocoa-supply-chain/"
+  },
   {
    "date": "2026-12-07",
    "tag": "ESG",
@@ -658,69 +721,6 @@
    "summary": "Haleon India's Calcium Lifecycle Project will run through 30 Anganwadi centres in Dhar district, working with the state Health and ICDS departments to reach more than 20,000 women. It was inaugurated at Pithampur.",
    "source": "The CSR Universe",
    "url": "https://thecsruniverse.com/articles/haleon-launches-calcium-deficiency-project-to-reach-20-000-women-in-indore"
-  },
-  {
-   "date": "2026-11-25",
-   "tag": "CSR",
-   "region": "Global",
-   "title": "LIXIL renews goal to bring better sanitation to 100 million more people by 2031",
-   "summary": "Timed around World Toilet Day, the Japanese sanitation maker restated its target for the year to March 2031, citing about 3.4 billion people without safely managed sanitation. Recent work includes displacement support with UNDP in Sudan and WASH projects with JICA in Kenya and Malawi.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/lixil-targets-sanitation-access-for-100-million-more-people-by-2031"
-  },
-  {
-   "date": "2026-11-25",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Heritage Foods and TVS Motor switch village milk collection to electric vehicles",
-   "summary": "Heritage Foods is replacing diesel vans with TVS electric vehicles for village-level milk procurement to cut fuel use and costs; the first EVs were flagged off at its Shamirpet plant in Hyderabad.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/heritage-foods-and-tvs-motor-introduce-evs-for-milk-procurement"
-  },
-  {
-   "date": "2026-11-25",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Vantara signs a 10-year conservation partnership with Madagascar",
-   "summary": "The Reliance-backed wildlife centre in Jamnagar will return seized animals to Madagascar, help build a national conservation centre there and train local wildlife specialists, following a commitment it made to India's CITES authority in August.",
-   "source": "The CSR Journal",
-   "url": "https://thecsrjournal.in/vantara-signs-10-year-madagascar-partnership-delivering-pledge-protect-animals-range-countries"
-  },
-  {
-   "date": "2026-11-24",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Allcargo commits ₹15 crore to a School of Logistics at FUEL University, Pune",
-   "summary": "Through its Avashya Foundation, Allcargo will fund a logistics school on FUEL SkillTech & Entrepreneurship University's Pune campus, with fully funded two-year MBA scholarships for 100 students from underprivileged and drought-hit rural Maharashtra families. Formal launch is set for 30 November.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/allcargo-group-fuel-university-logistics-school-investment/"
-  },
-  {
-   "date": "2026-11-24",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Google signs a 50 MW superhot geothermal power deal with Quaise Energy",
-   "summary": "The agreement would supply Google's Oregon data-centre operations with firm clean power from as early as 2030, as big tech hunts for round-the-clock low-carbon electricity to match AI demand.",
-   "source": "ESG Dive",
-   "url": "https://www.esgdive.com/news/google-signs-50-mw-superhot-geothermal-ppa-with-quaise-energy/875634/"
-  },
-  {
-   "date": "2026-11-24",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "CIP raises $1.9 billion via a new vehicle giving investors access to its energy-transition funds",
-   "summary": "Copenhagen Infrastructure Partners closed a new instrument that pools investor access to its energy-transition infrastructure funds, a sign that climate infrastructure is still drawing large private capital.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/cip-raises-1-9-billion-through-new-instrument-providing-investors-access-to-energy-transition-infrastructure-funds/"
-  },
-  {
-   "date": "2026-11-24",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Snam issues $1.25 billion of sustainability-linked bonds tied to value-chain emissions",
-   "summary": "The Italian gas-grid operator linked the bonds' terms to decarbonisation targets that extend into its value chain, not just its own operations — a stricter test than most sustainability-linked debt.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/snam-issues-1-25-billion-sustainability-linked-bonds-tied-to-value-chain-decarbonization-goals/"
   }
  ]
 }

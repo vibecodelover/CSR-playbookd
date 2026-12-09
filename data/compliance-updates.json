@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-08",
+   "type": "Enforcement",
+   "status": "Drive",
+   "title": "ED finishes custodial questioning in ₹200 crore CSR diversion case",
+   "summary": "After the Bombay High Court allowed ED custody from 4 to 7 Dec 2026, the Enforcement Directorate questioned the alleged mastermind for four days and produced him in court on 7 Dec. ED alleges part of the CSR money from PSUs and private firms went back to donor companies in cash or via accommodation entries after commissions, and was shown as CSR spend through invoices and utilisation certificates. No charge sheet or bail order is reported yet. Lesson for boards: verify that utilisation certificates match real, on-the-ground work.",
+   "source": "Nation Press",
+   "url": "https://www.nationpress.com/national/ed-grills-quack-in-indian-rupee200-crore-csr-racket"
+  },
   {
    "date": "2026-12-05",
    "type": "Bill",

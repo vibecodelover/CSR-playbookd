@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -54,6 +54,15 @@
    "result": "ED Raipur filed a prosecution complaint before the Special PMLA Court on 23 Sep 2026; allegations not yet adjudicated. Lesson: check who controls an implementing agency before routing CSR to it.",
    "url": "https://indiacsr.in/cgpsc-case-ed-alleges-csr-route-shri-bajrang-power/",
    "src": "India CSR"
+  },
+  {
+   "date": "2026-09-20",
+   "who": "Shanti Inorganics Ltd — ROC (suo motu application)",
+   "type": "Unspent not transferred",
+   "what": "About ₹8.61 lakh of FY 2023-24 CSR was neither spent nor moved to a Schedule VII fund within six months of year-end; the company disclosed the lapse in its IPO offer document.",
+   "result": "Company applied for adjudication under Section 454 on 22 Sep 2025; the matter was still pending with no penalty disclosed. Lesson: CSR defaults surface in IPO due diligence and must be disclosed to investors.",
+   "url": "https://www.multibagg.ai/market-pulse/articles/shanti-inorganics-dual-role-csr-case-rhp-cmu8xwl0p001d5qntqq6j0d1j",
+   "src": "Multibagg (summary of RHP disclosure)"
   },
   {
    "date": "2026-08-11",
@@ -405,6 +414,15 @@
    "result": "₹1.02 crore on the company and ₹4 lakh on an officer.",
    "url": "https://taxguru.in/?p=923795",
    "src": "TaxGuru"
+  },
+  {
+   "date": "2024-06",
+   "who": "Quest Global Engineering Services Pvt Ltd — ROC Hyderabad",
+   "type": "Unspent not transferred",
+   "what": "FY 2021-22 CSR was not fully spent and the unspent part was not moved to the Unspent CSR Account in time under Section 135(6); the company blamed delay in opening the special bank account.",
+   "result": "Section 454 order: about ₹10 lakh on the company and ₹20,000 each on three directors and the company secretary; the Regional Director later reduced the penalty on appeal. Lesson: open the Unspent CSR Account well before the 30-day deadline.",
+   "url": "https://www.compliancecalendar.in/learn/roc-hyderabad-order-under-section-135-quest-global-engineering-services-private-limited",
+   "src": "Compliance Calendar"
   },
   {
    "date": "2023-12-20",

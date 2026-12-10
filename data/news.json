@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-09",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "KPMG survey: sustainability reporting reaches a record 83% of large companies, double materiality spreads fast",
+   "summary": "KPMG's 2026 survey of 5,500 companies in 55 jurisdictions finds 83% of each market's top 100 firms now report on sustainability (up from 79%), with the world's 250 largest steady at 96%. Use of double materiality among the G250 jumped from 50% to 77%, and in Europe from 44% to 77%, which KPMG ties to the CSRD.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey/"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "CSR",
+   "region": "India",
+   "title": "ONGC and EdCIL launch ₹171-crore CSR project to upgrade 1,900 anganwadi centres",
+   "summary": "ONGC has partnered with the government's EdCIL on a ₹171 crore CSR programme to modernise 1,900 anganwadi centres with smart classrooms and digital learning, aimed at early childhood education for roughly 57,000 children.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/ongc-project-transform-anganwadi-centres/"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "European Parliament's environment committee votes to soften the pace of EU ETS emissions cuts",
+   "summary": "ENVI adopted its position 45–31 backing a smoother ETS cap trajectory than the Commission proposed (3.8% a year from 2031 tapering to 1.7% from 2039) and requiring 75% of ETS revenue to be reinvested, versus 50% in the Commission's draft. A plenary vote is expected in December.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry/"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "HSBC puts an internal carbon price on staff flights to fund sustainable aviation fuel",
+   "summary": "With British Airways, Cathay Pacific and Shell Aviation, HSBC starts a two-year programme in January 2027 that funds SAF equal to about 20% of its business-flight emissions, financed by an internal carbon price on trips booked through its corporate travel system.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases/"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "CSR",
+   "region": "Global",
+   "title": "Former Apple sustainability chief Lisa Jackson to lead $3.5 billion Waverley Street climate foundation",
+   "summary": "The Laurene Powell Jobs-backed spend-down climate funder named Lisa Jackson President and CEO; it has committed about $1 billion so far and plans to deploy around $3.4 billion over the next decade. Darren Walker becomes board chair.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/climate-solutions-foundation-waverley-street-appoints-former-apple-sustainability-chief-lisa-jackson-as-new-ceo/"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "CSR",
+   "region": "India",
+   "title": "SKF India launches 'Gram Unnati' integrated village development programme near Pune",
+   "summary": "SKF India (Industrial) has started a CSR-funded integrated rural development initiative in Balvadi and Nere villages of Pune district, Maharashtra.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/skf-india-pune-to-advance-integrated-village-development/"
+  },
   {
    "date": "2026-12-08",
    "tag": "CSR",
@@ -667,60 +721,6 @@
    "summary": "The first batch of an RCI-recognised six-month CBID course began in Kolar; graduates will work as 'Divyang Mitras' alongside Anganwadi and ASHA workers. The course was co-designed with the Rehabilitation Council of India, the disability empowerment department and the University of Melbourne.",
    "source": "The CSR Universe",
    "url": "https://thecsruniverse.com/articles/cbm-india-launches-three-year-programme-to-train-240-rehabilitation-workers-in-karnataka"
-  },
-  {
-   "date": "2026-11-26",
-   "tag": "CSR",
-   "region": "India",
-   "title": "ANSR Foundation adopts a Bengaluru school and funds Women in STEM scholarships",
-   "summary": "The foundation committed ₹14 lakh, with Samridhdhi Trust, to adopt Suma Public High School (scholarships for 59 students, a STEM lab and a specialist teacher) and ₹5 lakh for women CSE students at RV University. It is also scaling its Prarambh career-readiness course for low-income graduates.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/ansr-foundation-expands-stem-education-and-career-training-initiatives-for-women-and-youth"
-  },
-  {
-   "date": "2026-11-26",
-   "tag": "Event",
-   "region": "India",
-   "title": "Light of Life Trust's 'I Run, They Learn' 2026 aims to put 1,000 children back in school",
-   "summary": "The hybrid run/walk takes place 18–20 December, with virtual participation and an on-ground run in Pune on 20 December, backed by Rotary and YMCA. Companies can take part through sponsorships.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/light-of-life-trust-targets-1-000-children-s-return-to-school-through-i-run-they-learn-2026"
-  },
-  {
-   "date": "2026-11-26",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "WEF sets out four priorities for linking ASEAN's carbon markets",
-   "summary": "A World Economic Forum analysis argues ASEAN can connect national carbon markets without merging regulators, through shared credit-quality principles, compatible registries, Article 6 cooperation and pilot cross-border trades. It points to Malaysia's 2026 carbon market policy, Thailand's long-running TGO programme and the ASEAN Common Carbon Framework launched at COP29.",
-   "source": "OneStop ESG",
-   "url": "https://onestopesg.com/esg-news/asean-carbon-market-interoperability"
-  },
-  {
-   "date": "2026-11-25",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Wadhwani Foundation opens multi-year, outcome-linked grants for jobs and livelihoods",
-   "summary": "The foundation is inviting expressions of interest from Indian organisations working on job placement, job creation and livelihoods, offering three-to-five-year funding tied to independently verified outcomes, with no equity or repayment. Applications are rolling, and grantees also get free use of its GenieAI platform.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/wadhwani-foundation-opens-grant-applications-to-scale-jobs-and-livelihoods"
-  },
-  {
-   "date": "2026-11-25",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Google and Bal Bharti Academy to train 1,000 youth in skilled trades in Andhra Pradesh",
-   "summary": "Under Google's STAR programme, the partners will offer free, NSDC-certified training to people aged 18–35 in Visakhapatnam and Anakapalli districts until April 2027, mostly in electrical and construction trades (81% of places) with the rest in hospitality, backed by two vocational labs.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/bal-bharti-academy-and-google-launch-skilled-trades-programme-for-1-000-youth-in-andhra-pradesh"
-  },
-  {
-   "date": "2026-11-25",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Haleon and Mamta HIMC launch calcium-deficiency project for 20,000 women in Madhya Pradesh",
-   "summary": "Haleon India's Calcium Lifecycle Project will run through 30 Anganwadi centres in Dhar district, working with the state Health and ICDS departments to reach more than 20,000 women. It was inaugurated at Pithampur.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/haleon-launches-calcium-deficiency-project-to-reach-20-000-women-in-indore"
   }
  ]
 }

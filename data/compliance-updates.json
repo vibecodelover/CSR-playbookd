@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
   {
@@ -190,6 +190,15 @@
    "summary": "The CSR spending mandate was held not to bar Section 80G on donations to qualifying institutions; the deduction allowed at the appeal stage was upheld for both years.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/income-tax/csr-obligation-not-bar-section-80g-deduction-eligible-donations-itat-mumbai.html"
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Mumbai: CSR donations can still qualify for Section 80G (Hemani Industries, AY 2020-21)",
+   "summary": "The tribunal treated the Section 37(1) bar on deducting CSR spend as separate from Section 80G, allowed the deduction where 80G conditions are met, and quashed the PCIT's Section 263 revision.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/csr-donations-eligible-section-80g-section-37-1-disallowance-itat-mumbai.html"
   },
   {
    "date": "2026-10-27",

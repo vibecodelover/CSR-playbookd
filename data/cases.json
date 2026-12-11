@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -28,6 +28,15 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-10",
+   "who": "Alps Digital Devices Ltd — ROC (disclosed in IPO RHP)",
+   "type": "Late transfer",
+   "what": "₹8.26 lakh of unspent FY 2024-25 CSR was moved to PM CARES only in FY 2025-26; the auditor's CARO report flagged the unspent amount.",
+   "result": "ROC penalty order dated 3 Sep 2026 (amount not disclosed); company appealed on 31 Oct 2026, outcome pending. Lesson: unspent CSR surfaces again in IPO due diligence.",
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/alps-digital-devices-six-late-filings-rhp-cmxha4zep0009eomg3tchgaf3",
+   "src": "Multibagg (RHP summary)"
+  },
   {
    "date": "2026-12-07",
    "who": "Educational institution, Dholpur (Rajasthan) — Dholpur Cyber Police",
@@ -423,6 +432,15 @@
    "result": "Section 454 order: about ₹10 lakh on the company and ₹20,000 each on three directors and the company secretary; the Regional Director later reduced the penalty on appeal. Lesson: open the Unspent CSR Account well before the 30-day deadline.",
    "url": "https://www.compliancecalendar.in/learn/roc-hyderabad-order-under-section-135-quest-global-engineering-services-private-limited",
    "src": "Compliance Calendar"
+  },
+  {
+   "date": "2024-04-30",
+   "who": "Suminter India Organics Pvt Ltd — ROC Mumbai",
+   "type": "Unspent not transferred",
+   "what": "FY 2020-21 CSR of ₹3.19 lakh was neither spent nor sent to a Schedule VII fund by 30 Sep 2021; paid only a year later. Compounding application treated as adjudication.",
+   "result": "₹6.38 lakh (twice the unspent amount) on the company plus ₹31,900 on each of three officers in default.",
+   "url": "https://taxguru.in/company-law/default-spending-transfer-csr-amount-mca-imposes-penalty.html",
+   "src": "TaxGuru"
   },
   {
    "date": "2023-12-20",

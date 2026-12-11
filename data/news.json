@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-11",
+   "tag": "Event",
+   "region": "India",
+   "title": "CIMP Patna's ICCSR 2026 conference flags Bihar's tiny share of national CSR spend",
+   "summary": "The 6th International Conference on CSR at Chandragupt Institute of Management Patna (10 Dec) debated 'CSR 2.0'. Speakers noted Bihar gets only about 1.1% of annual CSR spending despite 13 aspirational districts and 61 aspirational blocks; around 30 research papers were selected from roughly 60 submissions.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/cimp-patna-iccsr-2026-on-csr-2-0-learnings-from-past/"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "ESG",
+   "region": "India",
+   "title": "SEBI consults on lighter ESG rating rules, opening the market to foreign providers",
+   "summary": "A SEBI consultation paper proposes a single category of ESG rating provider with a minimum net worth of ₹50 lakh (rising to ₹1 crore over five years), dropping the separate liquid net worth test. Providers could run issuer-paid and subscriber-paid models side by side, and overseas firms could enter via Indian branches or local partnerships.",
+   "source": "ESG News",
+   "url": "https://esgnews.com/sebi-esg-rating-providers-rules-proposal/"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Coal India wins ₹8,000-crore Rajasthan solar-plus-storage tender",
+   "summary": "Coal India received award letters for a 975 MW solar project with 2,540 MWh of battery storage at Pugal Solar Park, Bikaner, with tariffs of ₹3.42–3.54 per kWh across two lots — a notable diversification step for the state-run coal miner.",
+   "source": "ESG News Earth",
+   "url": "https://www.esgnews.earth/latest-news/coal-india-wins-%E2%82%B98000-crore-solar-project/23544.html"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Saint-Gobain India and Bengaluru Airport City to set up 'CityLabs' centre for sustainable urbanism",
+   "summary": "The partnership creates a living lab for energy-efficient building solutions, including full-scale façade acoustic testing, rapid prototyping and AI/digital-twin building simulation, plus a knowledge centre linked to Saint-Gobain's IIT Madras research tie-up. No funding figure was disclosed.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/saint-gobain-india-and-bengaluru-airport-city-partner-to-establish-centre-of-excellence-for-sustainable-urbanism"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Welspun World partners with the Indian Women's League to back women's football",
+   "summary": "The tie-up runs through Welspun Super Sports Women, a programme running since 2016 that has supported athletes in 13 states and one UT; its athletes have won 800+ medals and five have received the Arjuna Award. Financial terms were not disclosed.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/welspun-world-partners-with-indian-women-s-league-to-promote-women-s-football-in-india"
+  },
+  {
+   "date": "2026-12-09",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Carbon capture won't pencil out without tougher regulation, US stakeholders say",
+   "summary": "Industry advocates say current US tax credits fall well short of the roughly $150 per tonne many projects need. TVA estimates capture would add about 70% to new gas plant costs, and DOE has cancelled most Biden-era CCS grants and loans, leaving data-centre gas demand as the sector's main hope.",
+   "source": "ESG Dive",
+   "url": "https://www.esgdive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876819/"
+  },
   {
    "date": "2026-12-09",
    "tag": "ESG",
@@ -667,60 +721,6 @@
    "summary": "The CII-backed Indian Green Building Council and the Consortium of Accredited Healthcare Organisations signed an MoU to push the IGBC Green Healthcare Facilities rating, plus joint research and training on resource-efficient, climate-resilient hospitals.",
    "source": "The CSR Universe",
    "url": "https://thecsruniverse.com/articles/igbc-and-caho-partner-to-promote-green-healthcare-infrastructure"
-  },
-  {
-   "date": "2026-11-27",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Amway India and FSSAI's training centre ITCFSAN partner on food safety and nutrition",
-   "summary": "An MoU signed in Mumbai sets up joint consumer awareness, nutrition education and food-safety capacity building with ITCFSAN, a centre set up by FSSAI, the Export Inspection Council and the World Bank's Global Food Safety Partnership.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/amway-india-and-itcfsan-partner-to-promote-food-safety-and-nutrition-awareness"
-  },
-  {
-   "date": "2026-11-27",
-   "tag": "Event",
-   "region": "India",
-   "title": "Delhi torchlight march pledges a child-marriage-free India by 2030",
-   "summary": "Led by MoS Savitri Thakur and organised by Just Rights for Children, about 2,000 people marched on Constitution Day. NFHS data cited show child marriage prevalence falling from 47.4% in 2005-06 to 20.1% in 2023-24.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/new-delhi-leads-for-a-child-marriage-free-india-by-2030"
-  },
-  {
-   "date": "2026-11-27",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Kalpataru Projects publishes its first IFRS S2-aligned climate risk report",
-   "summary": "KPIL screened about 260 project and owned sites for physical climate risk, flagging 12 highly vulnerable locations exposed to heat, water stress, floods, wildfires and cyclones. The FY2024-25 report also restates targets of carbon neutrality by 2040 and water neutrality by 2032.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/kpil-publishes-first-ifrs-s2-aligned-climate-risk-disclosure-report"
-  },
-  {
-   "date": "2026-11-26",
-   "tag": "CSR",
-   "region": "India",
-   "title": "CII–Primus report: Northeast CSR spend tripled to ₹855 crore but is still just 2.1% of India's total",
-   "summary": "Northeast CSR rose from ₹250 crore in FY21 to ₹855 crore in FY25, yet Assam takes about 71% of it and seven of the eight states get under ₹250 crore a year. Gender-focused projects receive only around 3%, the 'Rethinking CSR in the North East' report finds.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/csr-spending-in-northeast-india-more-than-triples-but-region-gets-just-2-1-of-national-total-report"
-  },
-  {
-   "date": "2026-11-26",
-   "tag": "ESG",
-   "region": "India",
-   "title": "ARE study finds India's big banks lack sector targets for high-carbon lending",
-   "summary": "Asia Research & Engagement assessed PNB, Union Bank, YES, Axis, ICICI and HDFC Bank and found most have no sector-level decarbonisation targets or high-carbon lending policies. Industrial credit stood at about $514 billion in May 2026; PNB led on financed-emissions disclosure, covering 87% of its book.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/report-finds-indian-banks-lagging-on-climate-ready-lending-practices"
-  },
-  {
-   "date": "2026-11-26",
-   "tag": "CSR",
-   "region": "India",
-   "title": "CBM India starts three-year drive to train 240 community rehabilitation workers in Karnataka",
-   "summary": "The first batch of an RCI-recognised six-month CBID course began in Kolar; graduates will work as 'Divyang Mitras' alongside Anganwadi and ASHA workers. The course was co-designed with the Rehabilitation Council of India, the disability empowerment department and the University of Melbourne.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/cbm-india-launches-three-year-programme-to-train-240-rehabilitation-workers-in-karnataka"
   }
  ]
 }

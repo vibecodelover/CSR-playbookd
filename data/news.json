@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-11",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Goldman Sachs reaches its $750 billion sustainable finance goal five years early",
+   "summary": "Goldman's latest sustainability report says it passed the 2030 target in 2025, with about $760 billion deployed across climate transition and inclusive growth (58% to transition, clean energy the largest slice at 37%). It met seven of ten operational goals and expects cumulative volume to top $1 trillion in coming years.",
+   "source": "ESG Dive",
+   "url": "https://www.esgdive.com/news/goldman-sachs-hits-750b-sustainable-finance-goal-early/877110/"
+  },
   {
    "date": "2026-12-11",
    "tag": "Event",
@@ -10,6 +19,42 @@
    "summary": "The 6th International Conference on CSR at Chandragupt Institute of Management Patna (10 Dec) debated 'CSR 2.0'. Speakers noted Bihar gets only about 1.1% of annual CSR spending despite 13 aspirational districts and 61 aspirational blocks; around 30 research papers were selected from roughly 60 submissions.",
    "source": "India CSR",
    "url": "https://indiacsr.in/cimp-patna-iccsr-2026-on-csr-2-0-learnings-from-past/"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Give Grants report projects India's CSR spend could reach ₹50,000 crore in FY27",
+   "summary": "The third 'India Inc 2026' report from Give Grants, built on MCA filings of 29,500+ companies plus surveys of CSR and NGO leaders, projects CSR spend rising from ₹41,000 crore in FY25. It argues about 2% of that (~₹1,100 crore a year) could support every youth leaving child care institutions and every new acid attack survivor, and notes only 37% of Indian firms offer volunteer leave versus 65% globally.",
+   "source": "The Daily Guardian",
+   "url": "https://thedailyguardian.com/india/indias-csr-spend-may-reach-rs-50000-crore-in-fy27-2-could-support-youth-leaving-childrens-homes-and-acid-attack-survivors-782617/"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "US sustainable investment assets fall nearly 20% as 'greenhushing' spreads",
+   "summary": "US SIF's latest trends report puts measurable US sustainable AUM at $5.3 trillion in 2026, down from $6.6 trillion, even as the wider market grew 3.4%. The share of firms disclosing stewardship policies dropped from 69% to 41%, which US SIF attributes to managers going quiet rather than abandoning ESG.",
+   "source": "ESG Dive",
+   "url": "https://www.esgdive.com/news/us-sustainable-assets-dip-20-as-disclosures-fall-greenhushing-rises-repo/876973/"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Girl Rising and Meghalaya livelihoods mission launch leadership programme for 20,000 girls",
+   "summary": "Girl Rising India Foundation and the Meghalaya State Rural Livelihoods Society signed an MoU for 'Girls Lead Their Future', a four-year life-skills, leadership and entrepreneurship programme. A 2,500-participant pilot uses a 10-week blended curriculum delivered through community resource persons; a later phase adds mentorship and possible seed funding.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/girl-rising-and-meghalaya-state-rural-livelihoods-society-partner-to-empower-20-000-girls-and-young-women"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "CSR",
+   "region": "India",
+   "title": "AWS and NSDC to train 300,000 learners in AI and cloud, announced at Amazon Smbhav",
+   "summary": "The three-year skilling partnership will embed AI, cloud, data and security pathways into undergraduate curricula for academic credit. Amazon also set a goal of enabling 10% of India's textile and apparel retail exports by 2030 and signed an MoU with Indian Railways to roughly double its rail-linked cities to about 200.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/amazon-announces-ai-skilling-export-and-rail-logistics-initiatives-at-smbhav-2026"
   },
   {
    "date": "2026-12-10",
@@ -676,51 +721,6 @@
    "summary": "MEPs voted 377–214 (24 abstentions) for a non-binding objection asking the Commission to withdraw its draft listing of YSI Recycling Services and Shree Ram Vessel Scrap in Alang, Gujarat. The move follows a 4 November environment-committee vote and leaves 32 other Alang plots awaiting EU inspection.",
    "source": "ESG News",
    "url": "https://www.esgnews.earth/latest-news/eu-blocks-alang-yards-from-approved-recycling-list/23315.html"
-  },
-  {
-   "date": "2026-11-27",
-   "tag": "ESG",
-   "region": "India",
-   "title": "IVCA–BCG: India's climate start-ups raised $6.2 billion by October, with average rounds doubling",
-   "summary": "Climate and sustainability companies raised about US$6.2 billion across 243 equity rounds in January–October 2026, versus US$5.6 billion across 458 rounds in all of 2025. Average round size rose from about US$12 million to US$26 million; the report was released at the IVCA Climate Capital Summit in Mumbai.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/indias-climate-equity-rounds-doubled-in-average-size-as-funding-reached-6-2-billion-by-october/"
-  },
-  {
-   "date": "2026-11-27",
-   "tag": "Event",
-   "region": "India",
-   "title": "Green Building Congress 2026: Maharashtra leads with 4,754 IGBC projects",
-   "summary": "At the CII-IGBC Green Building Congress in Mumbai, Maharashtra was reported to have 4,754 green building projects covering 5.01 billion sq ft, within a national footprint above 16.55 billion sq ft across 20,620+ projects. The state offers extra FAR of 3–7% for IGBC Silver to Platinum ratings.",
-   "source": "ESG News",
-   "url": "https://www.esgnews.earth/latest-news/maharashtra-leads-indias-green-building-surge/23310.html"
-  },
-  {
-   "date": "2026-11-27",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "European Commission simplifies EU Taxonomy criteria for sustainable activities",
-   "summary": "The Commission moved to streamline the technical criteria companies use to classify activities as sustainable under the EU Taxonomy, extending its wider sustainability-reporting simplification drive.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/"
-  },
-  {
-   "date": "2026-11-27",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "EY barometer: only one in five companies has an actionable decarbonisation plan",
-   "summary": "EY's Climate Action Barometer 2026 reviewed disclosures from 611 companies in 41 countries. While 88% name decarbonisation levers, just 20% have actionable plans and about 60% do not disclose how their transition will be funded; mining and oil and gas trail at 3–4%.",
-   "source": "Accountancy Age",
-   "url": "https://accountancyage.com/2026/11/27/climate-action-losing-momentum-among-businesses-survey-finds"
-  },
-  {
-   "date": "2026-11-27",
-   "tag": "ESG",
-   "region": "India",
-   "title": "IGBC and CAHO team up to green India's hospital buildings",
-   "summary": "The CII-backed Indian Green Building Council and the Consortium of Accredited Healthcare Organisations signed an MoU to push the IGBC Green Healthcare Facilities rating, plus joint research and training on resource-efficient, climate-resilient hospitals.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/igbc-and-caho-partner-to-promote-green-healthcare-infrastructure"
   }
  ]
 }

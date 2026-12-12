@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -47,6 +47,24 @@
    "src": "ETV Bharat (Hindi)"
   },
   {
+   "date": "2026-12-02",
+   "who": "Gujarat Victory Forgings Ltd — RD North Western Region, Ahmedabad (disclosed in IPO RHP)",
+   "type": "Shortfall",
+   "what": "RHP lists 11 Companies Act lapses, including a CSR spending shortfall for FY 2022-23 and inadequate CSR disclosure in board reports for FY 2019-20 and FY 2020-21.",
+   "result": "Compounding/adjudication applications filed and acknowledged; only a ₹3 lakh payment (on an unrelated FY 2015 matter) disclosed so far, CSR matters still pending.",
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/gujarat-victory-forgings-companies-act-lapses-rhp-cmx5o8pnz000ao9qvamhj6hh2",
+   "src": "Multibagg (RHP summary)"
+  },
+  {
+   "date": "2026-11-30",
+   "who": "Unnamed company — ROC not stated (disclosed in IPO DRHP)",
+   "type": "Late transfer",
+   "what": "Parent missed the 6-month deadline to move ₹7.40 lakh unspent CSR (FY 2023-24) to a Schedule VII fund; its subsidiary missed deadlines for ₹6.70 lakh (FY 2024-25) and part of an ongoing-project amount (FY 2025-26). Auditor flagged it under CARO.",
+   "result": "All balances transferred to a Schedule VII fund on 13 Jun 2026 and a restatement adjustment made; no penalty or compounding disclosed yet.",
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/the-company-cleared-delayed-csr-drhp-cmx38hffz000gydphiiv26ga3",
+   "src": "Multibagg (DRHP summary)"
+  },
+  {
    "date": "2026-10-05",
    "who": "Healthcare trusts linked to Dharmendra Kumar Chandradev Singh — ED Mumbai",
    "type": "Misuse of funds",
@@ -72,6 +90,15 @@
    "result": "Company applied for adjudication under Section 454 on 22 Sep 2025; the matter was still pending with no penalty disclosed. Lesson: CSR defaults surface in IPO due diligence and must be disclosed to investors.",
    "url": "https://www.multibagg.ai/market-pulse/articles/shanti-inorganics-dual-role-csr-case-rhp-cmu8xwl0p001d5qntqq6j0d1j",
    "src": "Multibagg (summary of RHP disclosure)"
+  },
+  {
+   "date": "2026-09-20",
+   "who": "Annu Projects Ltd — ROC (disclosed in IPO RHP)",
+   "type": "Unspent not transferred",
+   "what": "₹18.6 lakh (FY 2020-21) and ₹18.1 lakh (FY 2021-22) of CSR left unspent and not transferred; board reports also omitted the reasons for not spending.",
+   "result": "Amounts spent later in FY 2025-26; compounding application filed in Jul 2025 and withdrawn in Dec 2025; adjudication petition filed with ROC on 16 May 2026, outcome pending.",
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/annu-projects-filings-csr-adjudication-rhp-cmu8trrmt00gwy6piyj9mmy61",
+   "src": "Multibagg (RHP summary)"
   },
   {
    "date": "2026-08-11",

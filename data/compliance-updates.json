@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-10",
+   "type": "SEBI",
+   "status": "Draft",
+   "title": "SEBI consults on standalone rules for ESG rating providers, with a new BRSR review cycle",
+   "summary": "A SEBI consultation paper of 10 Dec 2026 proposes moving ESG rating providers out of the Credit Rating Agency Regulations into their own regulations with a single category and a net-worth floor of ₹50 lakh rising to ₹1 crore. Global raters could operate via an Indian subsidiary, branch or tie-up and use BRSR data. The fixed 45-day review after BRSR publication would give way to at least one review every 15 months plus a review within 10 days of a material event. Comments are due by 24 Jan 2027; current rules apply until final regulations are notified.",
+   "source": "SEBI",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796904228345.pdf"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Corporate Laws (Amendment) Bill, 2026 tipped for the Winter Session",
+   "summary": "A 9 Dec 2026 report says the Bill (introduced 23 Mar 2026) may be taken up in the 21–30 Dec Winter Session, but no listing or passage date is confirmed. Among its changes, the CSR net-profit trigger would rise from ₹5 crore to ₹10 crore; the JPC backed writing the ₹10 crore figure into the Act rather than leaving it to notification. Until passed and notified, the ₹5 crore threshold still applies.",
+   "source": "SetIndiaBiz",
+   "url": "https://www.setindiabiz.com/news/corporate-laws-bill-winter-session-ciirp-ibc-rules"
+  },
   {
    "date": "2026-12-08",
    "type": "Enforcement",

@@ -8,6 +8,8 @@
 <meta property="og:title" content="CSR Playbook India">
 <meta property="og:description" content="The open repository for everyone working in CSR and ESG — CSR leaders, consultants, ESG and sustainability teams, and people new to the sector. Track the law, the money, the evidence and the partners in one place, with every figure linked to its source.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://csrplaybookindia.org/">
+<link rel="canonical" href="https://csrplaybookindia.org/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
@@ -858,7 +860,7 @@ dialog#cmp-dlg{max-width:920px}
   <div class="tbl" style="max-height:60vh" id="cmp-body"></div>
   <div style="display:flex;justify-content:flex-end;margin-top:14px"><button class="btn primary" value="ok">Close</button></div>
 </form></dialog>
-<footer><div class="sdgstrip" aria-hidden="true" style="height:4px;margin-top:-24px;margin-bottom:24px"><i style="background:var(--sdg1)"></i><i style="background:var(--sdg2)"></i><i style="background:var(--sdg3)"></i><i style="background:var(--sdg4)"></i><i style="background:var(--sdg5)"></i><i style="background:var(--sdg6)"></i><i style="background:var(--sdg7)"></i><i style="background:var(--sdg8)"></i><i style="background:var(--sdg9)"></i><i style="background:var(--sdg10)"></i><i style="background:var(--sdg11)"></i><i style="background:var(--sdg12)"></i><i style="background:var(--sdg13)"></i><i style="background:var(--sdg14)"></i><i style="background:var(--sdg15)"></i><i style="background:var(--sdg16)"></i><i style="background:var(--sdg17)"></i></div><div class="wrap"><p>CSR Playbook India · Base data as of 17 November 2026. What's New, the compliance tracker and penalty cases refresh daily; statistics weekly. Not legal or investment advice. NGO scores use public data (Give Discover, HelpYourNGO, NGO reports) and are not endorsements. SDG colours are used for navigation and theme coding.</p></div></footer>
+<footer><div class="sdgstrip" aria-hidden="true" style="height:4px;margin-top:-24px;margin-bottom:24px"><i style="background:var(--sdg1)"></i><i style="background:var(--sdg2)"></i><i style="background:var(--sdg3)"></i><i style="background:var(--sdg4)"></i><i style="background:var(--sdg5)"></i><i style="background:var(--sdg6)"></i><i style="background:var(--sdg7)"></i><i style="background:var(--sdg8)"></i><i style="background:var(--sdg9)"></i><i style="background:var(--sdg10)"></i><i style="background:var(--sdg11)"></i><i style="background:var(--sdg12)"></i><i style="background:var(--sdg13)"></i><i style="background:var(--sdg14)"></i><i style="background:var(--sdg15)"></i><i style="background:var(--sdg16)"></i><i style="background:var(--sdg17)"></i></div><div class="wrap"><p>CSR Playbook India · What's New and the Compliance Corner refresh daily, CSR Insights weekly, and Volunteering and ESG frameworks monthly. Not legal or investment advice. NGO scores use public data (Give Discover, HelpYourNGO, NGO reports) and are not endorsements. SDG colours are used for navigation and theme coding.</p><p id="visits" hidden style="margin-top:6px"></p></div></footer>
 
 <script>
 /* ===== helpers ===== */
@@ -1537,6 +1539,20 @@ mqDark.addEventListener('change',()=>{paintFab();if(!document.documentElement.ge
 paintFab();
 
 route();
+</script>
+<script>
+{
+  const el = document.getElementById('visits');
+  const fmt = n => Number(n).toLocaleString('en-IN');
+  let first = true;
+  try { first = !sessionStorage.getItem('cpi-v'); sessionStorage.setItem('cpi-v', '1'); } catch (e) {}
+  if (location.protocol === 'https:' && !/claude\.ai|usercontent/.test(location.hostname)) {
+    fetch('/api/visits', { method: first ? 'POST' : 'GET' })
+      .then(r => r.ok ? r.json() : null)
+      .then(d => { if (d && d.ok) { el.textContent = fmt(d.month) + ' visits this month · ' + fmt(d.total) + ' since launch'; el.hidden = false; } })
+      .catch(() => {});
+  }
+}
 </script>
 </body>
 </html>

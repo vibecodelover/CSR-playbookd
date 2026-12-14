@@ -797,7 +797,7 @@
    "org": "UNDP",
    "date": "2026-12-01",
    "sdg": 10,
-   "url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/",
+   "url": "https://hdr.undp.org/content/human-development-report-2026",
    "sample": "UNDP Human Development Index for 193 countries and territories, 2025 data (new Nature Relationship Index for 152 countries)",
    "stats": [
     [
@@ -834,6 +834,10 @@
    "act": "Use the inequality and gender gaps as targeting lenses: steer CSR toward the districts and groups pulling the inequality-adjusted score down, and track women's work participation as an outcome.",
    "src": [
     [
+     "UNDP — Human Development Report 2026",
+     "https://hdr.undp.org/content/human-development-report-2026"
+    ],
+    [
      "ThePrint (2 Dec 2026)",
      "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/"
     ],
@@ -858,7 +862,7 @@
    "org": "EdelGive Foundation and Hurun India",
    "date": "2026-11-20",
    "sdg": 4,
-   "url": "https://indiacsr.in/edelgive-hurun-india-philanthropy-list-2026/",
+   "url": "https://hurunindia.com/reports",
    "sample": "Cash or cash-equivalent donations of ₹5 crore and above, 1 Apr 2025 – 31 Mar 2026",
    "stats": [
     [
@@ -896,6 +900,10 @@
    "act": "Big family givers are growing fastest in health and climate — approach them as co-funders for CSR programmes there, and track your own unspent CSR closely.",
    "src": [
     [
+     "Hurun India — reports",
+     "https://hurunindia.com/reports"
+    ],
+    [
      "India CSR (20 Nov 2026)",
      "https://indiacsr.in/edelgive-hurun-india-philanthropy-list-2026/"
     ],
@@ -920,7 +928,7 @@
    "org": "Sattva Consulting and India Data Insights",
    "date": "2026-11-18",
    "sdg": 17,
-   "url": "https://www.sattva.co.in/",
+   "url": "https://www.sattva.co.in/sattva-annual-csr-report/",
    "sample": "Identifiable CSR projects of ₹25 lakh and above reported to MCA, FY 2022-23 to FY 2024-25",
    "stats": [
     [
@@ -958,6 +966,10 @@
    "act": "Use CSR's patience and appetite for risk on neglected gaps — heart disease, school-to-work exposure, groundwater demand and R&D.",
    "src": [
     [
+     "Sattva — Catalytic CSR report",
+     "https://www.sattva.co.in/sattva-annual-csr-report/"
+    ],
+    [
      "India CSR (19 Nov 2026)",
      "https://indiacsr.in/csr-funding-falls-short-of-india-biggest-challenges/"
     ],
@@ -968,10 +980,6 @@
     [
      "Business Standard",
      "https://www.business-standard.com/content/press-releases-ani/where-csr-funding-falls-short-of-india-s-biggest-challenges-sattva-consulting-report-identifies-five-areas-for-catalytic-impact-126111900354_1.html"
-    ],
-    [
-     "Sattva",
-     "https://www.sattva.co.in/"
     ]
    ]
   },
@@ -982,7 +990,7 @@
    "org": "Give Grants",
    "date": "2026-10-22",
    "sdg": 17,
-   "url": "https://give.do/givegrants/dusspokeindiainc",
+   "url": "https://givegrants.in/wp-content/uploads/2026/10/dusspoke-report-2026-Web-Version.pdf",
    "sample": "MCA filings of 29,500+ companies; surveys of 67 CSR leaders and 200 non-profit leaders; interviews with CSR leaders from 31 organisations",
    "stats": [
     [
@@ -1019,6 +1027,10 @@
    ],
    "act": "Fund multi-year, cover real overheads, and use employee giving to extend the CSR budget.",
    "src": [
+    [
+     "Give Grants — dus spoke India Inc 2026 (PDF)",
+     "https://givegrants.in/wp-content/uploads/2026/10/dusspoke-report-2026-Web-Version.pdf"
+    ],
     [
      "India CSR (12 Nov 2026)",
      "https://indiacsr.in/non-profits-seek-longer-csr-grants/"
@@ -1139,7 +1151,7 @@
    "org": "Sattva Consulting",
    "date": "2026-04",
    "sdg": 16,
-   "url": "https://www.outlookbusiness.com/spotlight/pr-wire/indias-csr-spending-reaches-rs-40794-crore-in-fy25-funding-remains-unevenly-distributed-against-need-sattva-consulting-report",
+   "url": "https://www.sattva.co.in/sattva-annual-csr-report/",
    "sample": "MCA CSR filings, FY15–FY25",
    "stats": [
     [
@@ -1165,6 +1177,10 @@
    ],
    "act": "Add a need lens to geography — aspirational and high-poverty districts are underfunded.",
    "src": [
+    [
+     "Sattva — annual CSR report",
+     "https://www.sattva.co.in/sattva-annual-csr-report/"
+    ],
     [
      "Outlook Business",
      "https://www.outlookbusiness.com/spotlight/pr-wire/indias-csr-spending-reaches-rs-40794-crore-in-fy25-funding-remains-unevenly-distributed-against-need-sattva-consulting-report"
@@ -1235,7 +1251,7 @@
    "org": "Centre for Social Impact & Philanthropy, Ashoka University",
    "date": "2026-02-20",
    "sdg": 1,
-   "url": "https://thecsruniverse.com/articles/ashoka-university-s-how-india-gives-2025-26-finds-68-indians-contribute-540-billion-annually",
+   "url": "https://csip.ashoka.edu.in/how-india-gives-2026/",
    "sample": "7,225 surveys and 20 qualitative interviews across 20 states in 11 languages",
    "stats": [
     [
@@ -1262,6 +1278,10 @@
    ],
    "act": "A large, untapped retail base: payroll giving and matching can channel everyday generosity to credible NGOs.",
    "src": [
+    [
+     "CSIP, Ashoka University — How India Gives 2025-26",
+     "https://csip.ashoka.edu.in/how-india-gives-2026/"
+    ],
     [
      "TheCSRUniverse",
      "https://thecsruniverse.com/articles/ashoka-university-s-how-india-gives-2025-26-finds-68-indians-contribute-540-billion-annually"

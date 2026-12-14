@@ -1,0 +1,15 @@
+{
+  // Cloudflare Worker that serves the static site (index.html + data/*.json)
+  // and the visit counter at /api/visits.
+  // "name" must match the Worker's name in the Cloudflare dashboard.
+  "name": "csr-playbookd",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page"
+  }
+  // D1 for the visit counter is added here once the database exists:
+  // "d1_databases": [{ "binding": "DB", "database_name": "playbook-visits", "database_id": "<id>" }]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
   {
@@ -37,6 +37,15 @@
    "summary": "Parliamentary Affairs Minister Kiren Rijiju announced on 5 Dec 2026 that both Houses will sit from 21 to 30 Dec (about seven working days). The government has not yet published its list of bills, and early reports do not name the Corporate Laws (Amendment) Bill, 2026 or the Companies (Amendment) Bill, 2025. The proposed CSR changes in those bills remain pending and are not law.",
    "source": "Nation Press",
    "url": "https://www.nationpress.com/national/winter-session-from-dec-21-to-30-says-rijiju"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Mumbai allows Section 80G on CSR donations and deletes Section 14A disallowances (Capri Global Advisory Services, AYs 2017-18, 2018-19, 2020-21)",
+   "summary": "The tribunal allowed the 80G deduction on donations made under the CSR obligation. It also struck down the AO's Rule 8D disallowances for all three years because no Section 14A(2) satisfaction had been recorded.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/itat-mumbai-deletes-section-14a-disallowance-section-80g-deduction-csr-donations.html"
   },
   {
    "date": "2026-12-03",
@@ -442,6 +451,15 @@
    "summary": "A donation to an approved foundation, disallowed as a business expense because it was CSR, was held eligible for Section 80G: the Section 37 Explanation 2 restriction does not block the separate 80G deduction.",
    "source": "Taxscan",
    "url": "https://www.taxscan.in/top-stories/csr-donation-to-approved-institution-eligible-for-income-tax-deduction-despite-restriction-us-37-itat-allows-2260-lakh-deduction-1446226"
+  },
+  {
+   "date": "2026-05-18",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Mumbai: CSR donations still qualify for Section 80G (JM Financial Credit Solutions, AYs 2018-19 and 2020-21)",
+   "summary": "Overturning the AO and CIT(A), the tribunal held that the CSR bar in Explanation 2 to Section 37(1) applies only to the business deduction, not to Chapter VI-A. It directed the AO to allow the claim after verification; only Swachh Bharat Kosh and Clean Ganga Fund contributions stay excluded.",
+   "source": "ITATonline",
+   "url": "https://itatonline.org/digest/jm-financial-credit-solutions-ltd-v-dcit-www-itatonline-org/"
   },
   {
    "date": "2026-03-23",

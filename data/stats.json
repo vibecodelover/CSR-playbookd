@@ -961,7 +961,8 @@
     "Youth unemployment rises sharply with education — 8.8% for higher-secondary vs 25.9% for graduates — so work exposure matters as much as more classes.",
     "95% of groundwater CSR goes to recharge and source sustainability; demand management and water-use efficiency get little.",
     "India spends about 0.84% of GDP on R&D vs 2.5–5% in leading innovation economies.",
-    "Three shifts: keep reassessing through data and learning loops, move closer to persistent needs other capital won't reach, and act as a multiplier through partnerships and technology."
+    "Three shifts: keep reassessing through data and learning loops, move closer to persistent needs other capital won't reach, and act as a multiplier through partnerships and technology.",
+    "CSR clusters around plants and offices: 193 districts get three-quarters of all CSR, and only 3 of 54 high-poverty districts are among the top recipients."
    ],
    "act": "Use CSR's patience and appetite for risk on neglected gaps — heart disease, school-to-work exposure, groundwater demand and R&D.",
    "src": [
@@ -980,6 +981,10 @@
     [
      "Business Standard",
      "https://www.business-standard.com/content/press-releases-ani/where-csr-funding-falls-short-of-india-s-biggest-challenges-sattva-consulting-report-identifies-five-areas-for-catalytic-impact-126111900354_1.html"
+    ],
+    [
+     "Outlook Business",
+     "https://www.outlookbusiness.com/spotlight/pr-wire/indias-csr-spending-reaches-rs-40794-crore-in-fy25-funding-remains-unevenly-distributed-against-need-sattva-consulting-report"
     ]
    ]
   },
@@ -1141,49 +1146,6 @@
     [
      "Full report (PDF)",
      "https://www.sattva.co.in/wp-content/uploads/2026/07/A-decade-of-green-spending-What-₹17000-crores-of-environmental-CSR-reveals-about-corporate-India-1.pdf"
-    ]
-   ]
-  },
-  {
-   "id": "sattva",
-   "name": "State of CSR (FY25 update)",
-   "sub": "India CSR report on FY25 filings",
-   "org": "Sattva Consulting",
-   "date": "2026-04",
-   "sdg": 16,
-   "url": "https://www.sattva.co.in/sattva-annual-csr-report/",
-   "sample": "MCA CSR filings, FY15–FY25",
-   "stats": [
-    [
-     "₹40,794 cr",
-     "CSR spend in FY25, a record"
-    ],
-    [
-     "193",
-     "districts receive three-quarters of all CSR"
-    ],
-    [
-     "3 of 54",
-     "high-poverty districts are among the top recipients"
-    ],
-    [
-     "₹3,661 cr",
-     "CSR from Global Capability Centres in FY25"
-    ]
-   ],
-   "take": [
-    "CSR follows plants and offices: about 60% of manufacturing CSR stays in plant districts.",
-    "Shifting just 5% of CSR could triple funding to high-need districts."
-   ],
-   "act": "Add a need lens to geography — aspirational and high-poverty districts are underfunded.",
-   "src": [
-    [
-     "Sattva — annual CSR report",
-     "https://www.sattva.co.in/sattva-annual-csr-report/"
-    ],
-    [
-     "Outlook Business",
-     "https://www.outlookbusiness.com/spotlight/pr-wire/indias-csr-spending-reaches-rs-40794-crore-in-fy25-funding-remains-unevenly-distributed-against-need-sattva-consulting-report"
     ]
    ]
   },

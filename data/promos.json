@@ -1,0 +1,30 @@
+{
+  "_readme": "Playbook Pro promo cards. Keep live=false until Pro launches; preview any time with ?promo=preview. Scheduled update tasks must not edit this file.",
+  "live": false,
+  "pro_url": "https://pro.csrplaybookindia.org/",
+  "label": "Playbook Pro",
+  "dismiss_days": 30,
+  "promos": [
+    {"id": "news-deadlines", "tab": "whats-new", "title": "Turn every rule change into a dated to-do",
+     "text": "Playbook Pro tracks Board approvals, Unspent CSR Account transfers and CSR-2 filing for each of your projects, with reminders before each due date.",
+     "cta": "See the compliance tracker", "path": "#deadlines"},
+    {"id": "insights-register", "tab": "statistics", "title": "Track every project, tranche and rupee",
+     "text": "Keep your whole CSR portfolio in one project register and turn it into a Board-ready CSR committee report in a click.",
+     "cta": "See the project register", "path": "#register"},
+    {"id": "compliance-csr2", "tab": "compliance", "title": "Fill Form CSR-2 straight from your project register",
+     "text": "Laid out section by section like the MCA e-form, with the 2% obligation, the 5% overhead cap and unspent transfers worked out for you.",
+     "cta": "See the CSR-2 builder", "path": "#csr2"},
+    {"id": "awards-evidence", "tab": "awards", "title": "Award entries are won on evidence",
+     "text": "The impact logframe and impact assessment planner keep outputs, outcomes and proof in one place, ready for any nomination form.",
+     "cta": "See the impact templates", "path": "#impact"},
+    {"id": "ngos-partners", "tab": "ngos", "title": "From shortlist to signed MOU",
+     "text": "Run a 16-point NGO due diligence check, release tranches against milestones and keep every partner document together.",
+     "cta": "See the partner templates", "path": "#partners"},
+    {"id": "vol-tracker", "tab": "volunteering", "title": "Show what your volunteers achieved",
+     "text": "Log hours, people and outcomes by programme, and keep employee volunteering separate from CSR spend as the rules require.",
+     "cta": "See the volunteering tracker", "path": "#volunteering"},
+    {"id": "esg-brsr", "tab": "esg", "title": "BRSR Core and GHG inventory, ready to fill",
+     "text": "25 BRSR Core KPIs with assurance-ready evidence fields, plus a Scope 1, 2 and 3 emissions inventory.",
+     "cta": "See the ESG templates", "path": "#esg"}
+  ]
+}

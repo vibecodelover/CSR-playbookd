@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-15",
+   "tag": "CSR",
+   "region": "India",
+   "title": "VPR Mining CSR gives ₹1 crore of computers to Nellore welfare hostels",
+   "summary": "Under the Vidya Vasathi Vikasam programme, Nellore MP Vemireddy Prabhakar Reddy and Kovur MLA Vemireddy Prashanthi Reddy handed 100 desktops and 100 printers, worth about ₹1 crore and funded through VPR Mining's CSR, to SC, ST and BC welfare hostels. The district collector set out a two-phase plan covering 155 schools and hostels, with ₹20 crore needed for Phase-I repairs, ₹6.5 crore pledged by donors so far and a gap of about ₹28 crore.",
+   "source": "The Hans India",
+   "url": "https://www.thehansindia.com/news/cities/nellore/vpr-extends-rs-1-crore-support-for-welfare-hostels-under-vvv-1151732"
+  },
+  {
+   "date": "2026-12-14",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Hindustan Shipyard funds heart screening for 1,200 Visakhapatnam police personnel",
+   "summary": "Defence PSU Hindustan Shipyard Limited has committed ₹12 lakh from its CSR budget for coronary artery calcium screening of 1,200 Visakhapatnam City Police personnel aged over 40, delivered with Neuberg Diagnostics–Vijaya Medical Centre. The programme was launched on 12 December in the presence of Andhra Pradesh Home Minister Vangalapudi Anitha and the city police commissioner.",
+   "source": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/csr/hsl-csr-cardiac-screening-1200-visakhapatnam-police-personnel-258282/"
+  },
+  {
+   "date": "2026-12-14",
+   "tag": "CSR",
+   "region": "India",
+   "title": "ONGC gives a produce vehicle to Mokokchung market committee to help Nagaland farmers",
+   "summary": "ONGC's Jorhat Asset handed a pick-up vehicle, a ₹12.59 lakh CSR outlay, to the Agricultural Produce Market Committee in Mokokchung, Nagaland. It will be used to move farm produce to market and is expected to benefit around 150 farmers and market stakeholders.",
+   "source": "PSU Connect",
+   "url": "https://www.psuconnect.in/corporate-social-responsibility/ongc-hands-over-bolero-pick-up-to-mokokchung-apmc-under-csr-to-support-nagaland-farmers/69332"
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Hindustan Zinc's renewable power use rises to 892 million units in FY26",
+   "summary": "The Vedanta group company sourced 892 million units of renewable electricity in FY26, up from 632 million units a year earlier, with 519 MU coming through a 530 MW round-the-clock supply deal with Serentica Renewables. It targets 70% renewable electricity by FY28; its Pantnagar metal and alloy plants already run fully on renewables. Its SBTi-validated goals are a 50% cut in Scope 1 and 2 and 25% in Scope 3 emissions by 2030 versus 2020, and net zero by 2050.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/hindustan-zinc-renewable-electricity-892-million-units-fy26/"
+  },
+  {
+   "date": "2026-12-12",
+   "tag": "CSR",
+   "region": "India",
+   "title": "NALCO and ALIMCO give assistive devices to 78 visually impaired students in Bhubaneswar",
+   "summary": "At a camp at the Bhima Bhoi government vocational school for the visually impaired, NALCO and ALIMCO distributed smart canes, braille kits and screen-reading phones to 78 students. A braille embosser and five AI-powered scanning and reading devices were also installed at the school.",
+   "source": "PSU Connect",
+   "url": "https://www.psuconnect.in/corporate-social-responsibility/nalco-distributes-assistive-devices-to-78-visually-impaired-students/69286"
+  },
   {
    "date": "2026-12-12",
    "tag": "CSR",
@@ -676,51 +721,6 @@
    "summary": "Cumulative green, social, sustainability and SLB debt spans 193 deals; annual issuance dropped to $4.5 billion in 2025 from $11.7 billion in 2024, while sovereign green bonds raised ₹20,000 crore.",
    "source": "ESG News Earth",
    "url": "https://www.esgnews.earth/latest-news/indias-sustainable-debt-hits-60-5-billion/23355.html"
-  },
-  {
-   "date": "2026-12-01",
-   "tag": "Event",
-   "region": "India",
-   "title": "8th IFCCI CSR Conclave honours HCLFoundation, Pernod Ricard India and L'Oréal India projects",
-   "summary": "The Indo-French chamber's conclave in New Delhi on 27 November gave Impact Equation Awards across eight categories (sponsored release).",
-   "source": "Business Standard (ANI/PNN)",
-   "url": "https://www.business-standard.com/amp/content/press-releases-ani/indo-french-businesses-champion-transformative-social-impact-at-the-8th-ifcci-csr-conclave-impact-equation-awards-2026-126120100770_1.html"
-  },
-  {
-   "date": "2026-12-01",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Mars signs 15-year California renewables deal to cut emissions across its value chain",
-   "summary": "The long-term power purchase agreement is designed to extend clean electricity beyond Mars's own operations to its supply chain.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/mars-signs-15-year-u-s-renewables-deal-to-expand-clean-energy-across-the-value-chain/"
-  },
-  {
-   "date": "2026-12-01",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "EU agrees to extend CBAM carbon border tax to 417 downstream products",
-   "summary": "A provisional deal between EU lawmakers and member states widens the Carbon Border Adjustment Mechanism well beyond the Commission's 180-product proposal, more than doubling covered imports to about €265 billion a year. The new products would be covered from 2028, pending formal adoption — relevant for Indian steel and aluminium exporters.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products/"
-  },
-  {
-   "date": "2026-12-01",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Net-Zero Asset Owner Alliance keeps its pledge but drops the explicit 2050 portfolio requirement",
-   "summary": "The 85-member, $10.5 trillion alliance adopted governance reforms, including an observer status giving asset owners three years to become full signatories. Its new commitment statement retains net zero as a goal while removing the explicit 2050 portfolio target, as other climate alliances have disbanded or scaled back.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/10-5-trillion-asset-owner-alliance-retains-net-zero-portfolio-commitment/"
-  },
-  {
-   "date": "2026-12-01",
-   "tag": "CSR",
-   "region": "India",
-   "title": "MakeMyTrip Foundation and Varanasi Smart City sign up for the 'Nirmal Kashi' sanitation project",
-   "summary": "Under an MoU, the foundation will design and install 15 biodigester public toilet blocks at the ghats and 500 large stainless-steel dustbins, while Varanasi Smart City Limited takes over cleaning, maintenance and waste collection — a split that builds in post-handover upkeep.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/makemytrip-foundation-varanasi-smart-city-partner-to-strengthen-waste-management-and-sanitation"
   }
  ]
 }

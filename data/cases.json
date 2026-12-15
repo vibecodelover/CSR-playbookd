@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -28,6 +28,15 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-13",
+   "who": "Eastern India Construction Pvt Ltd — ROC Cuttack",
+   "type": "CSR-2 not filed",
+   "what": "Form CSR-2 for FY 2021-22, due by 31 Mar 2023, was filed only on 11 Jul 2026 — a breach of Rule 12(1B) of the Companies (Accounts) Rules, 2014.",
+   "result": "ROC penalty of ₹2,00,000 under Section 450 (as reported in a compliance digest; order number not given). Lesson: a late CSR-2 still draws the maximum Section 450 penalty even after it is eventually filed.",
+   "url": "https://www.akandpartners.in/post/corporate-compliance-digest-december-14-2026",
+   "src": "AK & Partners compliance digest"
+  },
   {
    "date": "2026-12-10",
    "who": "Alps Digital Devices Ltd — ROC (disclosed in IPO RHP)",

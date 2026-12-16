@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-15",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Maharashtra to set up a state CSR authority with branches in every district",
+   "summary": "Chief Minister Devendra Fadnavis told the assembly in Nagpur that the body will link companies with district-level needs, and that the state will ask the Union corporate affairs ministry to tie CSR spending to the regions where the money is generated. BJP MLA Sudhir Mungantiwar objected that it would centralise power, while other members said CSR money is concentrated in Mumbai and Pune and bypasses districts such as Gadchiroli and Nandurbar.",
+   "source": "Nation Press",
+   "url": "https://www.nationpress.com/all/mungantiwars-midas-touch-dig-at-own-govt"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Walmart Foundation says it is over 85% of the way to its 1 million Indian smallholders goal",
+   "summary": "The foundation has given more than $31 million in grants since 2023 towards its 2028 target, through programmes designed to reach 880,000 farmers via 799 farmer producer organisations, with women making up over half of intended beneficiaries. The figures are self-reported.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/walmart-foundation-reaches-over-85-of-its-goal-to-support-1-million-smallholder-farmers-in-india"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "EU carbon market reform slips to 2027 after environment ministers fail to agree",
+   "summary": "Talks in Brussels on 11 December ran past midnight without a common position on revising the Emissions Trading System, with Italy leading the opposition over de-industrialisation fears. Negotiations resume under Lithuania's Council presidency from January, and both Council and Parliament still need positions before final talks can start.",
+   "source": "Carbon Herald",
+   "url": "https://carbonherald.com/eu-carbon-market-overhaul-delayed-after-member-states-reach-impasse/"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "GRI asks the ISSB to bring its nature reporting proposal closer to GRI standards",
+   "summary": "Responding to the ISSB's consultation on a nature-related Practice Statement, GRI said about 4,500 large and listed companies already report with its nature standards, including GRI 101: Biodiversity. It also urged governments to base nature reporting rules on both GRI and ISSB standards.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements/"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Vehicle recycler CERO earns 1,910 carbon credits from four scrapping facilities",
+   "summary": "The Mahindra Accelo–MSTC joint venture secured the credits under the Cercarbono standard in the first phase of a programme with Meta Materials Circular Markets. It expects roughly 5,400 to 6,000 credits for FY2026-27 and more than 10,000 in total by FY2027-28.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/cero-secures-1-910-carbon-credits-for-vehicle-recycling-in-first-phase-of-programme-with-mmcm"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Marico lifts renewables to 77.3% of operational energy; two plants certified carbon neutral",
+   "summary": "The FY2025-26 share is up from 72.68% a year earlier, while total energy use fell 6.8%. The Jalgaon and Perundurai plants were certified carbon neutral, and the company spent ₹7.7 crore on more than 26 energy conservation initiatives.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/marico-renewable-energy-carbon-neutral-plants/"
+  },
   {
    "date": "2026-12-15",
    "tag": "CSR",
@@ -10,6 +64,24 @@
    "summary": "Under the Vidya Vasathi Vikasam programme, Nellore MP Vemireddy Prabhakar Reddy and Kovur MLA Vemireddy Prashanthi Reddy handed 100 desktops and 100 printers, worth about ₹1 crore and funded through VPR Mining's CSR, to SC, ST and BC welfare hostels. The district collector set out a two-phase plan covering 155 schools and hostels, with ₹20 crore needed for Phase-I repairs, ₹6.5 crore pledged by donors so far and a gap of about ₹28 crore.",
    "source": "The Hans India",
    "url": "https://www.thehansindia.com/news/cities/nellore/vpr-extends-rs-1-crore-support-for-welfare-hostels-under-vvv-1151732"
+  },
+  {
+   "date": "2026-12-14",
+   "tag": "CSR",
+   "region": "India",
+   "title": "MetLife Foundation takes its anti-stubble-burning project to 45 villages in Fatehabad, Haryana",
+   "summary": "Project Samriddhi, run with PNB MetLife and the Foundation for Development Initiative, began in Jind in 2024 and reports reaching 19,000 farmers there and keeping over 15,000 tonnes of crop residue from being burnt. The article cites satellite data showing 36 paddy fires in Fatehabad in 2026, against 579 in 2023. The grant amount was not disclosed.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/metlife-foundation-project-samriddhi-fatehabad/"
+  },
+  {
+   "date": "2026-12-14",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Signify lights up 58 border villages in Arunachal Pradesh's Changlang district",
+   "summary": "Its Har Gaon Roshan CSR programme has installed more than 1,000 LED streetlights along the Indo-Myanmar border, reaching nearly 23,000 residents. The work was done with Tarq Foundation, the district administration and Assam Rifles, and over 100 local people were trained in upkeep.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/signify-extends-har-gaon-roshan-initiative-to-58-villages-along-indo-myanmar-border-in-arunachal-pradesh"
   },
   {
    "date": "2026-12-14",
@@ -649,78 +721,6 @@
    "summary": "The EFRAG board asked its technical group to replace the draft 'mixed approach' with a legal-entity model where entities not materially contributing to the EU market could be excluded only with evidence; final advice to the Commission is due in January 2027.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies/"
-  },
-  {
-   "date": "2026-12-02",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "EIB launches ClimateSET, a free physical climate-risk screening tool for investors",
-   "summary": "Built with ECMWF on Copernicus data, the tool screens up to ten locations for four hazard categories under two climate scenarios; the EIB pitches it alongside its plan for at least €30 billion of adaptation finance by 2030.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/eib-launches-free-physical-climate-risk-assessment-solution-for-investors/"
-  },
-  {
-   "date": "2026-12-02",
-   "tag": "CSR",
-   "region": "India",
-   "title": "BC Jindal Foundation's community libraries cross 20,000 users as group plans ₹43 crore CSR outlay",
-   "summary": "Libraries in Nalwa and Belur now average more than 300 visitors a day; the BC Jindal Group says it will invest about ₹43 crore in CSR across India in FY 2026-27.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/bc-jindal-foundation-community-libraries-reach-more-than-20-000-people"
-  },
-  {
-   "date": "2026-12-02",
-   "tag": "CSR",
-   "region": "India",
-   "title": "DiverseAbility Founders Lab opens India accelerator for founders with disabilities",
-   "summary": "A 12-week programme for 10 revenue-earning startups ends in a Demo Day; applications close 20 December. The organisers note disability gets under 1% of India's CSR spend.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/dafl-opens-accelerator-for-founders-with-disabilities-invites-applications-for-first-cohort"
-  },
-  {
-   "date": "2026-12-02",
-   "tag": "CSR",
-   "region": "India",
-   "title": "DS Group scales its 'Pallu Protection' anti-pollution filters for women farmers to 100 Baghpat villages",
-   "summary": "Phase 2 expands from seven to 100 villages in western Uttar Pradesh; around 11,000 washable nano-fibre filters have been handed out, with high adoption reported in phase 1.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/ds-group-expands-pallu-protection-equipment-initiative-to-100-villages-in-baghpat"
-  },
-  {
-   "date": "2026-12-02",
-   "tag": "CSR",
-   "region": "India",
-   "title": "boAt launches Next Wave Fund backing sport, heritage, child welfare and disability inclusion",
-   "summary": "Initial partners include Minerva Academy FC, Anahad Foundation, St. Jude India ChildCare Centres and CAAI, pairing grants with the brand's digital reach.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/boat-launches-next-wave-fund-to-support-talent-and-inclusion-across-india"
-  },
-  {
-   "date": "2026-12-02",
-   "tag": "CSR",
-   "region": "India",
-   "title": "India Yamaha Motor builds a school, girls' basketball courts and CCTV network in western UP",
-   "summary": "A new government primary school building in Surajpur serves 300+ pupils, two courts in Anupshahr target 4,000+ girls, and 16 CCTV cameras cover about 50,000 residents.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/india-yamaha-motor-strengthens-education-and-community-infrastructure-in-uttar-pradesh"
-  },
-  {
-   "date": "2026-12-01",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Global CCS Institute report flags India's ₹20,000 crore five-year carbon-capture outlay",
-   "summary": "India's commitment covers five hard-to-abate sectors, yet the country still has no commercial-scale CCS plant on the global roster, which grew 13% to 832 projects with 113 operating facilities capturing 68 Mtpa.",
-   "source": "ESG News",
-   "url": "https://www.esgnews.earth/latest-news/india-bets-%E2%82%B920000-crore-on-carbon/23350.html"
-  },
-  {
-   "date": "2026-12-01",
-   "tag": "ESG",
-   "region": "India",
-   "title": "CBI–NSE report: India's aligned sustainable debt reaches $60.5 billion, but 2025 issuance fell sharply",
-   "summary": "Cumulative green, social, sustainability and SLB debt spans 193 deals; annual issuance dropped to $4.5 billion in 2025 from $11.7 billion in 2024, while sovereign green bonds raised ₹20,000 crore.",
-   "source": "ESG News Earth",
-   "url": "https://www.esgnews.earth/latest-news/indias-sustainable-debt-hits-60-5-billion/23355.html"
   }
  ]
 }

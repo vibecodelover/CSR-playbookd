@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -47,6 +47,15 @@
    "src": "Multibagg (RHP summary)"
   },
   {
+   "date": "2026-12-08",
+   "who": "BS Mining Corporation Pvt Ltd — ROC Cuttack",
+   "type": "CSR-2 not filed",
+   "what": "Form CSR-2 for FY 2020-21 was not filed by the due date — a breach of Rule 12(1B) of the Companies (Accounts) Rules, 2014.",
+   "result": "ROC penalty of ₹2,00,000 under Section 450 (as reported in a compliance digest; order number and any officer penalties not given).",
+   "url": "https://www.akandpartners.in/post/corporate-compliance-digest-december-07-2026",
+   "src": "AK & Partners compliance digest"
+  },
+  {
    "date": "2026-12-07",
    "who": "Educational institution, Dholpur (Rajasthan) — Dholpur Cyber Police",
    "type": "Fraud invoking CSR",
@@ -72,6 +81,15 @@
    "result": "All balances transferred to a Schedule VII fund on 13 Jun 2026 and a restatement adjustment made; no penalty or compounding disclosed yet.",
    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/the-company-cleared-delayed-csr-drhp-cmx38hffz000gydphiiv26ga3",
    "src": "Multibagg (DRHP summary)"
+  },
+  {
+   "date": "2026-10-21",
+   "who": "BLS Polymers Ltd — RD / ROC (disclosed in IPO RHP)",
+   "type": "Unspent not transferred",
+   "what": "Required CSR for FY 2021-22 was neither spent nor moved to a Schedule VII fund by 30 Sep 2022, and the board report did not mention it (amount not given).",
+   "result": "Regional Director dismissed the compounding application on 8 Jul 2026, saying the default belongs under Section 454 adjudication; the company re-filed on 24 Sep 2026, outcome pending. Lesson: CSR shortfalls go to adjudication, not compounding.",
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/bls-polymers-records-compliance-lapses-rhp-cmvhvr6hj000559phqevlnwbh",
+   "src": "Multibagg (RHP summary)"
   },
   {
    "date": "2026-10-05",
@@ -171,6 +189,15 @@
    "result": "Penalty under Section 450: ₹10,000 on the company and ₹10,000 on the certifying director.",
    "url": "https://taxguru.in/?p=1061332",
    "src": "TaxGuru"
+  },
+  {
+   "date": "2026-07-17",
+   "who": "HOPE – Help For All Foundation (NGO) — Jamshedpur Cyber Police",
+   "type": "Fraud invoking CSR",
+   "what": "Fraudsters allegedly promised the NGO CSR funding, had it open a current account and took its cheque book and SIM for 'verification'; about ₹3 crore was then moved through the account in five days.",
+   "result": "One alleged main accused arrested; police are looking for other gang members. Lesson: never hand over cheque books, SIMs or banking access to a would-be CSR funder.",
+   "url": "https://thenews24live.com/big-action-by-jamshedpur-cyber-police-station-main-accused-arrested-in-case-of-fraud-of-rs-3-crore-from-ngos-account/",
+   "src": "The News24 Live (Hindi)"
   },
   {
    "date": "2026-07-17",

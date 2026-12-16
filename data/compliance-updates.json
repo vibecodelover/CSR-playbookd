@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
   {
@@ -19,6 +19,24 @@
    "summary": "A 9 Dec 2026 report says the Bill (introduced 23 Mar 2026) may be taken up in the 21–30 Dec Winter Session, but no listing or passage date is confirmed. Among its changes, the CSR net-profit trigger would rise from ₹5 crore to ₹10 crore; the JPC backed writing the ₹10 crore figure into the Act rather than leaving it to notification. Until passed and notified, the ₹5 crore threshold still applies.",
    "source": "SetIndiaBiz",
    "url": "https://www.setindiabiz.com/news/corporate-laws-bill-winter-session-ciirp-ibc-rules"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Global",
+   "status": "Draft",
+   "title": "EU consults on a limited assurance standard for CSRD sustainability reports",
+   "summary": "The European Commission opened a targeted consultation on 12 Nov 2026 on the limited assurance standard auditors would use for CSRD reports. It builds on ISSA 5000 with EU-specific changes advised by the audit regulators' body CEAOB, which suggests applying it to periods starting on or after 15 Dec 2027, with early use allowed. Feedback closes 18 Jan 2027 and the Commission must adopt the standard by 1 Jul 2027. Relevant to Indian groups with EU entities in CSRD scope.",
+   "source": "Freshfields",
+   "url": "https://www.freshfields.com/en/our-thinking/blogs/sustainability/esg-insights-december-2026-102odu2"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Delhi allows ₹1.97 crore Section 80G claim on CSR spend (AT&T Global Network Services India, AY 2018-19)",
+   "summary": "The tribunal rejected the tax department's argument that mandatory CSR lacks the voluntariness needed for Section 80G, following earlier rulings such as Goldman Sachs and FNF India. Transfer-pricing issues were sent back for fresh examination.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/csr-donations-deductible-80g-telecom-licence-fees-amortisable-35abb-itat-delhi-2.html"
   },
   {
    "date": "2026-12-08",
@@ -73,6 +91,15 @@
    "summary": "Following the InterGlobe line of rulings, the tribunal allowed a ₹55.4 lakh Section 80G deduction on donations counted towards CSR and sent transfer-pricing figures back for recomputation.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/income-tax/itat-delhi-section-80g-deduction-eligible-csr-donations-directs-transfer-pricing-recalculation.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Mumbai quashes Section 263 revision over 80G claim on CSR donations (Jeevandeep Edumedia, AY 2020-21)",
+   "summary": "The company claimed ₹12.49 lakh under Section 80G, half of ₹24.98 lakh given to 14 charitable institutions. The tribunal set aside the revision because the assessing officer had already examined the claim and taken a tenable view. Lesson: keep donation records and replies to tax queries on file.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/jeevandeep-edumedia-pvt-pcit-6-itat-mumbai.html"
   },
   {
    "date": "2026-11-30",

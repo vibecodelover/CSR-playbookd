@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-16",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "European Commission proposes a Circular Economy Act to lift recycling and simplify waste rules",
+   "summary": "The package is expected to add 42 million tonnes of recycling a year and cut companies' compliance costs by €3.8 billion annually. A new e-waste regulation would replace the WEEE Directive to recover more critical raw materials. The EU's circular material use rate was only 11.8% in 2023.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/eu-commission-launches-circular-economy-act/"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Maharashtra panel to study a Dubai-style 'NGO City' in Mumbai",
+   "summary": "Industries Minister Uday Samant said an expert committee led by the Chief Secretary will report within 60 to 90 days. The idea is modelled on Dubai Humanitarian, a hub of around 80 members including UN organisations, and the panel will draw officials from eight state departments.",
+   "source": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/maharashtra-ngo-city-mumbai-chief-secretary-panel-258744/"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "CSR",
+   "region": "India",
+   "title": "PepsiCo India to train 5,000 young people for food processing jobs with FICSI and NIFTEM",
+   "summary": "The 60-hour pre-apprenticeship course will run in Uttar Pradesh, Madhya Pradesh, Assam and Tamil Nadu, covering food safety, quality standards and workplace readiness. It aims to place at least 90% of certified participants in apprenticeships.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/pepsico-india-partners-with-ficsi-and-niftem-to-skill-5-000-youth-for-food-processing-sector"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Nestlé India's Project Hilldaari now manages waste in 10 tourist destinations",
+   "summary": "Shimla and Theog are among the newer locations. The company says the programme, launched in 2020, has diverted more than 66,000 tonnes of waste from landfills, reached 1.46 lakh households and supported over 1,500 sanitation workers.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/nestl-india-strengthens-community-led-waste-management-across-10-tourist-destinations-through-project-hilldaari"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Parliamentary petitions panel discusses steering CSR money only to free public healthcare",
+   "summary": "At a study visit in Tirupati, where SJVN's chief presented the company's healthcare CSR work, the Committee on Petitions discussed changing CSR norms so that funds go exclusively to free public health facilities, including AIIMS-like institutions in every district. This is a discussion, not a rule change.",
+   "source": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/sjvn-cmd-bhupender-gupta-healthcare-csr-initiatives-258938/"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Yamaha equips Kanchipuram's government cancer hospital and funds traffic signals",
+   "summary": "India Yamaha Motor's CSR gave laboratory equipment and two ICU ventilators to the Arignar Anna Memorial Cancer Hospital. It also supported new signals at two junctions in the SIPCOT industrial park at Vallam Vadagal.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/yamaha-strengthens-public-healthcare-and-road-safety-infrastructure-in-kanchipuram"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Four Indian climate startups complete Google DeepMind's first AI for the Planet accelerator",
+   "summary": "Climitra Carbon, Terrastack, Varaha and Farmers for Forests were part of a 16-member Asia-Pacific cohort that finished with a demo day in Singapore on 10 December. Their work spans grassland restoration, farm credit and carbon removal.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/four-indian-startups-apply-frontier-ai-to-grassland-restoration-farm-credit-and-carbon-removal"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Eight US states sue over $1.1 billion deal to cancel a New York offshore wind project",
+   "summary": "The attorneys general, led by New York's Letitia James, want a court to declare unlawful an August agreement paying RWE to give up its Community Wind lease. The project was expected to deliver up to 2.8 GW, with first power in 2030.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/trump-administration-sued-by-8-states-for-deal-paying-1-1-billion-to-cancel-new-york-offshore-wind-project/"
+  },
   {
    "date": "2026-12-15",
    "tag": "CSR",
@@ -649,78 +721,6 @@
    "summary": "CDP says 1,023 companies earned at least one A score this cycle, about 6% of those scored versus 4% in 2025. The 'Triple A' group with top marks on climate, water and forests rose by over 40% to 39; Asia-Pacific logged 466 climate A scores.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores/"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "EU brokers €120 million of carbon removal purchases from buyers including Deloitte and Salesforce",
-   "summary": "An EU-facilitated scheme has lined up roughly €120 million in investment commitments for carbon removal projects from corporate buyers such as Deloitte and Salesforce.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce/"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "ESG",
-   "region": "India",
-   "title": "10,000 hotel keys across 65 projects now registered under IGBC's green hotels rating",
-   "summary": "A Ministry of Tourism official urged developers to build sustainability in at the planning stage as branded hotel supply is projected to grow from about 1.6 lakh to 5 lakh keys; industry voices pointed to operating-cost savings and the need for measurable standards.",
-   "source": "ESG News",
-   "url": "https://www.esgnews.earth/latest-news/10000-hotel-keys-adopt-green-ratings/23409.html"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "US SEC says investment advisers can agree with clients not to vote proxies",
-   "summary": "New guidance supplementing the 2019 fiduciary-duty framework lets advisers decline proxy-voting authority or adopt limited, mirror or pass-through voting, the latest in a series of SEC moves on proxy advisers and shareholder proposals.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/sec-says-investment-advisers-not-required-to-vote-proxies-if-clients-agree/"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "EcoVadis and Accenture launch a framework to put a return figure on sustainable procurement",
-   "summary": "Pilots with more than 10 global companies in seven industries modelled net value of roughly $287,000 to $3 million and estimated ROI of 162% to 874%, combining supplier data with Accenture benchmarks.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/ecovadis-launched-new-framework-to-calculate-roi-of-sustainable-procurement/"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "HSBC opens a $1 billion transition credit facility for clean power and EV firms in Mexico",
-   "summary": "The Plan México Sustainability & Transition Credit Facility targets clean generation and transport electrification; HSBC says it mobilised a record $102 billion in sustainable finance in 2025.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies/"
-  },
-  {
-   "date": "2026-12-02",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Lenskart Foundation study: 82% of rural Drishti beneficiaries had never had an eye test",
-   "summary": "An impact assessment of 1,500 beneficiaries in Rajasthan, Bihar, Jharkhand and UP found most had never been screened; the programme's 1,000-plus 'Drishti Didis' have screened over 10.6 lakh people in 940 villages and handed out 48,000 free spectacles.",
-   "source": "Tripura Star News",
-   "url": "https://www.tripurastarnews.com/8-in-10-rural-beneficiaries-had-never-had-an-eye-test-lenskart-foundations-drishti-report-highlights-vision-care-gap-in-rural-india/"
-  },
-  {
-   "date": "2026-12-02",
-   "tag": "CSR",
-   "region": "India",
-   "title": "ICICI Foundation commits ₹500 crore to IISc for cancer care and research",
-   "summary": "Under an MoU signed in Bengaluru, the grant funds about 70,000 sq ft at IISc's upcoming hospital, including an advanced oncology research centre, an oncology ward, nuclear medicine and equipment such as an MR-Linac, PET-CT and SPECT-CT, plus digital links between patient records and research.",
-   "source": "The Pioneer",
-   "url": "https://dailypioneer.com/india/icici-foundation-commits-rs-500-cr-to-iisc-for-cancer-care-research"
-  },
-  {
-   "date": "2026-12-02",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "EFRAG weighs a global-by-default approach in CSRD standards for non-EU companies",
-   "summary": "The EFRAG board asked its technical group to replace the draft 'mixed approach' with a legal-entity model where entities not materially contributing to the EU market could be excluded only with evidence; final advice to the Commission is due in January 2027.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies/"
   }
  ]
 }

@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-16",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Corporate law amendment bill named among likely Winter Session business",
+   "summary": "News24 reported on 16 Dec 2026 that a 'Corporate Law Amendment Bill' is among the bills likely to be taken up in the 21–30 Dec session. It cites no official list and does not say whether passage is planned. PRS still shows the Corporate Laws (Amendment) Bill, 2026 at the JPC-report stage (3 Aug 2026), passed by neither House. The current ₹5 crore net-profit trigger for CSR therefore still applies.",
+   "source": "News24",
+   "url": "https://news24online.com/india/parliament-winter-session-2026-modi-govt-likely-to-push-proposal-to-remove-jailed-pms-cms-after-30-day-custody/963605"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Delhi sets aside Section 263 revision over ₹1.10 crore 80G claim on CSR donations (Mitsubishi Electric Automotive India, AY 2020-21)",
+   "summary": "In an order of 8 Dec 2026 the tribunal restored the original assessment. The assessing officer had raised specific queries on the 80G claim, received a detailed reply and taken a plausible view, so the PCIT could not reopen it for lack of enquiry. Lesson: keep donation receipts and written replies on CSR-linked 80G claims on file.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/section-263-revision-unjustified-plausible-csr-deduction-section-80g-itat-delhi.html"
+  },
   {
    "date": "2026-12-10",
    "type": "SEBI",
@@ -46,6 +64,15 @@
    "summary": "After the Bombay High Court allowed ED custody from 4 to 7 Dec 2026, the Enforcement Directorate questioned the alleged mastermind for four days and produced him in court on 7 Dec. ED alleges part of the CSR money from PSUs and private firms went back to donor companies in cash or via accommodation entries after commissions, and was shown as CSR spend through invoices and utilisation certificates. No charge sheet or bail order is reported yet. Lesson for boards: verify that utilisation certificates match real, on-the-ground work.",
    "source": "Nation Press",
    "url": "https://www.nationpress.com/national/ed-grills-quack-in-indian-rupee200-crore-csr-racket"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Bangalore allows ₹50.9 lakh Section 80G claim on CSR donation (Lowes India, AY 2022-23)",
+   "summary": "The tribunal deleted the disallowance of a 50% deduction claimed on a ₹1.02 crore CSR donation made to a trust for COVID relief. CSR spend stays barred as a business expense under Section 37(1), but an eligible donation can still qualify under Section 80G if that section's own conditions are met.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/csr-donations-eligible-section-80g-deduction-subject-conditions-itat-bangalore.html"
   },
   {
    "date": "2026-12-05",
@@ -514,33 +541,6 @@
    "summary": "CSRD scope narrows to >1,000 employees and >€450m turnover; wave 2 pushed back two years.",
    "source": "Greenstep",
    "url": "https://greenstep.com/articles/csrd-and-omnibus-what-changes-2026/"
-  },
-  {
-   "date": "2025-12-05",
-   "type": "Bill",
-   "status": "Pending",
-   "title": "A Companies (Amendment) Bill, 2025 introduced in Rajya Sabha proposes LOWER CSR thresholds",
-   "summary": "Proposes net worth ₹100 crore, turnover ₹500 crore, net profit ₹3 crore — the opposite direction to the 2026 Bill. Watch both.",
-   "source": "Centre for Advancement of Philanthropy",
-   "url": "https://capindia.in/more-companies-likely-to-come-under-the-mandatory-csr-net/"
-  },
-  {
-   "date": "2025-07-14",
-   "type": "Rule",
-   "status": "In force",
-   "title": "Revised e-Form CSR-1 for registering implementing agencies takes effect",
-   "summary": "More detailed documentation and professional certification for CSR-1 registration.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/company-law/companies-csr-policy-amendment-rules-2025.html"
-  },
-  {
-   "date": "2025-03-28",
-   "type": "SEBI",
-   "status": "In force",
-   "title": "SEBI eases BRSR Core: 'assessment or assurance', value-chain disclosure deferred, green credits added",
-   "summary": "Listed entities may pick third-party assessment instead of assurance; value-chain ESG disclosure deferred.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/?p=955846"
   }
  ]
 }

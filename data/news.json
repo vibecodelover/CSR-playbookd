@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-17",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "ESMA review finds big gaps in companies' net zero and transition plan disclosures",
+   "summary": "Checking 86 issuers' 2026 ESRS E1 statements, ESMA found that of the 60% with a net zero target only 40% matched the ESRS definition. Of the 81% with transition plans, just 19% disclosed every required data point and 44% gave nothing on money allocated to climate action; enforcers will focus on these areas in FY2026 reports.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures/"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "CSR",
+   "region": "India",
+   "title": "IHCL opens a hospitality training centre in Gadchiroli with Tata STRIVE and Lloyds",
+   "summary": "The centre, funded by Lloyds Metals and run with Tata STRIVE and Lloyds Mission for Global Skills & Entrepreneurship, has 109 learners enrolled and aims to reach about 1,500 people in two years. IHCL says it has trained over 56,000 youth since 2020 towards a 1 lakh goal by 2030.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/ihcl-starts-hospitality-training-centre-gadchiroli-maharashtra/"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Hindustan Zinc's drinking water network now serves 30,000 people in 26 Rajasthan villages",
+   "summary": "The CSR water initiative around the company's Rajpura Dariba Complex supplies safe drinking water to more than 30,000 residents across 26 villages.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/hindustan-zinc-rural-drinking-water-rajpura-dariba/"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Adani Foundation eye camp at Dhamra Port screens 1,066 truck drivers",
+   "summary": "A twelve-day camp in Dhamra, Odisha, checked the eyesight of 1,066 truck drivers and provided vision correction, linking driver eye health to road safety.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/adani-foundation-dhamra-port-truck-driver-eye-camp/"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Australia launches A$1.05 billion programme to back sustainable aviation fuel and renewable diesel",
+   "summary": "ARENA's new Cleaner Fuel Program will pay producers of low carbon liquid fuels per unit of output for up to 10 years, aiming to get projects to final investment decision and cut emissions in hard-to-electrify sectors such as aviation and mining.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries/"
+  },
   {
    "date": "2026-12-16",
    "tag": "ESG",
@@ -55,6 +100,15 @@
    "summary": "India Yamaha Motor's CSR gave laboratory equipment and two ICU ventilators to the Arignar Anna Memorial Cancer Hospital. It also supported new signals at two junctions in the SIPCOT industrial park at Vallam Vadagal.",
    "source": "The CSR Universe",
    "url": "https://thecsruniverse.com/articles/yamaha-strengthens-public-healthcare-and-road-safety-infrastructure-in-kanchipuram"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Four global banks commit up to $1 billion to NaBFID for solar and battery storage",
+   "summary": "Citi ($400M), HSBC ($300M), J.P. Morgan ($200M) and MUFG ($100M) are lending to India's infrastructure development bank under a 15-year MIGA guarantee, enough to support roughly 2.4 GW of solar and 2 GWh of battery storage. On-lending terms have not been disclosed.",
+   "source": "ESG News Earth",
+   "url": "https://www.esgnews.earth/latest-news/new-1b-credit-line-backs-solar-storage/23615.html"
   },
   {
    "date": "2026-12-15",
@@ -667,60 +721,6 @@
    "summary": "Jindal Foundation's programme for children with disabilities observed 3 December with cultural performances, a rally across Jindal Township and awards from its fifth annual sports meet.",
    "source": "India CSR",
    "url": "https://indiacsr.in/jindal-asha-disability-day-anugola-inclusion/"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Prayas flags gaps in draft trading rules for India's carbon credit certificates",
-   "summary": "Prayas (Energy Group) urged BEE and Grid Controller of India to tighten the October draft CCC trading procedures, citing undefined categories such as non-obligated purchasers and calling for mandatory public disclosure on the Indian Carbon Market portal.",
-   "source": "ESG News (esgnews.earth)",
-   "url": "https://www.esgnews.earth/latest-news/energy-think-tank-flags-gaps-in-carbon-market-rules/23404.html"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Axis Bank Foundation's disability livelihood drive has trained over 38,000 people",
-   "summary": "On Disability Day, Axis Bank and its foundation reported that Mission4Million had trained 38,156 persons with disabilities across 18 states/UTs with Enable India and Youth4Jobs, alongside inclusive-school projects and support for 76 Asian Para Games athletes.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/axis-bank-and-axis-bank-foundation-expand-disability-inclusion-through-livelihoods-education-and-sport"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Daimler India CV gives ₹1 crore in grants to five social-impact startups via IIM Calcutta",
-   "summary": "DICV awarded ₹20 lakh each to five ventures from its Social Impact Incubation Programme with IIM Calcutta Innovation Park; the cohort nearly doubled its workforce and reports cutting over 32,500 tonnes of CO2e.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/dicv-awards-1-crore-in-grants-to-five-social-impact-startups-through-iim-calcutta-innovation-park-programme"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Lupin keeps CDP 'A' scores for climate and water for a second year",
-   "summary": "The drugmaker retained CDP's top grade in both Climate Change and Water Security, up from B and C ratings in 2023, as CDP's 2026 A List expanded sharply.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/lupin-receives-cdp-s-highest-a-ratings-for-climate-change-and-water-security-for-second-consecutive-year"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "NatWest launches transition loans for hard-to-abate decarbonisation projects",
-   "summary": "The UK bank introduced labelled transition loans for larger corporates whose emission-cutting projects do not yet qualify for green financing, aimed at heavy-emitting sectors.",
-   "source": "ESG News",
-   "url": "https://esgnews.com/natwest-transition-loan-hard-to-abate-sectors/"
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "CDP's 2026 A List grows 18% to 1,023 companies",
-   "summary": "CDP says 1,023 companies earned at least one A score this cycle, about 6% of those scored versus 4% in 2025. The 'Triple A' group with top marks on climate, water and forests rose by over 40% to 39; Asia-Pacific logged 466 climate A scores.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/cdp-reports-18-increase-in-companies-receiving-top-sustainability-reporting-scores/"
   }
  ]
 }

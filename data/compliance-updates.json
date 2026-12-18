@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-17",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Government lists Corporate Laws (Amendment) Bill, 2026 for passage in the Winter Session",
+   "summary": "The government's legislative list for the 21–30 Dec 2026 Winter Session includes the Corporate Laws (Amendment) Bill, 2026 for consideration and passage, alongside six new bills. The bill, which amends the Companies Act, 2013 and the LLP Act, 2008, was introduced in the Lok Sabha on 23 Mar 2026 and reviewed by a JPC that reported on 3 Aug 2026. It is still not law: any change to CSR thresholds or penalties applies only once it is passed by both Houses and notified.",
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/delhi/anti-doping-gst-reforms-among-6-bills-on-cards-as-winter-session-begins-december-21"
+  },
   {
    "date": "2026-12-16",
    "type": "Bill",
@@ -532,15 +541,6 @@
    "summary": "Dismissing the Revenue's appeal, the tribunal confirmed that a CSR donation to an eligible trust can still be deducted under Section 80G for AY 2020-21.",
    "source": "Taxscan",
    "url": "https://www.taxscan.in/top-stories/no-bar-on-deduction-us-80g-for-csr-donation-to-eligible-trust-itat-upholds-29-lakh-relief-to-adani-logistics-1443536"
-  },
-  {
-   "date": "2026-02-24",
-   "type": "Global",
-   "status": "Final",
-   "title": "EU Council gives final approval to Omnibus I (CSRD/CSDDD simplification)",
-   "summary": "CSRD scope narrows to >1,000 employees and >€450m turnover; wave 2 pushed back two years.",
-   "source": "Greenstep",
-   "url": "https://greenstep.com/articles/csrd-and-omnibus-what-changes-2026/"
   }
  ]
 }

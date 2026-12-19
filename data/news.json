@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-18",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Finance Ministry releases India's first Climate Finance Taxonomy",
+   "summary": "The Department of Economic Affairs published a framework defining which activities count as climate-aligned, to steer more capital into green projects on the path to net zero by 2070. It cites NDC financing needs of about $2.5 trillion, plus $206 billion for adaptation.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/net-zero-by-2070-india-unveils-climate-finance-framework-to-attract-billions-in-green-investments-574148-2026-12-18"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Google and Anthropic join an $84 million carbon removal deal using mining waste",
+   "summary": "Frontier buyers including Stripe, Shopify, H&M Group and Anthropic will pay Canada's Arca $84 million to remove about 170,771 tonnes of CO2 between 2031 and 2039, with Google adding a prepurchase. It is the first offtake under Frontier's $915 million Growth AMC.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "CSR",
+   "region": "India",
+   "title": "VisionSpring Foundation passes 7.5 lakh eye screenings for weavers and artisans",
+   "summary": "A report from eight years of work across 18 states and UTs found 78% of weavers screened needed glasses, and 89% of those fitted were wearing spectacles for the first time. A Clear Vision Certification for craft enterprises was also launched.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/visionspring-foundation-weavers-artisans-vision-care/"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Iron Lady Foundation to build five Anganwadi centres in Rajasthan's Sirohi district",
+   "summary": "Under an MoU with the Rajasthan government signed on 17 December, the foundation will fund five prefabricated Anganwadi centres at an estimated Rs 1.40 crore, one in Sirohi town and four in village panchayats.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/iron-lady-foundation-anganwadi-centres-sirohi-rajasthan/"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Thales launches STEM at Schools programme in Noida and Bengaluru",
+   "summary": "Working with Seva Sahayog Foundation, Thales plans 29 Mini Science Centres and six Tinker Labs across more than 30 schools, aiming to reach over 17,200 students. The first centre opened in Greater Noida.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/thales-launches-stem-at-schools-programme-in-india-to-inspire-future-innovators"
+  },
   {
    "date": "2026-12-17",
    "tag": "ESG",
@@ -46,6 +91,15 @@
    "summary": "ARENA's new Cleaner Fuel Program will pay producers of low carbon liquid fuels per unit of output for up to 10 years, aiming to get projects to final investment decision and cut emissions in hard-to-electrify sectors such as aviation and mining.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries/"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Hero FinCorp's DhanCharcha financial literacy drive reached 16.65 lakh people in FY26",
+   "summary": "Run by the Raman Kant Munjal Foundation across 682 villages in eight states, the programme helped about 3 lakh people sign up for government financial schemes and worked with 500+ women ambassadors and 556 schools.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/hero-fincorp-s-dhancharcha-reaches-16-65-lakh-people-enables-over-3-lakh-government-scheme-adoptions-in-fy26"
   },
   {
    "date": "2026-12-16",
@@ -667,60 +721,6 @@
    "summary": "The European Commission approved a joint German, Luxembourg and Austrian scheme to support e-SAF production, allocating support through a double-sided auction to help airlines meet ReFuelEU blending obligations.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production/"
-  },
-  {
-   "date": "2026-12-04",
-   "tag": "ESG",
-   "region": "India",
-   "title": "India drops planned green hydrogen quota for oil refineries, opts for voluntary uptake",
-   "summary": "The government has shelved a proposed 10% green hydrogen mandate for refineries, saying it would have added about 24 paise a litre to petrol and diesel. Refiners use roughly 2 million tonnes of grey hydrogen a year; the ISTS transmission-charge waiver for green hydrogen stays until 2030.",
-   "source": "ESG News Earth",
-   "url": "https://www.esgnews.earth/latest-news/india-scraps-refinery-green-hydrogen-mandate/23444.html"
-  },
-  {
-   "date": "2026-12-04",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Steelmakers and buyers meet to build demand for green steel under CII–WWF coalition",
-   "summary": "At a demand-side meeting of the India Green Steel Coalition, L&T Construction said it aims to lift green steel to 25% of purchases by July 2027 from about 14% in FY26. Scrap supply, pricing and quality were key concerns; the coalition will form a Green Steel Demand Group for a sector producing about 12% of India's emissions.",
-   "source": "ESG News Earth",
-   "url": "https://www.esgnews.earth/latest-news/industry-rallies-to-accelerate-green-steel/23413.html"
-  },
-  {
-   "date": "2026-12-04",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Olam Agri commissions $75 million ethanol and sugar complex in Kolhapur",
-   "summary": "Olam Agri's first Indian biofuel plant at Rajgoli, Maharashtra, pairs a distillery of up to 90 million litres a year with an expanded 6,500-tonne-a-day sugar mill. The company says it links about 25,000 cane farmers and supports some 456 direct jobs.",
-   "source": "ESG News Earth",
-   "url": "https://www.esgnews.earth/latest-news/olam-agri-opens-first-indian-biofuel-plant/23440.html"
-  },
-  {
-   "date": "2026-12-04",
-   "tag": "ESG",
-   "region": "India",
-   "title": "A.P. Moller Capital launches India-focused clean energy infrastructure platform targeting 5 GW",
-   "summary": "The Maersk-linked infrastructure investor has set up a dedicated platform to develop renewable energy assets in India, with a stated target of 5 GW of capacity.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/a-p-moller-launches-india-focused-clean-energy-platform-with-5gw-target/"
-  },
-  {
-   "date": "2026-12-04",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Axis Bank funds multi-year palliative care programme with Manipal Academy of Higher Education",
-   "summary": "Axis Bank and MAHE have announced a multi-year CSR grant to expand palliative care services and capacity in India.",
-   "source": "ThePrint (ANI)",
-   "url": "https://theprint.in/ani-press-releases/mahe-and-axis-bank-partner-to-advance-palliative-care-in-india-through-multi-year-csr-grant/3117392/"
-  },
-  {
-   "date": "2026-12-04",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Jindal Asha marks Disability Day in Anugola with awareness rally and sports meet prizes",
-   "summary": "Jindal Foundation's programme for children with disabilities observed 3 December with cultural performances, a rally across Jindal Township and awards from its fifth annual sports meet.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/jindal-asha-disability-day-anugola-inclusion/"
   }
  ]
 }

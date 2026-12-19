@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -488,6 +488,15 @@
    "src": "India CSR"
   },
   {
+   "date": "2024-08-01",
+   "who": "Stanley Black & Decker India Pvt Ltd — ROC Pune",
+   "type": "Unspent not transferred",
+   "what": "Unspent CSR for ongoing projects in FY 2020-21 (₹1.20 crore) and FY 2021-22 (₹1.28 crore) was not moved to an Unspent CSR Account within 30 days, as Section 135(6) requires; the company cited COVID-era delays in opening the account.",
+   "result": "Total penalty of ₹2.16 crore under Section 135(7) across the two years, on the company and four officers. Lesson: delays in opening the Unspent CSR Account are not accepted as an excuse.",
+   "url": "https://taxguru.in/company-law/mca-imposes-rs-2-16-crore-penalty-unspent-csr-funds-transfer-failure.html",
+   "src": "TaxGuru"
+  },
+  {
    "date": "2024-07",
    "who": "Ganesh Green Bharat Ltd — ROC adjudication",
    "type": "Shortfall",
@@ -522,6 +531,15 @@
    "result": "₹53.32 lakh on the company (twice the unspent sum) and ₹2 lakh on each of four directors, ₹61.32 lakh in all; penalty upheld on appeal under Section 454(5).",
    "url": "https://www.taxscan.in/non-utilization-of-csr-funds-mca-confirms-penalty-of-rs-61-31-lakhs-on-pvt-ltd-company-and-directors/354869",
    "src": "Taxscan"
+  },
+  {
+   "date": "2023-09-27",
+   "who": "Jayem Automotives Pvt Ltd — ROC Coimbatore",
+   "type": "Unspent not transferred",
+   "what": "₹14.10 lakh of unspent CSR on an ongoing project (begun FY 2020-21) was not transferred to an Unspent CSR Account within 30 days; the company filed a suo motu application in Aug 2023.",
+   "result": "₹28.19 lakh on the company and ₹1.41 lakh on each of four officers — ₹33.83 lakh in total under Section 135(7).",
+   "url": "https://taxguru.in/company-law/failure-transfer-unspent-csr-mca-imposes-33-83-lakh-penalty.html",
+   "src": "TaxGuru"
   },
   {
    "date": "2023-09-05",

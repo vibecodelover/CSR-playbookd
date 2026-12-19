@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-18",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "All-party meeting set for 20 Dec ahead of the 21–30 Dec Winter Session; Rajya Sabha's six-bill list has no company-law bill",
+   "summary": "Parliamentary Affairs Minister Kiren Rijiju has called an all-party meeting on 20 Dec 2026 to discuss business for the Winter Session (21–30 Dec). The Rajya Sabha bulletin lists six bills (Delhi laws, anti-doping, banking governance and three GST amendment bills) — none amends the Companies Act. The Corporate Laws (Amendment) Bill, 2026 remains pending in the Lok Sabha after its JPC report; CSR thresholds and penalties stay unchanged until it is passed by both Houses and notified.",
+   "source": "ANI via WebIndia123",
+   "url": "https://news.webindia123.com/news/Articles/India/20261218/4534343.html"
+  },
   {
    "date": "2026-12-17",
    "type": "Bill",
@@ -532,15 +541,6 @@
    "summary": "CSR proposals: ₹10 crore profit trigger, 90 days (from 30) to fund the Unspent CSR Account, committee exemption raised to ₹1 crore.",
    "source": "AZB & Partners",
    "url": "https://www.azbpartners.com/bank/corporate-laws-amendment-bill-2026-introduced/"
-  },
-  {
-   "date": "2026-03-02",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ITAT Ahmedabad upholds ₹29 lakh Section 80G relief on CSR donation (Adani Logistics, AY 2020-21)",
-   "summary": "Dismissing the Revenue's appeal, the tribunal confirmed that a CSR donation to an eligible trust can still be deducted under Section 80G for AY 2020-21.",
-   "source": "Taxscan",
-   "url": "https://www.taxscan.in/top-stories/no-bar-on-deduction-us-80g-for-csr-donation-to-eligible-trust-itat-upholds-29-lakh-relief-to-adani-logistics-1443536"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
   {
@@ -10,6 +10,15 @@
    "summary": "Parliamentary Affairs Minister Kiren Rijiju has called an all-party meeting on 20 Dec 2026 to discuss business for the Winter Session (21–30 Dec). The Rajya Sabha bulletin lists six bills (Delhi laws, anti-doping, banking governance and three GST amendment bills) — none amends the Companies Act. The Corporate Laws (Amendment) Bill, 2026 remains pending in the Lok Sabha after its JPC report; CSR thresholds and penalties stay unchanged until it is passed by both Houses and notified.",
    "source": "ANI via WebIndia123",
    "url": "https://news.webindia123.com/news/Articles/India/20261218/4534343.html"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "MCA Secretary says the Corporate Laws (Amendment) Bill, 2026 will be taken up in the Winter Session",
+   "summary": "MCA Secretary Pallavi Jain Govil said on 18 Dec 2026 that the government will take up the Bill in the 21–30 Dec Winter Session. The JPC (report, Aug 2026) supported raising the CSR net-profit trigger from ₹5 crore to ₹10 crore but advised that the Centre should not keep a power to revise it later by rules. Until both Houses pass the Bill and it is notified, the current Section 135 thresholds and penalties continue to apply.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/companies/news/govt-to-take-up-corporate-laws-amendment-bill-during-the-winter-session-126121801046_1.html"
   },
   {
    "date": "2026-12-17",
@@ -28,6 +37,15 @@
    "summary": "News24 reported on 16 Dec 2026 that a 'Corporate Law Amendment Bill' is among the bills likely to be taken up in the 21–30 Dec session. It cites no official list and does not say whether passage is planned. PRS still shows the Corporate Laws (Amendment) Bill, 2026 at the JPC-report stage (3 Aug 2026), passed by neither House. The current ₹5 crore net-profit trigger for CSR therefore still applies.",
    "source": "News24",
    "url": "https://news24online.com/india/parliament-winter-session-2026-modi-govt-likely-to-push-proposal-to-remove-jailed-pms-cms-after-30-day-custody/963605"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Delhi allows Section 80G on ₹20 lakh of CSR donations (McKinsey Global Capabilities & Services, AY 2018-19)",
+   "summary": "Following its earlier Interglobe Technology Quotient ruling, the Delhi Tribunal held that the Section 37(1) bar on deducting CSR spend does not by itself block an 80G deduction for CSR donations to eligible bodies; refusing it would amount to disallowing the same sum twice. The 80G conditions must still be met.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/csr-donations-eligible-section-80g-deduction-section-37-disallowance-itat-delhi.html"
   },
   {
    "date": "2026-12-14",
@@ -523,24 +541,6 @@
    "summary": "A donation to an approved foundation, disallowed as a business expense because it was CSR, was held eligible for Section 80G: the Section 37 Explanation 2 restriction does not block the separate 80G deduction.",
    "source": "Taxscan",
    "url": "https://www.taxscan.in/top-stories/csr-donation-to-approved-institution-eligible-for-income-tax-deduction-despite-restriction-us-37-itat-allows-2260-lakh-deduction-1446226"
-  },
-  {
-   "date": "2026-05-18",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ITAT Mumbai: CSR donations still qualify for Section 80G (JM Financial Credit Solutions, AYs 2018-19 and 2020-21)",
-   "summary": "Overturning the AO and CIT(A), the tribunal held that the CSR bar in Explanation 2 to Section 37(1) applies only to the business deduction, not to Chapter VI-A. It directed the AO to allow the claim after verification; only Swachh Bharat Kosh and Clean Ganga Fund contributions stay excluded.",
-   "source": "ITATonline",
-   "url": "https://itatonline.org/digest/jm-financial-credit-solutions-ltd-v-dcit-www-itatonline-org/"
-  },
-  {
-   "date": "2026-03-23",
-   "type": "Bill",
-   "status": "Pending",
-   "title": "Corporate Laws (Amendment) Bill, 2026 introduced in Lok Sabha and sent to a JPC",
-   "summary": "CSR proposals: ₹10 crore profit trigger, 90 days (from 30) to fund the Unspent CSR Account, committee exemption raised to ₹1 crore.",
-   "source": "AZB & Partners",
-   "url": "https://www.azbpartners.com/bank/corporate-laws-amendment-bill-2026-introduced/"
   }
  ]
 }

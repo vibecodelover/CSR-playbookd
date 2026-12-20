@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -513,6 +513,15 @@
    "result": "Section 454 order: about ₹10 lakh on the company and ₹20,000 each on three directors and the company secretary; the Regional Director later reduced the penalty on appeal. Lesson: open the Unspent CSR Account well before the 30-day deadline.",
    "url": "https://www.compliancecalendar.in/learn/roc-hyderabad-order-under-section-135-quest-global-engineering-services-private-limited",
    "src": "Compliance Calendar"
+  },
+  {
+   "date": "2024-05-24",
+   "who": "Workforce Logiq India Pvt Ltd — ROC Karnataka (Bengaluru)",
+   "type": "Late transfer",
+   "what": "For FY 2020-21 the company had to spend about ₹15.67 lakh on CSR but contributed only ₹5 lakh; the ₹10.67 lakh shortfall was due in a Schedule VII fund by 30 Sep 2021 but was deposited only in Jan 2022, after which the company applied for adjudication.",
+   "result": "Penalty of about ₹21.34 lakh on the company (twice the shortfall) and about ₹1.07 lakh on each of four directors — roughly ₹25.6 lakh in total under Section 135(7). As a subsidiary it could not claim the small-company relief under Section 446B.",
+   "url": "https://taxguru.in/company-law/mca-fines-rs-25-60-lakh-failure-transfer-unspent-csr-amount.html",
+   "src": "TaxGuru (ROC adjudication order)"
   },
   {
    "date": "2024-04-30",

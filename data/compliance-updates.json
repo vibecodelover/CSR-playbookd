@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-20",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Corporate Laws (Amendment) Bill, 2026 slated for Lok Sabha consideration and passing on 21 December",
+   "summary": "Finance Minister Nirmala Sitharaman is slated to move the Bill, as reported by the Joint Committee, for consideration and passing in the Lok Sabha on 21 Dec 2026, the opening day of the Winter Session. The Bill would raise the CSR net-profit trigger from ₹5 crore to ₹10 crore and give 90 days instead of 30 to move unspent ongoing-project money. It is still not law: it must pass both Houses, receive assent and be notified before any CSR threshold or deadline changes.",
+   "source": "IANS via Ommcom News",
+   "url": "https://ommcomnews.com/india-news/fm-sitharaman-to-move-gst-corporate-laws-amendment-bills-on-opening-day-of-winter-session/"
+  },
   {
    "date": "2026-12-18",
    "type": "Bill",
@@ -532,15 +541,6 @@
    "summary": "Up to 10% of a year's CSR spend may go into ZCZP instruments; no impact assessment needed for those projects.",
    "source": "Taxmann",
    "url": "https://www.taxmann.com/post/blog/mca-enables-csr-spending-through-zczp-instruments-on-sse/"
-  },
-  {
-   "date": "2026-05-19",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ITAT allows ₹22.60 lakh 80G relief on CSR donation despite Section 37 bar (Genesys International, AY 2020-21)",
-   "summary": "A donation to an approved foundation, disallowed as a business expense because it was CSR, was held eligible for Section 80G: the Section 37 Explanation 2 restriction does not block the separate 80G deduction.",
-   "source": "Taxscan",
-   "url": "https://www.taxscan.in/top-stories/csr-donation-to-approved-institution-eligible-for-income-tax-deduction-despite-restriction-us-37-itat-allows-2260-lakh-deduction-1446226"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -434,6 +434,15 @@
    "src": "TaxGuru"
   },
   {
+   "date": "2025-10-04",
+   "who": "Jainam Broking Ltd — ROC Ahmedabad",
+   "type": "CSR Committee not formed",
+   "what": "Crossed the ₹5 crore net-profit trigger in FY 2020-21 but had no properly constituted CSR Committee, with an independent director, from 9 Nov 2021 to 12 Sep 2023. The company applied for adjudication itself.",
+   "result": "₹4.82 lakh in total under Section 450: ₹2 lakh on the company, ₹50,000 on each of five officers and ₹32,000 on a sixth (as reported; dated by publication).",
+   "url": "https://www.compliancecalendar.in/learn/penalty-for-non-constitution-of-a-csr-committee-us-135-of-the-companies-act-2013",
+   "src": "Compliance Calendar"
+  },
+  {
    "date": "2025-08",
    "who": "NGOs, trusts and shell firms across six states — Income Tax Dept",
    "type": "Misuse of funds",
@@ -540,6 +549,15 @@
    "result": "₹53.32 lakh on the company (twice the unspent sum) and ₹2 lakh on each of four directors, ₹61.32 lakh in all; penalty upheld on appeal under Section 454(5).",
    "url": "https://www.taxscan.in/non-utilization-of-csr-funds-mca-confirms-penalty-of-rs-61-31-lakhs-on-pvt-ltd-company-and-directors/354869",
    "src": "Taxscan"
+  },
+  {
+   "date": "2023-12-13",
+   "who": "Convergint India Pvt Ltd — ROC Karnataka / RD Hyderabad",
+   "type": "Late transfer",
+   "what": "Spent ₹31.40 lakh of a ₹50.01 lakh CSR obligation for FY 2020-21. The ₹18.61 lakh shortfall was due in a Schedule VII fund by 30 Sep 2021 but was deposited only on 23 Mar 2022.",
+   "result": "ROC (27 Jul 2023) levied ₹37.23 lakh on the company and ₹1.86 lakh on the managing director; on appeal the Regional Director cut this to ₹5 lakh and ₹30,000 (13 Dec 2023).",
+   "url": "https://taxguru.in/company-law/csr-fund-transfer-defaut-mca-reduces-penalty-rs-39-09-lakh-5-30-lakh.html",
+   "src": "TaxGuru"
   },
   {
    "date": "2023-09-27",

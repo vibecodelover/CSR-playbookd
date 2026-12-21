@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "note": "Official figures: MCA National CSR Portal / Parliament replies. Latest year marked 'analyst' is from reports built on MCA filings and is replaced when MCA publishes official numbers.",
  "trend": [
   {
@@ -673,6 +673,22 @@
    "sdg": 10
   },
   {
+   "big": "2.3%",
+   "t": "Of FY25 CSR reached high-poverty districts",
+   "s": "Up from 1.0% in FY23. Moving just 5% of CSR there would triple their funding, by the report's estimate.",
+   "src": "Sattva for AMCHAM India members (Nov 2026)",
+   "url": "https://amchamindia.com/wp-content/uploads/2026/11/AMCHAM-Sattva-Report_2026.pdf",
+   "sdg": 1
+  },
+  {
+   "big": "₹2,532 cr",
+   "t": "CSR by American companies in FY25",
+   "s": "6.2% of India's CSR, up from 3.3% in FY15; about 77% of it comes from Global Capability Centres.",
+   "src": "Sattva for AMCHAM India members (Nov 2026)",
+   "url": "https://amchamindia.com/wp-content/uploads/2026/11/AMCHAM-Sattva-Report_2026.pdf",
+   "sdg": 9
+  },
+  {
    "big": "₹2,290 cr",
    "t": "Record unspent CSR at BSE 200 companies, FY26",
    "s": "Excess spending fell to ₹1,107 crore, leaving a net shortfall of ₹1,183 crore — the widest in over a decade.",
@@ -686,14 +702,6 @@
    "s": "India entered UNDP's High HDI group (0.700, rank 127), but its inequality-adjusted score is just 0.490.",
    "src": "UNDP Human Development Report 2026",
    "url": "https://www.businesstoday.in/india/story/india-enters-high-human-development-category-for-first-time-ranks-127-globally-undp-report-570671-2026-12-02",
-   "sdg": 10
-  },
-  {
-   "big": "68%",
-   "t": "Of top philanthropists' giving came from 19 donors",
-   "s": "Each gave ₹100 crore or more in FY26; healthcare giving rose 82% and environment 86%.",
-   "src": "EdelGive Hurun India Philanthropy List 2026",
-   "url": "https://thecsruniverse.com/articles/india-s-philanthropy-crosses-11-500-crore-but-19-donors-account-for-68-of-giving",
    "sdg": 10
   },
   {
@@ -719,14 +727,6 @@
    "src": "Sattva, Catalytic CSR (Nov 2026)",
    "url": "https://indiacsr.in/csr-funding-falls-short-of-india-biggest-challenges/",
    "sdg": 6
-  },
-  {
-   "big": "34%",
-   "t": "Education's share of FY25 CSR",
-   "s": "₹13,877 crore, up 11% in a year — still the biggest theme; healthcare follows at 21% (₹8,531 crore).",
-   "src": "Lok Sabha Q.161 (20 Jul 2026), MCA data",
-   "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU161_1zCBRl.pdf",
-   "sdg": 4
   }
  ],
  "global": [
@@ -989,6 +989,59 @@
    ]
   },
   {
+   "id": "amcham-sattva",
+   "name": "India's CSR Landscape and American Corporations",
+   "sub": "How American companies and their GCCs invest in India's development",
+   "org": "Sattva Consulting and India Data Insights, hosted by AMCHAM India",
+   "date": "2026-11",
+   "sdg": 9,
+   "url": "https://amchamindia.com/wp-content/uploads/2026/11/AMCHAM-Sattva-Report_2026.pdf",
+   "sample": "MCA CSR filings, FY 2014-15 to FY 2024-25; 5,470 companies that spent ₹1 crore or more in a year were classified by country of origin, 574 of them American",
+   "stats": [
+    [
+     "₹2,532 cr",
+     "CSR by American companies in FY25, up from ₹331 crore in FY15"
+    ],
+    [
+     "6.2%",
+     "of India's CSR came from American companies in FY25, versus 3.3% in FY15"
+    ],
+    [
+     "77%",
+     "of American-company CSR comes from Global Capability Centres (₹1,946 crore from 352 GCCs)"
+    ],
+    [
+     "84%",
+     "of American companies spend ₹1–10 crore a year, together funding half of their CSR (FY25)"
+    ],
+    [
+     "76%",
+     "of district-mapped CSR by pure American GCCs goes to Tier-1 cities and neighbouring districts (FY23–FY25)"
+    ],
+    [
+     "2.3%",
+     "of CSR reached high-poverty districts in FY25, up from 1.0% in FY23 (all companies)"
+    ]
+   ],
+   "take": [
+    "The US is the largest foreign source of CSR in India: ₹6,421 crore over FY23–FY25, 2.8 times the UK.",
+    "Nearly half of American-company CSR (47%) comes from IT companies, and about 4 in 10 rupees go to education.",
+    "Across all companies, innovation CSR nearly doubled to ₹141 crore in FY25, with ₹56 crore for translating and scaling research.",
+    "Moving just 5% of FY25 CSR to high-poverty districts would triple what they receive, by the report's estimate."
+   ],
+   "act": "If you run CSR for a GCC or multinational, set a target share for districts beyond your office cities, and offer technical expertise alongside money.",
+   "src": [
+    [
+     "Sattva and AMCHAM India — full report (PDF)",
+     "https://amchamindia.com/wp-content/uploads/2026/11/AMCHAM-Sattva-Report_2026.pdf"
+    ],
+    [
+     "Sattva — annual CSR report (innovation data)",
+     "https://www.sattva.co.in/sattva-annual-csr-report/"
+    ]
+   ]
+  },
+  {
    "id": "dus",
    "name": "dus spoke India Inc 2026",
    "sub": "Trends, Insights & Voices — 3rd edition",
@@ -1104,6 +1157,66 @@
     [
      "National CSR Portal (MCA)",
      "https://www.csr.gov.in"
+    ]
+   ]
+  },
+  {
+   "id": "crisil",
+   "name": "Crisil CSR Yearbook 2026",
+   "sub": "CSR spending by listed companies, FY 2024-25",
+   "org": "Crisil",
+   "date": "2026-09-17",
+   "sdg": 17,
+   "url": "https://www.crisil.com/en/home/crisil-foundation/publications.html",
+   "sample": "2,323 listed companies that met at least one CSR applicability threshold, FY 2024-25",
+   "stats": [
+    [
+     "₹22,563 cr",
+     "CSR by listed companies in FY25, up 17.5% from ₹19,208 crore"
+    ],
+    [
+     "2,013",
+     "companies reported CSR spending, up 20% from 1,678 — the fastest rise in a decade"
+    ],
+    [
+     "1,364",
+     "companies spent at least 2% of average profits, up from 1,124"
+    ],
+    [
+     "₹9,182 cr",
+     "to education and skill development — about 41% of the total"
+    ],
+    [
+     "₹5,386 cr",
+     "to healthcare and sanitation — almost 24%"
+    ],
+    [
+     "56%",
+     "of the total came from BFSI (₹5,066 cr), manufacturing (₹4,530 cr) and energy (₹3,067 cr)"
+    ]
+   ],
+   "take": [
+    "Reported environment spending nearly quadrupled to ₹2,371 crore, and sports nearly tripled to ₹753 crore.",
+    "Read those jumps with care: about ₹9,900 crore of FY24 spending had no activity-wise break-up, so better disclosure explains part of the rise.",
+    "Rural development received ₹1,632 crore."
+   ],
+   "act": "Benchmark against listed peers in your sector, and report every rupee by activity — gaps in disclosure distort the trends boards rely on.",
+   "src": [
+    [
+     "Crisil Foundation — CSR Yearbook publications",
+     "https://www.crisil.com/en/home/crisil-foundation/publications.html"
+    ],
+    [
+     "The Tribune / ANI (17 Sep 2026)",
+     "https://www.tribuneindia.com/news/business/csr-spending-by-listed-firms-jumps-17-5-as-participation-hits-decade-high-growth-crisil"
+    ],
+    [
+     "MENAFN / AsiaNet News (17 Sep 2026)",
+     "https://menafn.com/1111678803/CSR-Spending-By-Listed-Firms-Up-175-To-Rs-22563-Crore-In-FY25"
+    ],
+    [
+     "The Pamphlet (18 Sep 2026)",
+     "https://thepamphlet.in/csr-spending-by-listed-companies-rises-by-17-5-to-%E2%82%B922563-crore-in-fy25/"
     ]
    ]
   },

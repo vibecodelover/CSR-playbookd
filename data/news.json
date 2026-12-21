@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-20",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Vedanta dedicates 150 Nand Ghars in Patna, first step towards 1,000 across Bihar",
+   "summary": "The upgraded anganwadi centres, run through the Anil Agarwal Foundation, combine early education, nutrition, primary healthcare and women's skilling. They fall under an MoU with Bihar's women and child development department for 1,000 centres statewide.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/vedanta-bihar-future-nand-ghars-new-investments/"
+  },
+  {
+   "date": "2026-12-20",
+   "tag": "ESG",
+   "region": "India",
+   "title": "MNRE rules out a blanket extension of the domestic solar cell mandate",
+   "summary": "Net-metered and open-access solar projects commissioned after 31 December 2026 must use cells from the approved ALMM List-II. A 16 December memorandum allows case-by-case extra time for projects that can prove progress, with applications due by 15 January 2027.",
+   "source": "Now.Solar",
+   "url": "https://now.solar/2026/12/20/mnre-clarifies-almm-list-ii-solar-cell-rules-after-december-31-solarbytes/"
+  },
   {
    "date": "2026-12-19",
    "tag": "CSR",
@@ -28,6 +46,51 @@
    "summary": "The Vedanta subsidiary set up a pulveriser and spice-processing unit at Siyaljori, Jharkhand, to help local women run a food-processing enterprise making wheat, rice and ragi flour and ground spices. No spend or beneficiary figures were disclosed.",
    "source": "The Guardian Chronicle",
    "url": "https://theguardianchronicle.com/esl-steel-strengthen-women-led-entrepreneurship-with-flour-mill-spice-processing-unit/"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "CSR",
+   "region": "India",
+   "title": "HDFC AMC's fifth Cancer Cure Fund raises ₹169 crore from 2,591 investors",
+   "summary": "Investors donate 50% or 75% of the scheme's payouts to the Indian Cancer Society, and HDFC AMC matches them up to ₹16 crore a year. Over 15 years the initiative has contributed ₹292 crore and supported 17,435 patients at 22 hospitals.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/hdfc-amc-raises-169-crore-through-fifth-cancer-cure-fund-takes-15-year-contribution-to-292-crore"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Louisiana clears seven new gas plants to power Meta's data centre campus",
+   "summary": "State regulators voted 4–1 for Entergy's $16 billion project, which adds about 5.3 GW of gas generation. The dissenting commissioner warned of $3.85 billion in stranded-asset exposure, underlining the tension between AI growth and corporate climate goals.",
+   "source": "ESG Dive",
+   "url": "https://www.esgdive.com/news/meta-gets-7-louisiana-gas-plants-approved-for-data-centers/886310/"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "CSR",
+   "region": "India",
+   "title": "HPCL-backed skill institute in Visakhapatnam links vocational training to degrees",
+   "summary": "The Skill Development Institute, an HPCL CSR initiative, signed an MoU with Medhavi Skills University. Trainees and alumni can move into work-integrated bachelor's programmes in hospitality, retail and dialysis technology, with stipends from industry partners.",
+   "source": "The CSR Universe",
+   "url": "https://thecsruniverse.com/articles/medhavi-skills-university-partners-with-hpcl-s-skill-development-institute-to-expand-education-and-employment-pathways-for-youth"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "CSR",
+   "region": "India",
+   "title": "HUDCO funds a zero-waste project at Delhi's Asian Games Village",
+   "summary": "The CSR project with the residents' society and Healing Himalayas Foundation covers waste segregation, recycling and composting. It is meant to cut landfill waste and serve as a model for other Delhi housing colonies.",
+   "source": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/hudco-zero-waste-initiative-asian-games-village-delhi-259453/"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Dabur renovates a Silvassa school serving over 125 children",
+   "summary": "The company refurbished classrooms, waterproofed the roof, rebuilt separate toilet blocks for boys and girls and added learning-aid wall paintings before handing the school to its management committee. No budget was disclosed.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/dabur-school-infrastructure-children-silvassa/"
   },
   {
    "date": "2026-12-18",
@@ -127,6 +190,15 @@
    "summary": "ARENA's new Cleaner Fuel Program will pay producers of low carbon liquid fuels per unit of output for up to 10 years, aiming to get projects to final investment decision and cut emissions in hard-to-electrify sectors such as aviation and mining.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries/"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Conference Board survey: 78% of US workers prefer employers that prioritise inclusion",
+   "summary": "The poll of more than 1,300 workers found 80% consider inclusion and diversity efforts effective, though 74% could name at least one reason they fall short. Some 22% cited outside or political controversy.",
+   "source": "ESG Dive",
+   "url": "https://www.esgdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886034/"
   },
   {
    "date": "2026-12-16",
@@ -649,78 +721,6 @@
    "summary": "Paid for from EU ETS revenues, the calls include €3.3 billion for net-zero technologies, a €1 billion industrial heat auction, €500 million via the European Hydrogen Bank, and €200 million each for SMEs and maritime projects.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects/"
-  },
-  {
-   "date": "2026-12-07",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Mars and Barry Callebaut launch five-year cocoa decarbonisation programme in Ecuador",
-   "summary": "The 2026–2030 effort will support 1,093 farmers on about 3,700 hectares, with targets for 1,200 ha of agroforestry, 1,000 ha of low-carbon fertiliser use and 1,500 ha of aerobic composting.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/mars-barry-callebaut-launch-program-to-decarbonize-cocoa-supply-chain/"
-  },
-  {
-   "date": "2026-12-07",
-   "tag": "ESG",
-   "region": "India",
-   "title": "ICAI issues exposure draft of a BRSR guidance note, feedback open till 25 December",
-   "summary": "ICAI's Sustainability Reporting Standards Board has put out a 226-page draft guidance note that walks through BRSR indicator by indicator across the nine NGRBC principles, covering environment, value chains, workforce and audit readiness. Public comments are invited until 25 December 2026.",
-   "source": "ESG News (esgnews.earth)",
-   "url": "https://www.esgnews.earth/latest-news/icai-to-release-brsr-reporting-guide/23459.html"
-  },
-  {
-   "date": "2026-12-07",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Maruti Suzuki opens 25 automated driving test tracks across Rajasthan under road-safety CSR",
-   "summary": "The tracks use video analytics and sensors to score two-wheeler and light-vehicle licence tests, and take Maruti Suzuki's automated test-track network to 86 sites across 8 states and 2 union territories.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/maruti-suzuki-automated-driving-test-tracks-rajasthan-road-safety-csr/"
-  },
-  {
-   "date": "2026-12-07",
-   "tag": "CSR",
-   "region": "India",
-   "title": "SKA Group hands out 3,000 winter jackets to construction workers at nine NCR sites",
-   "summary": "The real estate developer distributed insulated jackets to workers at its project sites in Noida, Greater Noida and Ghaziabad as night temperatures dropped to around 8°C.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/ska-group-winter-jackets-across-under-csr-drive/"
-  },
-  {
-   "date": "2026-12-07",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Adani Foundation health camp in Dhamra treats 419 rural patients",
-   "summary": "Adani Foundation ran a multi-specialty medical camp in Dhamra, Odisha, bringing specialist consultations to 419 patients from surrounding villages.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/adani-foundation-multi-specialty-health-camp-dhamra/"
-  },
-  {
-   "date": "2026-12-06",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Opinion: transition capital is arriving faster than buyers and offtake contracts",
-   "summary": "An ESG News column argues money for clean energy is flowing but demand-side contracts lag, pointing to India's roughly 41 GW of clean capacity without buyers and the small share of authorised Article 6 credits actually transferred.",
-   "source": "ESG News",
-   "url": "https://esgnews.com/how-i-see-it-the-money-showed-up-the-buyers-didnt/"
-  },
-  {
-   "date": "2026-12-05",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Lodha Group pledges ₹2 crore to Maharashtra CM's Relief Fund for drought mitigation",
-   "summary": "The real-estate developer committed ₹2 crore to the state relief fund as Maharashtra faces one of its most severe droughts in decades.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/lodha-group-maharashtra-chief-minister-relief-fund-drought-mitigation/"
-  },
-  {
-   "date": "2026-12-05",
-   "tag": "CSR",
-   "region": "India",
-   "title": "CG Power spent ₹21.33 crore on CSR in FY2025-26, reaching over 2.33 lakh people",
-   "summary": "CG Power and Industrial Solutions' FY2025-26 CSR outlay exceeded its statutory requirement, with programmes reaching more than 2.33 lakh beneficiaries.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/cg-power-csr-spending-report-2026/"
   }
  ]
 }

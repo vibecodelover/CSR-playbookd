@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-21",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Winter Session opens; Lok Sabha adjourned for the day with no reported passage of the Corporate Laws (Amendment) Bill, 2026",
+   "summary": "The Corporate Laws (Amendment) Bill, 2026 was on the opening-day agenda, but live coverage reported the Lok Sabha adjourned for the day amid opposition protests, while three GST amendment bills were introduced. No report yet shows the Bill being passed. The proposed CSR changes (₹10 crore net-profit trigger, 90 days to move unspent ongoing-project money) remain proposals until both Houses pass it and it is notified. The session runs to 30 December.",
+   "source": "NewsGram (live coverage)",
+   "url": "https://www.newsgram.com/parliament/2026/12/21/parliament-winter-session-live-2026"
+  },
   {
    "date": "2026-12-20",
    "type": "Bill",
@@ -55,6 +64,15 @@
    "summary": "Following its earlier Interglobe Technology Quotient ruling, the Delhi Tribunal held that the Section 37(1) bar on deducting CSR spend does not by itself block an 80G deduction for CSR donations to eligible bodies; refusing it would amount to disallowing the same sum twice. The 80G conditions must still be met.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/income-tax/csr-donations-eligible-section-80g-deduction-section-37-disallowance-itat-delhi.html"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Delhi allows ₹24.09 lakh Section 80G claim on CSR donations to PM CARES (NTT Communications India Network Services, AY 2020-21)",
+   "summary": "The tax department had denied the deduction by relying on the Section 37(1) bar on CSR expenditure. The Delhi Tribunal allowed the 80G claim on the PM CARES Fund donations, in line with its run of rulings that the business-expense bar does not by itself shut out 80G for CSR gifts to eligible funds.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/itat-rs-24-09-lakh-section-80g-deduction-csr-donations-pm-cares-fund.html"
   },
   {
    "date": "2026-12-14",
@@ -181,6 +199,15 @@
    "summary": "The tribunal held that eligible donations made to meet the CSR obligation can still be claimed under Section 80G; a separate R&D (Section 35(2AA)) claim was remanded to the AO.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/income-tax/eligible-csr-donations-qualify-section-80g-deduction-itat-delhi.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ITAT Mumbai quashes Section 263 revision over 80G claim on ₹97 lakh of CSR donations (Worley Services India, AY 2018-19)",
+   "summary": "The Tribunal set aside the Principal CIT's revision order, holding that the assessing officer had taken a possible view in allowing a ₹48.6 lakh (50%) Section 80G deduction on CSR-related donations to seven eligible institutions, whose genuineness and registration were not disputed.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/income-tax/section-80g-deduction-allowed-eligible-csr-donations-section-263-revision-quashed-itat-mumbai.html"
   },
   {
    "date": "2026-11-25",
@@ -514,33 +541,6 @@
    "summary": "Filing late (before the SCN) did not avoid a penalty under Section 450.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/?p=1058083"
-  },
-  {
-   "date": "2026-06-16",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ITAT Bangalore allows Section 80G deduction on mandatory CSR spend (Schneider Electric IT Business India, AY 2020-21)",
-   "summary": "The tribunal set aside the denial of an 80G claim of about ₹3.76 crore on CSR donations, treating it as a double disallowance since CSR spend was already added back under Section 37. Adds to a line of ITAT rulings allowing 80G on CSR contributions to approved bodies.",
-   "source": "Taxscan",
-   "url": "https://www.taxscan.in/top-stories/schneider-electric-wins-tax-relief-itat-quashes-revenues-denial-of-80g-benefit-on-mandatory-csr-expenses-1447585"
-  },
-  {
-   "date": "2026-05-29",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ITAT Delhi allows Section 80G deduction on CSR donations (Cosmo First, AY 2021-22)",
-   "summary": "The tribunal rejected the AO/DRP view that a Section 135 mandate makes CSR donations involuntary, and allowed the 80G claim. Adds to the line of rulings that CSR spend can still qualify for 80G if the donee and conditions are met.",
-   "source": "Taxscan",
-   "url": "https://www.taxscan.in/top-stories/donations-by-company-remain-voluntary-despite-statutory-mandate-itat-grants-s-80g-deduction-on-csr-expenditure-1446550"
-  },
-  {
-   "date": "2026-05-27",
-   "type": "Rule",
-   "status": "In force",
-   "title": "CSR Amendment Rules 2026: new Rule 4A and Schedule VII item (xiii) for Social Stock Exchange ZCZP instruments",
-   "summary": "Up to 10% of a year's CSR spend may go into ZCZP instruments; no impact assessment needed for those projects.",
-   "source": "Taxmann",
-   "url": "https://www.taxmann.com/post/blog/mca-enables-csr-spending-through-zczp-instruments-on-sse/"
   }
  ]
 }

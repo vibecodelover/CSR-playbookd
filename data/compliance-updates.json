@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-22",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Corporate Laws (Amendment) Bill, 2026 listed again but not reached in Lok Sabha on 22 Dec",
+   "summary": "The bill was on Lok Sabha's agenda for consideration and passage, but protests over tribal rights forced adjournments and the House spent the evening on supplementary demands for grants instead. It remains pending; the Winter Session runs to 30 December, and no new date for the bill was announced. Its CSR changes are not law until passed by both Houses and notified.",
+   "source": "The Tribune (live blog)",
+   "url": "https://www.tribuneindia.com/live-blog/delhi/parliament-winter-session-live-updates-ls-to-take-up-corporate-laws-bill-jaishankar-to-brief-rajya-sabha-on-pms-4-nation-visit/"
+  },
   {
    "date": "2026-12-21",
    "type": "Bill",
@@ -532,15 +541,6 @@
    "summary": "ROC Kolkata (M Rajkrishna Trading) and ROC Mumbai (Robinsons Cargo, Arihant Innochem) fined companies/directors where an incorrect CSR flag in AOC-4 blocked filing of CSR-2; a later GNL-1 rectification request did not cure the breach.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/?p=1058913"
-  },
-  {
-   "date": "2026-06-25",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ROC Bilaspur penalises late CSR-2 filing even after the company filed before the notice",
-   "summary": "Filing late (before the SCN) did not avoid a penalty under Section 450.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/?p=1058083"
   }
  ]
 }

@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-24",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Kia India and Hyundai Transys fund a ₹12 crore ITI college in Penukonda",
+   "summary": "Sri Sathya Sai district signed an MoU with Hyundai Transys for ₹2 crore of CSR funding, alongside ₹10 crore from Kia India, to build an ITI on two acres in Penukonda, Andhra Pradesh, meant to train local youth for industrial jobs from the next academic year.",
+   "source": "The Hans India",
+   "url": "https://www.thehansindia.com/news/cities/anantapur/mou-inked-for-penukonda-iti-college-1155079"
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "CSR",
+   "region": "India",
+   "title": "HealthEdge's Udyam Sakhi programme trains 400 rural women in Pune district",
+   "summary": "Run with Jnana Prabodhini's rural women's wing, the CSR programme pairs vocational training with market links; in the Diwali season the women logged ₹92,470 in individual earnings and a bulk order of 300 quilling diyas from a local industry group.",
+   "source": "Orissa Diary",
+   "url": "https://orissadiary.com/healthedge-csr-program-equips-400-rural-women-in-pune-with-skills-to-build-livelihoods-partnership-with-jnana-prabodhini-connects-vocational-training-with-market-access-and-income-generat/"
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Vasant Kothari Foundation funds STEAM and computer labs for 1,792 Pune students",
+   "summary": "Camp Education Society's Babajan Chowk campus has opened new labs for Classes 5 to 12, implemented by Ennoble Social Innovation Foundation, which will also give teachers and students eight months of training support.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/pune-school-steam-computer-labs-students"
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "California and Quebec cut carbon allowance supply for February 2027 auction",
+   "summary": "The joint WCI auction will offer about 42.7 million current allowances, down from 49.4 million in November; the same digest notes four residents of Huaraz, Peru, have filed a new suit against RWE in Essen over glacial-lake flood-protection costs.",
+   "source": "ESG News",
+   "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/"
+  },
+  {
+   "date": "2026-12-22",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Emission-intensity targets now set for 490 industrial units under India's carbon market",
+   "summary": "A government reply in the Lok Sabha says CCTS targets cover 490 obligated entities in aluminium, cement, chlor-alkali, pulp and paper, petrochemicals, refining and textiles; the offset mechanism spans ten sectors with 12 BEE methodologies, and Article 6.2 pacts are signed with Japan and Korea.",
+   "source": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/india-carbon-credit-trading-scheme-490-industrial-entities-260278/"
+  },
+  {
+   "date": "2026-12-22",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Solar lender Metafin raises ₹150 crore to finance clean energy for homes and MSMEs",
+   "summary": "The Series B round, led by Lightrock, will fund off-grid and rooftop solar loans in new states; Metafin targets one million solar users by 2030 and says four in ten customers are first-time borrowers.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy/"
+  },
+  {
+   "date": "2026-12-22",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "H&M exits textile recycler Syre and ends its $600 million offtake deal",
+   "summary": "H&M is selling its stake in the polyester recycling start-up it helped launch in 2024 and ending the commercial partnership; Syre says other investors have raised their holdings and it is close to $900 million in secured offtake.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre/"
+  },
   {
    "date": "2026-12-22",
    "tag": "CSR",
@@ -316,6 +379,15 @@
    "summary": "ARENA's new Cleaner Fuel Program will pay producers of low carbon liquid fuels per unit of output for up to 10 years, aiming to get projects to final investment decision and cut emissions in hard-to-electrify sectors such as aviation and mining.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries/"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "ESG",
+   "region": "India",
+   "title": "India–EU trade pact brings €500 million for industrial decarbonisation and CBAM safeguards",
+   "summary": "Alongside the free trade agreement, the EU commits €500 million over two years to cut emissions in Indian industry and supply chains, and a CBAM annexe extends to India any concession the EU grants another country; ratification is expected within three to four months.",
+   "source": "Reuters via Khaleej Times",
+   "url": "https://www.khaleejtimes.com/world/india-secures-eu-carbon-rule-safeguards-funding-alongside-landmark-trade-pact"
   },
   {
    "date": "2026-12-16",
@@ -649,78 +721,6 @@
    "summary": "The EEOC voted 2-1 on 8 December to finalise a rule ending annual demographic data reporting, including EEO-1 reports that since 1966 have covered private employers with 100+ staff and federal contractors with 50+. The change removes a key data source for workforce diversity disclosure, though state-level reporting duties are unaffected.",
    "source": "ESG Dive",
    "url": "https://www.esgdive.com/news/eeoc-votes-to-end-annual-demographic-reporting-from-employers-eeo1/876971/"
-  },
-  {
-   "date": "2026-12-10",
-   "tag": "CSR",
-   "region": "India",
-   "title": "NCL signs three CSR MoUs with Singrauli administration on eco-tourism, animal welfare and coaching",
-   "summary": "Coal India subsidiary Northern Coalfields will fund eco-tourism, duck rearing and fisheries at Tiyara Pond, a rescue and transport facility for community dogs, and computers and furniture for a free career centre run by AJJAKS that coaches SC, ST, OBC and EWS students for exams such as NEET and banking.",
-   "source": "Indian Masterminds",
-   "url": "https://indianmasterminds.com/news/ncl-signs-three-csr-mous-singrauli-eco-tourism-animal-welfare-education-256996/"
-  },
-  {
-   "date": "2026-12-10",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Give Grants report projects India's CSR spend could reach ₹50,000 crore in FY27",
-   "summary": "The third 'India Inc 2026' report from Give Grants, built on MCA filings of 29,500+ companies plus surveys of CSR and NGO leaders, projects CSR spend rising from ₹41,000 crore in FY25. It argues about 2% of that (~₹1,100 crore a year) could support every youth leaving child care institutions and every new acid attack survivor, and notes only 37% of Indian firms offer volunteer leave versus 65% globally.",
-   "source": "The Daily Guardian",
-   "url": "https://thedailyguardian.com/india/indias-csr-spend-may-reach-rs-50000-crore-in-fy27-2-could-support-youth-leaving-childrens-homes-and-acid-attack-survivors-782617/"
-  },
-  {
-   "date": "2026-12-10",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "US sustainable investment assets fall nearly 20% as 'greenhushing' spreads",
-   "summary": "US SIF's latest trends report puts measurable US sustainable AUM at $5.3 trillion in 2026, down from $6.6 trillion, even as the wider market grew 3.4%. The share of firms disclosing stewardship policies dropped from 69% to 41%, which US SIF attributes to managers going quiet rather than abandoning ESG.",
-   "source": "ESG Dive",
-   "url": "https://www.esgdive.com/news/us-sustainable-assets-dip-20-as-disclosures-fall-greenhushing-rises-repo/876973/"
-  },
-  {
-   "date": "2026-12-10",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Girl Rising and Meghalaya livelihoods mission launch leadership programme for 20,000 girls",
-   "summary": "Girl Rising India Foundation and the Meghalaya State Rural Livelihoods Society signed an MoU for 'Girls Lead Their Future', a four-year life-skills, leadership and entrepreneurship programme. A 2,500-participant pilot uses a 10-week blended curriculum delivered through community resource persons; a later phase adds mentorship and possible seed funding.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/girl-rising-and-meghalaya-state-rural-livelihoods-society-partner-to-empower-20-000-girls-and-young-women"
-  },
-  {
-   "date": "2026-12-10",
-   "tag": "CSR",
-   "region": "India",
-   "title": "AWS and NSDC to train 300,000 learners in AI and cloud, announced at Amazon Smbhav",
-   "summary": "The three-year skilling partnership will embed AI, cloud, data and security pathways into undergraduate curricula for academic credit. Amazon also set a goal of enabling 10% of India's textile and apparel retail exports by 2030 and signed an MoU with Indian Railways to roughly double its rail-linked cities to about 200.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/amazon-announces-ai-skilling-export-and-rail-logistics-initiatives-at-smbhav-2026"
-  },
-  {
-   "date": "2026-12-10",
-   "tag": "ESG",
-   "region": "India",
-   "title": "SEBI consults on lighter ESG rating rules, opening the market to foreign providers",
-   "summary": "A SEBI consultation paper proposes a single category of ESG rating provider with a minimum net worth of ₹50 lakh (rising to ₹1 crore over five years), dropping the separate liquid net worth test. Providers could run issuer-paid and subscriber-paid models side by side, and overseas firms could enter via Indian branches or local partnerships.",
-   "source": "ESG News",
-   "url": "https://esgnews.com/sebi-esg-rating-providers-rules-proposal/"
-  },
-  {
-   "date": "2026-12-10",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Coal India wins ₹8,000-crore Rajasthan solar-plus-storage tender",
-   "summary": "Coal India received award letters for a 975 MW solar project with 2,540 MWh of battery storage at Pugal Solar Park, Bikaner, with tariffs of ₹3.42–3.54 per kWh across two lots — a notable diversification step for the state-run coal miner.",
-   "source": "ESG News Earth",
-   "url": "https://www.esgnews.earth/latest-news/coal-india-wins-%E2%82%B98000-crore-solar-project/23544.html"
-  },
-  {
-   "date": "2026-12-10",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Saint-Gobain India and Bengaluru Airport City to set up 'CityLabs' centre for sustainable urbanism",
-   "summary": "The partnership creates a living lab for energy-efficient building solutions, including full-scale façade acoustic testing, rapid prototyping and AI/digital-twin building simulation, plus a knowledge centre linked to Saint-Gobain's IIT Madras research tie-up. No funding figure was disclosed.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/saint-gobain-india-and-bengaluru-airport-city-partner-to-establish-centre-of-excellence-for-sustainable-urbanism"
   }
  ]
 }

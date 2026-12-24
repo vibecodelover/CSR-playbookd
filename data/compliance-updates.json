@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-23",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Corporate Laws (Amendment) Bill, 2026 still not taken up as Lok Sabha clears GST bills on 23 Dec",
+   "summary": "Coverage of the 23 Dec sitting shows no consideration or passage of the Corporate Laws (Amendment) Bill, 2026; the Lok Sabha instead took up three GST amendment bills and sat late, while the Delhi laws amendment bill cleared Parliament. The bill's CSR changes remain proposals; the Winter Session runs until 30 Dec.",
+   "source": "ETV Bharat (Parliament live blog, 23 Dec 2026)",
+   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507"
+  },
   {
    "date": "2026-12-22",
    "type": "Bill",
@@ -532,15 +541,6 @@
    "summary": "The Delhi bench allowed Ernst & Young Services Pvt Ltd's Section 80G claim on donations counted towards its CSR obligation, adding to the run of tribunal rulings that the Section 37(1) CSR bar does not block 80G.",
    "source": "Taxscan",
    "url": "https://www.taxscan.in/top-stories/itat-upholds-income-tax-deduction-claimed-us-80g-by-ernst-young-for-csr-contributions-1448633"
-  },
-  {
-   "date": "2026-06-30",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ROCs penalise wrong 'CSR not applicable' declarations in AOC-4 XBRL",
-   "summary": "ROC Kolkata (M Rajkrishna Trading) and ROC Mumbai (Robinsons Cargo, Arihant Innochem) fined companies/directors where an incorrect CSR flag in AOC-4 blocked filing of CSR-2; a later GNL-1 rectification request did not cure the breach.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/?p=1058913"
   }
  ]
 }

@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-24",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Corporate Laws (Amendment) Bill, 2026 not reached on 24 Dec; both Houses adjourned to Monday 28 Dec",
+   "summary": "On Day 4 of the Winter Session the Lok Sabha passed the three GST amendment bills by voice vote and sent the newly introduced Banking Corporate Governance Reforms Bill to the Finance standing committee, but live coverage records no consideration of the Corporate Laws (Amendment) Bill, 2026. Both Houses rose early and meet again on 28 December, leaving three sittings before the session ends on 30 December. The CSR changes in the bill remain proposals, not law.",
+   "source": "The Pioneer (live updates, 24 Dec 2026)",
+   "url": "https://dailypioneer.com/india/lok-sabha-passes-three-gst-amendment-bills-arrest-powers"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "Enforcement",
+   "status": "Order",
+   "title": "ROC Mumbai fines MD ₹10,000 after AOC-4 XBRL wrongly said CSR did not apply (Complete Sports and Management India)",
+   "summary": "The company's FY 2024-25 AOC-4 XBRL declared Section 135 not applicable although it was covered. It self-reported through a suo motu application, and ROC Mumbai-I imposed ₹10,000 on the managing director under Section 450 (no penalty on the company), payable from personal funds. A reminder to check the CSR applicability field before filing financial statements.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/company-law/csr-shown-not-applicable-aoc-4-xbrl-inr-10-000-penalty-director.html"
+  },
   {
    "date": "2026-12-23",
    "type": "Bill",
@@ -523,24 +541,6 @@
    "summary": "₹5.20 lakh unspent was moved to a Schedule VII fund years late; company and five officers penalised.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/?p=1060066"
-  },
-  {
-   "date": "2026-07-13",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ROC Cuttack issues three orders for CSR-2 filed four years late (FY 2020-21)",
-   "summary": "Khemka Refractories, Gurumahraj Engicon and Kashvi Power & Steel each fined ₹2 lakh plus ₹50,000 per officer under Section 450; filing the form before adjudication and later-appointed company secretaries did not avoid the penalty.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/?p=1058998"
-  },
-  {
-   "date": "2026-07-06",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ITAT Delhi upholds Section 80G deduction on CSR contributions (Ernst & Young Services)",
-   "summary": "The Delhi bench allowed Ernst & Young Services Pvt Ltd's Section 80G claim on donations counted towards its CSR obligation, adding to the run of tribunal rulings that the Section 37(1) CSR bar does not block 80G.",
-   "source": "Taxscan",
-   "url": "https://www.taxscan.in/top-stories/itat-upholds-income-tax-deduction-claimed-us-80g-by-ernst-young-for-csr-contributions-1448633"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -28,6 +28,15 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-23",
+   "who": "Complete Sports and Management India Ltd — ROC Mumbai-I",
+   "type": "Wrong CSR disclosure in AOC-4",
+   "what": "The AOC-4 XBRL for FY 2024-25, filed in February 2026, marked CSR under Section 135 as not applicable even though the company met the thresholds. The company spotted the error and applied suo motu.",
+   "result": "Order of 24 Mar 2026: ₹10,000 penalty under Section 450 on the managing director, to be paid personally; no penalty on the company. Lesson: the CSR applicability tick-box in AOC-4 is checked against your numbers.",
+   "url": "https://taxguru.in/company-law/csr-shown-not-applicable-aoc-4-xbrl-inr-10-000-penalty-director.html",
+   "src": "TaxGuru (ROC Mumbai order PO/ADJ/03-2026/MH/01779)"
+  },
   {
    "date": "2026-12-13",
    "who": "Eastern India Construction Pvt Ltd — ROC Cuttack",

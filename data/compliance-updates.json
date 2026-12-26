@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
   {
@@ -82,6 +82,15 @@
    "summary": "The government's legislative list for the 21–30 Dec 2026 Winter Session includes the Corporate Laws (Amendment) Bill, 2026 for consideration and passage, alongside six new bills. The bill, which amends the Companies Act, 2013 and the LLP Act, 2008, was introduced in the Lok Sabha on 23 Mar 2026 and reviewed by a JPC that reported on 3 Aug 2026. It is still not law: any change to CSR thresholds or penalties applies only once it is passed by both Houses and notified.",
    "source": "The Tribune",
    "url": "https://www.tribuneindia.com/news/delhi/anti-doping-gst-reforms-among-6-bills-on-cards-as-winter-session-begins-december-21"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "Global",
+   "status": "In force",
+   "title": "35 jurisdictions now adopt ISSB standards, with 13 more planning to, per S&P's December tracker",
+   "summary": "S&P Global's December 2026 tracker counts 35 jurisdictions using IFRS S1 and S2 (voluntarily or mandatorily) as of 4 Dec 2026, with 13 more planning adoption. Recent moves include Thailand aligning its rules, the UK FCA finalising ISSB-based listing rules on a comply-or-explain basis, Brazil softening its mandate and South Africa drafting a roadmap due by March 2027. India has not formally adopted ISSB, but SEBI officials note BRSR overlaps with it on climate metrics, and companies may cross-refer existing TCFD reports in BRSR.",
+   "source": "S&P Global Sustainable1 (17 Dec 2026)",
+   "url": "https://www.spglobal.com/sustainable1/en/insights/research-reports/issb-q4-2026"
   },
   {
    "date": "2026-12-16",
@@ -532,15 +541,6 @@
    "summary": "Orders cite a Ministry instruction on CSR non-compliance — a signal that CSR-2 non-filers are being flagged systematically.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/?p=1063565"
-  },
-  {
-   "date": "2026-07-17",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ROC Delhi II penalises Varindera Constructions for late transfer of unspent CSR (FY 2020-21)",
-   "summary": "₹5.20 lakh unspent was moved to a Schedule VII fund years late; company and five officers penalised.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/?p=1060066"
   }
  ]
 }

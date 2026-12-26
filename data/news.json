@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-25",
+   "tag": "CSR",
+   "region": "India",
+   "title": "CBM India and SBI Foundation train 200 Tripura educators in inclusive teaching",
+   "summary": "Five-day programmes for 200 teachers in Tripura focused on inclusive education and foundational learning, so that children with disabilities are better supported in mainstream classrooms.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/cbm-india-sbi-foundation-train-200-educatorstripura/"
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Bank of Maharashtra gives ₹11 crore to the CM's Relief Fund for drought and water work",
+   "summary": "The public-sector lender's ₹11 crore contribution to the Maharashtra Chief Minister's Relief Fund is earmarked for drought mitigation and water conservation in the state.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/bank-of-maharashtra-chief-minister-relief-fund-drought-mitigation-water-conservation/"
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "CSR",
+   "region": "India",
+   "title": "PepsiCo India marks 40 years with a ₹5,700 crore investment plan to 2030",
+   "summary": "Alongside a new corporate film, PepsiCo India restated plans to invest ₹5,700 crore by 2030 and said it sources from over 36,000 farmers in 14 states; it also claims 93% of its foods volume is in recycle-ready packaging and that it replenishes more water than it uses at high-risk sites.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/decades-billion-smiles-pepsico-india-corporate-campaign/"
+  },
   {
    "date": "2026-12-24",
    "tag": "CSR",
@@ -28,6 +55,24 @@
    "summary": "Sri Sathya Sai district signed an MoU with Hyundai Transys for ₹2 crore of CSR funding, alongside ₹10 crore from Kia India, to build an ITI on two acres in Penukonda, Andhra Pradesh, meant to train local youth for industrial jobs from the next academic year.",
    "source": "The Hans India",
    "url": "https://www.thehansindia.com/news/cities/anantapur/mou-inked-for-penukonda-iti-college-1155079"
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "ESG",
+   "region": "India",
+   "title": "33 GW of India's auctioned renewable capacity still has no buyer",
+   "summary": "A Rajya Sabha reply says 33,146 MW awarded by SECI, NTPC, NHPC and SJVN since April 2023 lacked signed power sale agreements as of 30 November, while solar and wind curtailment roughly tripled in FY26 amid transmission delays.",
+   "source": "ESG News",
+   "url": "https://esgnews.com/india-renewables-unsigned-power-sale-agreements/"
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "CSR",
+   "region": "Global",
+   "title": "Petrobras puts over $9 million into Brazilian waste-picker cooperatives",
+   "summary": "Nine projects in São Paulo, Rio de Janeiro and Bahia will get R$51 million; about R$27 million funds used-cooking-oil collection near refineries from late 2027, and the rest flows through Brazil's Recycling Incentive Law, which lets firms direct up to 1% of income tax due.",
+   "source": "ESG News",
+   "url": "https://esgnews.com/petrobras-waste-pickers-cooking-oil-projects/"
   },
   {
    "date": "2026-12-23",
@@ -676,51 +721,6 @@
    "summary": "The NatWest Future Finance Academy, a CSR programme run with FUEL SkillTech University, offers a one-year postgraduate course in AI for financial services and banking, with NatWest staff mentoring capstone projects and placement support into BFSI firms and GCCs. The first cohort of 35 scholarship students, chosen on merit and financial need, starts in December 2026.",
    "source": "The CSR Universe",
    "url": "https://thecsruniverse.com/articles/natwest-group-india-and-fuel-launch-future-finance-academy-to-train-first-generation-students-in-ai-for-banking"
-  },
-  {
-   "date": "2026-12-11",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "EU presidency's ETS compromise would earmark 40% of auction revenue for green investment",
-   "summary": "The Irish Council presidency's compromise on the EU carbon market reform would steer 40% of ETS auction revenue to climate investment and give 40 million of 75 million extra free allowances to the most trade-exposed sectors, while a planned extension to flights of up to 5,000 km looks set to be dropped. More than a dozen states, including Poland and Italy, want a slower post-2039 allowance decline; environment ministers were due to set their position before talks with Parliament.",
-   "source": "ESG News",
-   "url": "https://esgnews.com/eu-carbon-market-reform-compromise/"
-  },
-  {
-   "date": "2026-12-11",
-   "tag": "Event",
-   "region": "India",
-   "title": "ASSOCHAM panel on 16 December to examine why few Indian women reach the top job",
-   "summary": "ASSOCHAM, with ThriveEdge and WICCI, is hosting an online panel at 3 pm IST on 16 December titled 'The 15% Ceiling', aiming to produce five practical recommendations for employers. Speakers include NTPC's ED (HR) Premlata, Shillong Times editor Patricia Mukhim and Oil India GM Krishna Hazarika Rao; registration is free via the event page.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/women-reaching-india-top-leadership-roles/"
-  },
-  {
-   "date": "2026-12-11",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Study finds Indian companies set climate targets but lack climate-ready workforces",
-   "summary": "'The State of India's Climate Workforce Readiness 2026' by Ashoka University and Sattva Consulting (supported by EDF) covered 28 firms in five high-transition sectors. While 93% see climate risk as a business risk and 96% have net-zero or interim targets, only 54% of senior leaders could explain that risk in operational or financial terms and only half could name roles needing climate skills.",
-   "source": "ThePrint (PTI)",
-   "url": "https://theprint.in/india/gaps-in-climate-preparedness-of-companies-in-india-study/3124180"
-  },
-  {
-   "date": "2026-12-11",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Coforge plans 30 public libraries across Delhi NCR under its education CSR",
-   "summary": "Coforge's four existing community libraries logged about 3.5 lakh visits and 1.3 lakh book issues by November 2026, drawing some 16,000 children from 450 schools. An impact assessment of the Noida library found 91% of returning users reported better reading habits; the company works with Tata Trusts' Parag Initiative to train librarians in storytelling.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/coforge-anuradha-sehgal-public-libraries-across-delhi-ncr-under-education-csr/"
-  },
-  {
-   "date": "2026-12-11",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Goldman Sachs reaches its $750 billion sustainable finance goal five years early",
-   "summary": "Goldman's latest sustainability report says it passed the 2030 target in 2025, with about $760 billion deployed across climate transition and inclusive growth (58% to transition, clean energy the largest slice at 37%). It met seven of ten operational goals and expects cumulative volume to top $1 trillion in coming years.",
-   "source": "ESG Dive",
-   "url": "https://www.esgdive.com/news/goldman-sachs-hits-750b-sustainable-finance-goal-early/877110/"
   }
  ]
 }

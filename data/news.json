@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-26",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Fossil CO2 emissions set to dip in 2026 as clean energy gains pace",
+   "summary": "A Bloomberg year-end review cites the Global Carbon Budget projecting a 0.4% fall in fossil-fuel CO2 to 38.2 billion tonnes in 2026, after more than 1% growth in 2025. BloombergNEF expects battery additions up 45% on 2025, and nearly 20 million new EVs have been added this year.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/world-news/the-good-climate-news-of-2026-emissions-dip-clean-energy-gains-momentum-126122600062_1.html"
+  },
+  {
+   "date": "2026-12-26",
+   "tag": "CSR",
+   "region": "India",
+   "title": "NRAI Kolkata's Santa's Cause targets 5,000 children and elderly this Christmas",
+   "summary": "Kolkata restaurateurs in the NRAI chapter are working with about 10 NGOs and three old-age homes on the annual Santa's Cause drive, aiming to reach some 5,000 people; Anmol Industries is supplying fruit cakes for children.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/nrai-kolkatas-santas-cause-aims-to-reach-5000-children-and-senior-citizens/"
+  },
   {
    "date": "2026-12-25",
    "tag": "CSR",
@@ -10,6 +28,15 @@
    "summary": "Five-day programmes for 200 teachers in Tripura focused on inclusive education and foundational learning, so that children with disabilities are better supported in mainstream classrooms.",
    "source": "India CSR",
    "url": "https://indiacsr.in/cbm-india-sbi-foundation-train-200-educatorstripura/"
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "ESG",
+   "region": "India",
+   "title": "KPMG: 99% of India's largest companies now publish sustainability reports",
+   "summary": "KPMG's 2026 survey puts sustainability reporting among India's top 100 companies at 99%, up from 88% in 2024, and independent assurance at 88% (from 65%). Scope 3 disclosure lags at 69%, below the 73% global average for the same group.",
+   "source": "ESG News",
+   "url": "https://www.esgnews.earth/latest-news/india-hits-99-percent-sustainability-reporting/23775.html"
   },
   {
    "date": "2026-12-24",
@@ -55,6 +82,15 @@
    "summary": "Sri Sathya Sai district signed an MoU with Hyundai Transys for ₹2 crore of CSR funding, alongside ₹10 crore from Kia India, to build an ITI on two acres in Penukonda, Andhra Pradesh, meant to train local youth for industrial jobs from the next academic year.",
    "source": "The Hans India",
    "url": "https://www.thehansindia.com/news/cities/anantapur/mou-inked-for-penukonda-iti-college-1155079"
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "CSR",
+   "region": "Global",
+   "title": "Most CSR teams expect flat budgets in 2027 and tighter links to business goals",
+   "summary": "An ACCP survey of 187 corporate social impact professionals found 60% expect 2027 budgets to hold steady, 27% expect a rise and 9% a cut. 56% foresee closer integration with business priorities, 29% expect to fund fewer nonprofits and 65% expect heavier AI use in grant-making.",
+   "source": "ESG Dive",
+   "url": "https://www.esgdive.com/news/csr-teams-focused-on-business-integration-as-budgets-stay-flat-for-2027-ac/886732/"
   },
   {
    "date": "2026-12-23",
@@ -109,6 +145,15 @@
    "summary": "The joint WCI auction will offer about 42.7 million current allowances, down from 49.4 million in November; the same digest notes four residents of Huaraz, Peru, have filed a new suit against RWE in Essen over glacial-lake flood-protection costs.",
    "source": "ESG News",
    "url": "https://esgnews.com/carbon-desk-daily-december-23-2026/"
+  },
+  {
+   "date": "2026-12-22",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Malabar Group unveils ₹200 crore five-year CSR plan for Kerala",
+   "summary": "To be run through Malabar Trust, the plan allots ₹80 crore to healthcare, ₹40 crore to environment (including one lakh fruit saplings), ₹30 crore each to education scholarships for 4,000 girls and hunger relief, and ₹20 crore to elderly care homes in every district.",
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/business/malabar-group-announces-%E2%82%B9200-crore-five-year-csr-plan-for-keralam-2-2"
   },
   {
    "date": "2026-12-22",
@@ -455,6 +500,15 @@
   {
    "date": "2026-12-16",
    "tag": "ESG",
+   "region": "Global",
+   "title": "KPMG survey: 83% of large companies report on sustainability, 76% of top 250 disclose Scope 3",
+   "summary": "KPMG's biennial survey of more than 5,500 large companies found sustainability reporting up four points to 83%. Among the world's 250 biggest reporters, 76% disclose Scope 3 (Europe 86%), while only 70% of top US companies do.",
+   "source": "ESG Dive",
+   "url": "https://www.esgdive.com/news/scope-3-reporting-hits-76-percent-globally-but-us-progress-lags-kpmg/886065/"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "ESG",
    "region": "India",
    "title": "India–EU trade pact brings €500 million for industrial decarbonisation and CBAM safeguards",
    "summary": "Alongside the free trade agreement, the EU commits €500 million over two years to cut emissions in Indian industry and supply chains, and a CBAM annexe extends to India any concession the EU grants another country; ratification is expected within three to four months.",
@@ -532,6 +586,15 @@
    "summary": "India Yamaha Motor's CSR gave laboratory equipment and two ICU ventilators to the Arignar Anna Memorial Cancer Hospital. It also supported new signals at two junctions in the SIPCOT industrial park at Vallam Vadagal.",
    "source": "The CSR Universe",
    "url": "https://thecsruniverse.com/articles/yamaha-strengthens-public-healthcare-and-road-safety-infrastructure-in-kanchipuram"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "ESG",
+   "region": "India",
+   "title": "SEBI consults on lighter, standalone rules for ESG rating providers",
+   "summary": "SEBI proposes a separate framework for ESG rating providers (only 19 registered so far): merging two categories, dropping six mandatory products, letting foreign providers enter via subsidiaries or branches, and requiring unsolicited ratings to show separate E, S and G scores. Comments are open until 24 January 2027.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/india-proposes-easing-regulatory-burden-for-esg-ratings-providers/"
   },
   {
    "date": "2026-12-15",
@@ -658,69 +721,6 @@
    "summary": "ONGC's Jorhat Asset handed a pick-up vehicle, a ₹12.59 lakh CSR outlay, to the Agricultural Produce Market Committee in Mokokchung, Nagaland. It will be used to move farm produce to market and is expected to benefit around 150 farmers and market stakeholders.",
    "source": "PSU Connect",
    "url": "https://www.psuconnect.in/corporate-social-responsibility/ongc-hands-over-bolero-pick-up-to-mokokchung-apmc-under-csr-to-support-nagaland-farmers/69332"
-  },
-  {
-   "date": "2026-12-13",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Hindustan Zinc's renewable power use rises to 892 million units in FY26",
-   "summary": "The Vedanta group company sourced 892 million units of renewable electricity in FY26, up from 632 million units a year earlier, with 519 MU coming through a 530 MW round-the-clock supply deal with Serentica Renewables. It targets 70% renewable electricity by FY28; its Pantnagar metal and alloy plants already run fully on renewables. Its SBTi-validated goals are a 50% cut in Scope 1 and 2 and 25% in Scope 3 emissions by 2030 versus 2020, and net zero by 2050.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/hindustan-zinc-renewable-electricity-892-million-units-fy26/"
-  },
-  {
-   "date": "2026-12-12",
-   "tag": "CSR",
-   "region": "India",
-   "title": "NALCO and ALIMCO give assistive devices to 78 visually impaired students in Bhubaneswar",
-   "summary": "At a camp at the Bhima Bhoi government vocational school for the visually impaired, NALCO and ALIMCO distributed smart canes, braille kits and screen-reading phones to 78 students. A braille embosser and five AI-powered scanning and reading devices were also installed at the school.",
-   "source": "PSU Connect",
-   "url": "https://www.psuconnect.in/corporate-social-responsibility/nalco-distributes-assistive-devices-to-78-visually-impaired-students/69286"
-  },
-  {
-   "date": "2026-12-12",
-   "tag": "CSR",
-   "region": "India",
-   "title": "SBI rolls out three CSR initiatives in Sikkim, including support for 200 TB patients",
-   "summary": "In the presence of Finance Minister Nirmala Sitharaman and Chief Minister Prem Singh Tamang, State Bank of India handed an ambulance to the state health department (via STNM Hospital), gave ₹12 lakh to the State TB Cell to adopt 200 TB patients, and provided about ₹6.5 lakh to a child care home for beds, computers, water filters and a sanitary napkin vending machine.",
-   "source": "Daily Excelsior (PTI)",
-   "url": "https://www.dailyexcelsior.com/sbi-undertakes-three-csr-initiatives-in-sikkim"
-  },
-  {
-   "date": "2026-12-11",
-   "tag": "CSR",
-   "region": "India",
-   "title": "HCLFoundation's My E-Haat nearly triples artisan sales, now supports over 5,500 craftspeople",
-   "summary": "Launched in August 2021, HCLFoundation's online marketplace for artisans now supports more than 5,500 craftspeople, 70% of them women. Sales have nearly tripled since launch, customers have grown five-fold and average artisan income is up by as much as 30%. At its 2026 conclave, attended by over 170 artisans, the foundation showcased AI-based product authentication and fabric verification; partners include TRIFED, the National Crafts Museum and prison departments in Karnataka and Tamil Nadu.",
-   "source": "HCLTech",
-   "url": "https://www.hcltech.com/press-releases/hclfoundations-my-e-haat-initiative-triples-product-sales-artisans-empowers-over"
-  },
-  {
-   "date": "2026-12-11",
-   "tag": "CSR",
-   "region": "India",
-   "title": "BPR&D and SaveLIFE Foundation sign MoU to train police in crash investigation and emergency response",
-   "summary": "The Home Ministry's Bureau of Police Research and Development, through its traffic-technology centre of excellence, and SaveLIFE Foundation will train police in scientific crash investigation, data-led enforcement and highway emergency response. The model builds on the Zero Fatality District programme developed with MoRTH, using a train-the-trainer approach to reach state and UT police academies; SaveLIFE provides curriculum support pro bono and BPR&D-CAPT Bhopal leads delivery.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/bpr-d-and-savelife-foundation-partner-to-strengthen-police-capacity-for-road-safety-across-india"
-  },
-  {
-   "date": "2026-12-11",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Nestlé India widens its integrated village development programme to 70 villages",
-   "summary": "Nestlé India's CSR village programme now spans 70 villages near its sites in Punjab, Haryana, Goa, Uttarakhand, Himachal Pradesh, Gujarat and Karnataka, after adding Nanjangud in November 2026. It covers health and nutrition, education, water and sanitation, skilling, farm livelihoods and village infrastructure, and helps households access government schemes. No budget or beneficiary figures were disclosed.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/nestl-india-expands-integrated-village-development-programme-to-70-villages-across-seven-locations"
-  },
-  {
-   "date": "2026-12-11",
-   "tag": "CSR",
-   "region": "India",
-   "title": "NatWest Group India and FUEL launch an AI-for-banking academy for first-generation students",
-   "summary": "The NatWest Future Finance Academy, a CSR programme run with FUEL SkillTech University, offers a one-year postgraduate course in AI for financial services and banking, with NatWest staff mentoring capstone projects and placement support into BFSI firms and GCCs. The first cohort of 35 scholarship students, chosen on merit and financial need, starts in December 2026.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/natwest-group-india-and-fuel-launch-future-finance-academy-to-train-first-generation-students-in-ai-for-banking"
   }
  ]
 }

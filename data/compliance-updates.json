@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-26",
+   "type": "Rule",
+   "status": "In force",
+   "title": "Karnataka minister tells Legislative Council the state cannot direct how companies spend CSR funds",
+   "summary": "Replying to an MLC's notice, Industries Minister MB Patil said a state government has no statutory power over corporate CSR spending; boards decide projects under Section 135 and MCA oversees compliance. Reminder: state CSR portals and appeals are voluntary — eligibility still depends on Schedule VII and the CSR Rules.",
+   "source": "Organiser",
+   "url": "https://organiser.org/2026/12/26/434700/bharat/karnataka/karnataka-congress-govt-exposed-mb-patil-admits-it-has-no-legal-power-over-corporate-csr-funds"
+  },
   {
    "date": "2026-12-24",
    "type": "Bill",
@@ -532,15 +541,6 @@
    "summary": "CSR-2 due June 2022 was filed only in June 2026; late filing did not cure the continuing default. ₹2 lakh on the company and ₹50,000 on each of three officers under Section 450.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/?p=1063574"
-  },
-  {
-   "date": "2026-07-24",
-   "type": "Enforcement",
-   "status": "Drive",
-   "title": "ROCs issue show-cause notices to companies that never filed Form CSR-2 for FY 2021-22",
-   "summary": "Orders cite a Ministry instruction on CSR non-compliance — a signal that CSR-2 non-filers are being flagged systematically.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/?p=1063565"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "note": "Official figures: MCA National CSR Portal / Parliament replies. Latest year marked 'analyst' is from reports built on MCA filings and is replaced when MCA publishes official numbers.",
  "trend": [
   {
@@ -705,14 +705,6 @@
    "sdg": 10
   },
   {
-   "big": "12%",
-   "t": "Of NCD-related CSR goes to heart disease",
-   "s": "Cardiovascular disease causes over half of NCD deaths; cancer gets about 62% of the funding.",
-   "src": "Sattva, Catalytic CSR (Nov 2026)",
-   "url": "https://indiacsr.in/csr-funding-falls-short-of-india-biggest-challenges/",
-   "sdg": 3
-  },
-  {
    "big": "₹0.24",
    "t": "For work exposure per ₹1 on academics and skills",
    "s": "Graduates face 25.9% unemployment — exposure to the world of work is under-funded.",
@@ -727,6 +719,14 @@
    "src": "Sattva, Catalytic CSR (Nov 2026)",
    "url": "https://indiacsr.in/csr-funding-falls-short-of-india-biggest-challenges/",
    "sdg": 6
+  },
+  {
+   "big": "88%",
+   "t": "Of India's top 100 companies get sustainability reports independently assured",
+   "s": "Up from 65% in 2024; 99 of the 100 now publish a sustainability report, but only 69% disclose Scope 3.",
+   "src": "KPMG Survey of Sustainability Reporting 2026",
+   "url": "https://kpmg.com/in/en/insights/2026/12/survey-of-sustainability-reporting.html",
+   "sdg": 12
   }
  ],
  "global": [
@@ -790,6 +790,67 @@
   ]
  },
  "reports": [
+  {
+   "id": "kpmg-ssr",
+   "name": "KPMG Survey of Sustainability Reporting 2026",
+   "sub": "Changing landscape, different paths",
+   "org": "KPMG",
+   "date": "2026-12-08",
+   "sdg": 12,
+   "url": "https://kpmg.com/in/en/insights/2026/12/survey-of-sustainability-reporting.html",
+   "sample": "Public reports of the 100 largest companies in each of 55 jurisdictions (5,500 N100 firms) plus the world's 250 largest by revenue (G250); India figures cover its top 100 companies",
+   "stats": [
+    [
+     "99 of 100",
+     "of India's largest companies now publish sustainability reports"
+    ],
+    [
+     "88%",
+     "of Indian reporters obtain independent assurance, up from 65% in 2024"
+    ],
+    [
+     "69%",
+     "of Indian reporters disclose Scope 3 (value-chain) emissions, versus 73% of N100 firms globally"
+    ],
+    [
+     "83%",
+     "of the 5,500 largest companies across 55 jurisdictions report on sustainability, up 4 points on 2024"
+    ],
+    [
+     "77%",
+     "of the world's 250 largest companies use double materiality, up 27 points in two years"
+    ],
+    [
+     "40%",
+     "of companies disclose how sustainability initiatives contribute to performance"
+    ]
+   ],
+   "take": [
+    "Assurance is becoming the norm: 80% of the G250 and 63% of N100 firms now have sustainability data assured, mostly limited assurance on selected indicators.",
+    "Reporting frameworks are fragmenting: GRI use fell to 53% of the G250 and 54% of N100 firms as companies follow local mandates.",
+    "Nature is now a mainstream risk: 67% of the G250 flag biodiversity loss as a business risk, up from 28% in 2020.",
+    "About half of surveyed companies use sustainability indicators in setting executive pay; cost savings are the most common way benefits are quantified."
+   ],
+   "act": "Make CSR impact data assurance-ready: define a few auditable outcome indicators with evidence trails, and add value-chain and community metrics that can sit in the company's assured BRSR and sustainability disclosures.",
+   "src": [
+    [
+     "KPMG India — Survey of Sustainability Reporting 2026",
+     "https://kpmg.com/in/en/insights/2026/12/survey-of-sustainability-reporting.html"
+    ],
+    [
+     "KPMG International press release (8 Dec 2026)",
+     "https://kpmg.com/xx/en/media/press-releases/2026/12/sustainability-reporting-reaches-new-global-high-as-companies-take-increasingly-different-paths.html"
+    ],
+    [
+     "ESG Today (9 Dec 2026)",
+     "https://www.esgtoday.com/use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey/"
+    ],
+    [
+     "ESG News — India figures",
+     "https://www.esgnews.earth/latest-news/india-hits-99-percent-sustainability-reporting/23775.html"
+    ]
+   ]
+  },
   {
    "id": "hdr",
    "name": "Human Development Report 2026",
@@ -1316,58 +1377,6 @@
     [
      "YourStory",
      "https://yourstory.com/socialstory/2026/02/private-sector-giving-india-development-growth"
-    ]
-   ]
-  },
-  {
-   "id": "hig",
-   "name": "How India Gives 2025–26",
-   "sub": "Household giving — 3rd edition",
-   "org": "Centre for Social Impact & Philanthropy, Ashoka University",
-   "date": "2026-02-20",
-   "sdg": 1,
-   "url": "https://csip.ashoka.edu.in/how-india-gives-2026/",
-   "sample": "7,225 surveys and 20 qualitative interviews across 20 states in 11 languages",
-   "stats": [
-    [
-     "₹54,000 cr",
-     "Everyday household giving per year"
-    ],
-    [
-     "68%",
-     "of Indians give in some form — cash, in-kind or time"
-    ],
-    [
-     "45.9%",
-     "of individual donations go to religious organisations"
-    ],
-    [
-     "41.8%",
-     "go directly to people begging"
-    ]
-   ],
-   "take": [
-    "Households give more each year than all mandatory CSR, but mostly informally and outside organised non-profits.",
-    "Giving cuts across income levels, and participation rises as incomes grow.",
-    "In-kind giving leads, followed by cash."
-   ],
-   "act": "A large, untapped retail base: payroll giving and matching can channel everyday generosity to credible NGOs.",
-   "src": [
-    [
-     "CSIP, Ashoka University — How India Gives 2025-26",
-     "https://csip.ashoka.edu.in/how-india-gives-2026/"
-    ],
-    [
-     "TheCSRUniverse",
-     "https://thecsruniverse.com/articles/ashoka-university-s-how-india-gives-2025-26-finds-68-indians-contribute-540-billion-annually"
-    ],
-    [
-     "Free Press Journal",
-     "https://www.freepressjournal.in/business/459-individual-donations-go-to-religious-bodies-418-given-directly-to-beggars-how-india-gives-report"
-    ],
-    [
-     "CSIP research",
-     "https://csip.ashoka.edu.in/?p=1236"
     ]
    ]
   }

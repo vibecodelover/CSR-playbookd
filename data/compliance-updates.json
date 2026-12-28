@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-27",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "CSR threshold change in the Corporate Laws (Amendment) Bill, 2026 still awaits Parliament as the Winter Session resumes",
+   "summary": "India CSR notes the Bill remains listed for consideration but had not been passed as of 27 December. If enacted, the net profit trigger for mandatory CSR rises from ₹5 crore to ₹10 crore (net worth ₹500 crore and turnover ₹1,000 crore tests unchanged), ongoing-project unspent amounts get 90 days instead of 30 to reach the Unspent CSR Account, and the no-CSR-committee limit rises from ₹50 lakh to ₹1 crore. Nothing changes until the Act is passed by both Houses and notified.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/corporate-laws-amendment-bill-2026-csr-threshold-winter-session/"
+  },
   {
    "date": "2026-12-26",
    "type": "Rule",
@@ -10,6 +19,15 @@
    "summary": "Replying to an MLC's notice, Industries Minister MB Patil said a state government has no statutory power over corporate CSR spending; boards decide projects under Section 135 and MCA oversees compliance. Reminder: state CSR portals and appeals are voluntary — eligibility still depends on Schedule VII and the CSR Rules.",
    "source": "Organiser",
    "url": "https://organiser.org/2026/12/26/434700/bharat/karnataka/karnataka-congress-govt-exposed-mb-patil-admits-it-has-no-legal-power-over-corporate-csr-funds"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Explainer: about 11,200 companies could fall outside mandatory CSR under the Bill's ₹10 crore profit test",
+   "summary": "A TaxGuru analysis of the JPC-reported Bill says the three Section 135(1) tests stay alternatives (meeting any one still triggers CSR), the ₹10 crore net profit figure would be fixed in the Act itself rather than left to rules, and JPC data put the companies likely to exit at roughly 11,204, accounting for about ₹1,281.67 crore of CSR spend. The Section 135(7) penalty and the six-month deadline for other unspent amounts are unchanged. Status: pending, not yet law.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/company-law/csr-applicability-corporate-laws-amendment-bill-2026-proposed-rs-10-crore-profit-limit.html"
   },
   {
    "date": "2026-12-24",
@@ -523,24 +541,6 @@
    "summary": "Suo-motu application; ₹34.08 lakh FY 2023-24 obligation not met; ₹14.16 lakh penalty on the company plus officers under Section 135(7).",
    "source": "TaxGuru",
    "url": "https://taxguru.in/?p=1065542"
-  },
-  {
-   "date": "2026-08-03",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ROC Mumbai II also penalises Royal Foodstuffs for FY 2020-21 unspent CSR",
-   "summary": "₹5.51 lakh not transferred by Sep 2021; ₹11.02 lakh on the company and ₹55,092 on each of two directors.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/company-law/roc-imposes-rs-12-12-lakh-penalty-failure-transfer-unspent-csr-amount.html"
-  },
-  {
-   "date": "2026-07-27",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ROC Cuttack penalises Malook Chand Foods for late Form CSR-2 (FY 2020-21)",
-   "summary": "CSR-2 due June 2022 was filed only in June 2026; late filing did not cure the continuing default. ₹2 lakh on the company and ₹50,000 on each of three officers under Section 450.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/?p=1063574"
   }
  ]
 }

@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-27",
+   "tag": "ESG",
+   "region": "India",
+   "title": "India signed 18 green hydrogen offtake deals in 2026, most of them export-linked",
+   "summary": "Citing MNRE's Year-End Review 2026, Indian firms signed 18 offtake deals this year covering over 400,000 tonnes a year; of 23 contracts since the National Green Hydrogen Mission began, over 70% are tied to exports. Delivering them would need more than $9.5 billion (about ₹90,000 crore) of investment.",
+   "source": "ESG News",
+   "url": "https://esgnews.com/india-green-hydrogen-offtake-2026"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "ESG",
+   "region": "India",
+   "title": "India adds 51.7 GW of renewable capacity in January–November 2026",
+   "summary": "MNRE's year-end review shows 51.69 GW of renewables added in the first eleven months of 2026, up from 44.58 GW a year earlier, with solar contributing 44.73 GW. Total renewable capacity including large hydro reached about 309.7 GW in November, and solar alone about 180.5 GW.",
+   "source": "ESG News",
+   "url": "https://esgnews.com/india-renewable-capacity-2026-51-gw"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "ESG",
+   "region": "India",
+   "title": "GACL and CleanMax take Gujarat hybrid renewable partnership to nearly 300 MW",
+   "summary": "Gujarat Alkalies and Chemicals added a second captive wind-solar hybrid project with CleanMax (65 MW wind plus about 74 MWp solar), bringing the combined portfolio to about 299 MW and total investment above ₹2,000 crore. CleanMax projects about 67 crore units of clean power and roughly 4.8 lakh tonnes of CO2 avoided a year.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/gacl-cleanmax-gujarat-renewable-energy-hybrid-300-mw/"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "ESG",
+   "region": "India",
+   "title": "MIGA guarantees back IIFCL's US$321.5 million solar refinancing",
+   "summary": "India Infrastructure Finance Company secured a facility of up to US$321.5 million from Citi, HSBC and J.P. Morgan, backed by World Bank Group MIGA guarantees. The 15-year loan refinances operating solar projects expected to generate about 4,900 GWh a year, avoiding an estimated 3.6 million tonnes of CO2e annually.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/iifcl-miga-solar-refinancing-321-million/"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Re Sustainability plans ₹1,100 crore India Circularity Park in Hyderabad",
+   "summary": "Re Sustainability signed an MoU with the Telangana government for a 12-acre industrial recycling park to be built in two phases, projected to create 500+ direct jobs over five years. Its anchor unit, a Re Aarti joint venture with Aarti Industries, aims to convert 100 tonnes of plastic a day into pyrolysis oil from 2027; not all approvals are in place yet.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/re-sustainability-circularity-park-telangana/"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "Event",
+   "region": "India",
+   "title": "REC wins SKOCH ESG Gold after cutting operational emissions by 69%",
+   "summary": "REC Limited received the SKOCH ESG Gold award in New Delhi on 19 December for its Scope 1 and 2 net-zero pathway. Its combined Scope 1 and 2 emissions fell from about 2,183 tCO2e in FY25 to about 674 tCO2e in FY26, and it targets net zero on these scopes by 2035.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/rec-skoch-esg-gold-award-scope-1-2-emissions-69-per-cent/"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "Event",
+   "region": "India",
+   "title": "Amara Raja Better Way Awards 2026 honour four grassroots enterprises",
+   "summary": "Amara Raja Group named four winners in Hyderabad, each receiving ₹3 lakh and a year of business mentoring: Yazali Farmers Producer Company, artisan enterprise Kalapuri (2,175 artisans, 76% women), Him Vikas Swayat Sahkarita (1,058 rural women) and Sovque, an AI voice platform for daily-wage workers.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/amara-raja-better-way-awards-grassroots-enterprises-2026/"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "CSR",
+   "region": "India",
+   "title": "IREL gives 270 bicycles to schoolgirls in Andhra Pradesh under CSR",
+   "summary": "IREL (India) Ltd's rare-earth permanent magnet unit distributed 270 bicycles to girl students at a Zilla Parishad school in Anakapalli district to ease school access. The PSU reports a FY 2025-26 CSR obligation of ₹23.93 crore against ₹25.33 crore actually spent.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/irel-csr-270-bicycles-girls-education-andhra-pradesh/"
+  },
   {
    "date": "2026-12-26",
    "tag": "ESG",
@@ -649,78 +721,6 @@
    "summary": "Talks in Brussels on 11 December ran past midnight without a common position on revising the Emissions Trading System, with Italy leading the opposition over de-industrialisation fears. Negotiations resume under Lithuania's Council presidency from January, and both Council and Parliament still need positions before final talks can start.",
    "source": "Carbon Herald",
    "url": "https://carbonherald.com/eu-carbon-market-overhaul-delayed-after-member-states-reach-impasse/"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "GRI asks the ISSB to bring its nature reporting proposal closer to GRI standards",
-   "summary": "Responding to the ISSB's consultation on a nature-related Practice Statement, GRI said about 4,500 large and listed companies already report with its nature standards, including GRI 101: Biodiversity. It also urged governments to base nature reporting rules on both GRI and ISSB standards.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements/"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Vehicle recycler CERO earns 1,910 carbon credits from four scrapping facilities",
-   "summary": "The Mahindra Accelo–MSTC joint venture secured the credits under the Cercarbono standard in the first phase of a programme with Meta Materials Circular Markets. It expects roughly 5,400 to 6,000 credits for FY2026-27 and more than 10,000 in total by FY2027-28.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/cero-secures-1-910-carbon-credits-for-vehicle-recycling-in-first-phase-of-programme-with-mmcm"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Marico lifts renewables to 77.3% of operational energy; two plants certified carbon neutral",
-   "summary": "The FY2025-26 share is up from 72.68% a year earlier, while total energy use fell 6.8%. The Jalgaon and Perundurai plants were certified carbon neutral, and the company spent ₹7.7 crore on more than 26 energy conservation initiatives.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/marico-renewable-energy-carbon-neutral-plants/"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "CSR",
-   "region": "India",
-   "title": "VPR Mining CSR gives ₹1 crore of computers to Nellore welfare hostels",
-   "summary": "Under the Vidya Vasathi Vikasam programme, Nellore MP Vemireddy Prabhakar Reddy and Kovur MLA Vemireddy Prashanthi Reddy handed 100 desktops and 100 printers, worth about ₹1 crore and funded through VPR Mining's CSR, to SC, ST and BC welfare hostels. The district collector set out a two-phase plan covering 155 schools and hostels, with ₹20 crore needed for Phase-I repairs, ₹6.5 crore pledged by donors so far and a gap of about ₹28 crore.",
-   "source": "The Hans India",
-   "url": "https://www.thehansindia.com/news/cities/nellore/vpr-extends-rs-1-crore-support-for-welfare-hostels-under-vvv-1151732"
-  },
-  {
-   "date": "2026-12-14",
-   "tag": "CSR",
-   "region": "India",
-   "title": "MetLife Foundation takes its anti-stubble-burning project to 45 villages in Fatehabad, Haryana",
-   "summary": "Project Samriddhi, run with PNB MetLife and the Foundation for Development Initiative, began in Jind in 2024 and reports reaching 19,000 farmers there and keeping over 15,000 tonnes of crop residue from being burnt. The article cites satellite data showing 36 paddy fires in Fatehabad in 2026, against 579 in 2023. The grant amount was not disclosed.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/metlife-foundation-project-samriddhi-fatehabad/"
-  },
-  {
-   "date": "2026-12-14",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Signify lights up 58 border villages in Arunachal Pradesh's Changlang district",
-   "summary": "Its Har Gaon Roshan CSR programme has installed more than 1,000 LED streetlights along the Indo-Myanmar border, reaching nearly 23,000 residents. The work was done with Tarq Foundation, the district administration and Assam Rifles, and over 100 local people were trained in upkeep.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/signify-extends-har-gaon-roshan-initiative-to-58-villages-along-indo-myanmar-border-in-arunachal-pradesh"
-  },
-  {
-   "date": "2026-12-14",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Hindustan Shipyard funds heart screening for 1,200 Visakhapatnam police personnel",
-   "summary": "Defence PSU Hindustan Shipyard Limited has committed ₹12 lakh from its CSR budget for coronary artery calcium screening of 1,200 Visakhapatnam City Police personnel aged over 40, delivered with Neuberg Diagnostics–Vijaya Medical Centre. The programme was launched on 12 December in the presence of Andhra Pradesh Home Minister Vangalapudi Anitha and the city police commissioner.",
-   "source": "Indian Masterminds",
-   "url": "https://indianmasterminds.com/csr/hsl-csr-cardiac-screening-1200-visakhapatnam-police-personnel-258282/"
-  },
-  {
-   "date": "2026-12-14",
-   "tag": "CSR",
-   "region": "India",
-   "title": "ONGC gives a produce vehicle to Mokokchung market committee to help Nagaland farmers",
-   "summary": "ONGC's Jorhat Asset handed a pick-up vehicle, a ₹12.59 lakh CSR outlay, to the Agricultural Produce Market Committee in Mokokchung, Nagaland. It will be used to move farm produce to market and is expected to benefit around 150 farmers and market stakeholders.",
-   "source": "PSU Connect",
-   "url": "https://www.psuconnect.in/corporate-social-responsibility/ongc-hands-over-bolero-pick-up-to-mokokchung-apmc-under-csr-to-support-nagaland-farmers/69332"
   }
  ]
 }

@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-27",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Corporate Laws Amendment Bill back before Parliament, with the CSR threshold change still pending",
+   "summary": "Listed for the Winter Session that opened on 21 December, the Bill would lift the net-profit trigger for mandatory CSR under Section 135 from ₹5 crore to ₹10 crore and give companies 90 days instead of 30 to move unspent ongoing-project funds into an Unspent CSR Account. Introduced in March and reviewed by a Joint Parliamentary Committee in August, it has not yet been passed.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/corporate-laws-amendment-bill-2026-csr-threshold-winter-session/"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "CSR",
+   "region": "India",
+   "title": "NTT DATA backs five para-athletes heading to international events",
+   "summary": "Working with the Association for Disabled People, NTT DATA's CSR programme is covering sports kits, accommodation and travel for five para-athletes competing abroad.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/ntt-data-csr-adp-para-athletes-asian-para-games-2026/"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "Event",
+   "region": "India",
+   "title": "Manjari Foundation's Nirmatee 2026 gathers rural women entrepreneurs in Dholpur",
+   "summary": "The Rajasthan event focused on women-run village enterprises, with sessions on digital finance, market access and local leadership.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/manjari-foundation-nirmatee-2026-rural-women-entrepreneurs-dholpur/"
+  },
   {
    "date": "2026-12-27",
    "tag": "ESG",
@@ -94,6 +121,15 @@
   },
   {
    "date": "2026-12-25",
+   "tag": "ESG",
+   "region": "India",
+   "title": "MoHUA coaches 15 cities on earning carbon credits to help fund urban infrastructure",
+   "summary": "A virtual workshop under the Urban Challenge Fund told municipal commissioners that government-funded projects can tap carbon finance if they meet eligibility rules, provided contracts settle who owns the credits. Cities were asked to run city-level assessments and shortlist projects, following a national workshop in November.",
+   "source": "DD India",
+   "url": "https://ddindia.co.in/2026/12/mohua-trains-15-urban-local-bodies-to-mobilise-carbon-credits-for-infrastructure-financing/"
+  },
+  {
+   "date": "2026-12-25",
    "tag": "CSR",
    "region": "India",
    "title": "CBM India and SBI Foundation train 200 Tripura educators in inclusive teaching",
@@ -154,6 +190,15 @@
    "summary": "Sri Sathya Sai district signed an MoU with Hyundai Transys for ₹2 crore of CSR funding, alongside ₹10 crore from Kia India, to build an ITI on two acres in Penukonda, Andhra Pradesh, meant to train local youth for industrial jobs from the next academic year.",
    "source": "The Hans India",
    "url": "https://www.thehansindia.com/news/cities/anantapur/mou-inked-for-penukonda-iti-college-1155079"
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "CSR",
+   "region": "India",
+   "title": "USV opens a nursing skills lab in Mumbai and aims to support 500 nursing students",
+   "summary": "The 3,733 sq ft simulation lab serves USV's SVG Nursing Plus programme, whose scholarships have reached 139 students across more than 26 colleges since 2024-25. The company plans to reach 500 students over the next three to five years.",
+   "source": "Passionate in Marketing",
+   "url": "https://www.passionateinmarketing.com/usv-opens-nursing-skills-lab-to-strengthen-healthcare-training/"
   },
   {
    "date": "2026-12-23",
@@ -289,6 +334,15 @@
    "summary": "Bisleri International and Pune Municipal Corporation have unveiled 'Bench of Dreams', benches made from recycled bottle caps, as a visible plastic-circularity project in the city.",
    "source": "India CSR",
    "url": "https://indiacsr.in/bisleri-international-pune-municipal-corporation-plastic-circularity/"
+  },
+  {
+   "date": "2026-12-21",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Standard Chartered's Patrick Lee and Temasek's Kyung-Ah Park to co-chair Singapore's sustainable finance body",
+   "summary": "They take over the Singapore Sustainable Finance Association from January 2027, succeeding founding co-chairs from BlackRock and HSBC. The association has over 100 members and more than 180 regional and international partners.",
+   "source": "WealthBriefingAsia",
+   "url": "https://www.wealthbriefingasia.com/posts/singapore-sustainable-finance-association-appoints-new-co-chairs"
   },
   {
    "date": "2026-12-21",
@@ -667,60 +721,6 @@
    "summary": "SEBI proposes a separate framework for ESG rating providers (only 19 registered so far): merging two categories, dropping six mandatory products, letting foreign providers enter via subsidiaries or branches, and requiring unsolicited ratings to show separate E, S and G scores. Comments are open until 24 January 2027.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/india-proposes-easing-regulatory-burden-for-esg-ratings-providers/"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Four global banks commit up to $1 billion to NaBFID for solar and battery storage",
-   "summary": "Citi ($400M), HSBC ($300M), J.P. Morgan ($200M) and MUFG ($100M) are lending to India's infrastructure development bank under a 15-year MIGA guarantee, enough to support roughly 2.4 GW of solar and 2 GWh of battery storage. On-lending terms have not been disclosed.",
-   "source": "ESG News Earth",
-   "url": "https://www.esgnews.earth/latest-news/new-1b-credit-line-backs-solar-storage/23615.html"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "ESG",
-   "region": "India",
-   "title": "Four Indian climate startups complete Google DeepMind's first AI for the Planet accelerator",
-   "summary": "Climitra Carbon, Terrastack, Varaha and Farmers for Forests were part of a 16-member Asia-Pacific cohort that finished with a demo day in Singapore on 10 December. Their work spans grassland restoration, farm credit and carbon removal.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/four-indian-startups-apply-frontier-ai-to-grassland-restoration-farm-credit-and-carbon-removal"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Eight US states sue over $1.1 billion deal to cancel a New York offshore wind project",
-   "summary": "The attorneys general, led by New York's Letitia James, want a court to declare unlawful an August agreement paying RWE to give up its Community Wind lease. The project was expected to deliver up to 2.8 GW, with first power in 2030.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/trump-administration-sued-by-8-states-for-deal-paying-1-1-billion-to-cancel-new-york-offshore-wind-project/"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Maharashtra to set up a state CSR authority with branches in every district",
-   "summary": "Chief Minister Devendra Fadnavis told the assembly in Nagpur that the body will link companies with district-level needs, and that the state will ask the Union corporate affairs ministry to tie CSR spending to the regions where the money is generated. BJP MLA Sudhir Mungantiwar objected that it would centralise power, while other members said CSR money is concentrated in Mumbai and Pune and bypasses districts such as Gadchiroli and Nandurbar.",
-   "source": "Nation Press",
-   "url": "https://www.nationpress.com/all/mungantiwars-midas-touch-dig-at-own-govt"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Walmart Foundation says it is over 85% of the way to its 1 million Indian smallholders goal",
-   "summary": "The foundation has given more than $31 million in grants since 2023 towards its 2028 target, through programmes designed to reach 880,000 farmers via 799 farmer producer organisations, with women making up over half of intended beneficiaries. The figures are self-reported.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/walmart-foundation-reaches-over-85-of-its-goal-to-support-1-million-smallholder-farmers-in-india"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "EU carbon market reform slips to 2027 after environment ministers fail to agree",
-   "summary": "Talks in Brussels on 11 December ran past midnight without a common position on revising the Emissions Trading System, with Italy leading the opposition over de-industrialisation fears. Negotiations resume under Lithuania's Council presidency from January, and both Council and Parliament still need positions before final talks can start.",
-   "source": "Carbon Herald",
-   "url": "https://carbonherald.com/eu-carbon-market-overhaul-delayed-after-member-states-reach-impasse/"
   }
  ]
 }

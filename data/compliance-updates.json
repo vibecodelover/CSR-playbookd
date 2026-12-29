@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-29",
+   "type": "Rule",
+   "status": "In force",
+   "title": "Lok Sabha reply: Jammu & Kashmir CSR spend tripled to ₹224 crore in FY 2024-25, out of ₹40,794 crore nationally",
+   "summary": "In a written Lok Sabha reply reported on 29 December, MoS Corporate Affairs Harsh Malhotra said CSR spending in Jammu & Kashmir rose from about ₹72 crore in FY 2022-23 to about ₹224 crore in FY 2024-25, roughly 0.55% of the national CSR spend of ₹40,794 crore. The reply describes the Section 135 framework, under which boards choose where to spend; the government does not allocate CSR by region.",
+   "source": "Rising Kashmir",
+   "url": "https://risingkashmir.com/jammu-and-kashmir/jk-sees-sharp-rise-in-corporate-social-spending-12958236"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Corporate Laws (Amendment) Bill, 2026 not on the 28 Dec agenda; two sittings left before the session ends on 30 Dec",
+   "summary": "Live coverage of the 28 December sitting lists a tribal rights debate and new highways and railways amendment bills, with no mention of the Corporate Laws (Amendment) Bill, 2026. The Bill (which would raise the CSR net profit trigger from ₹5 crore to ₹10 crore) remains unpassed. Current CSR thresholds, deadlines and penalties stay in force until the Act is passed by both Houses and notified.",
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-28-lok-sabha-rajya-sabha-tribal-rights-railways-amendment-bill-debate-bjp-congress-nda-india-alliance-enn26122801155"
+  },
   {
    "date": "2026-12-27",
    "type": "Bill",
@@ -10,6 +28,15 @@
    "summary": "India CSR notes the Bill remains listed for consideration but had not been passed as of 27 December. If enacted, the net profit trigger for mandatory CSR rises from ₹5 crore to ₹10 crore (net worth ₹500 crore and turnover ₹1,000 crore tests unchanged), ongoing-project unspent amounts get 90 days instead of 30 to reach the Unspent CSR Account, and the no-CSR-committee limit rises from ₹50 lakh to ₹1 crore. Nothing changes until the Act is passed by both Houses and notified.",
    "source": "India CSR",
    "url": "https://indiacsr.in/corporate-laws-amendment-bill-2026-csr-threshold-winter-session/"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "Enforcement",
+   "status": "Drive",
+   "title": "ED summons Coal India and four subsidiaries over ₹60 crore of CSR grants to trusts in the ₹200 crore CSR diversion case",
+   "summary": "The Enforcement Directorate's Mumbai zonal office has asked Coal India and its Eastern, Mahanadi, Northern and Central Coalfields subsidiaries to explain how about ₹60 crore of CSR support reached three trusts linked to Dharmendra Kumar Chandradev Singh, and to hand over three years of CSR records. The probe, under the PMLA, alleges CSR money from PSUs and private firms was routed through partly executed projects and inflated invoices. A reminder for CSR teams: document implementing-agency due diligence and project verification before releasing funds.",
+   "source": "Indian PSU",
+   "url": "https://indianpsu.com/coal-india-csr-probe-ed-legal-jurisdiction"
   },
   {
    "date": "2026-12-26",
@@ -514,33 +541,6 @@
    "summary": "The Tribunal held that the CSR bar in Explanation 2 to Section 37(1) applies only to business expenditure and has no counterpart in Section 80G, so 50% of ₹1.33 crore given to 80G-approved bodies was allowed; interest issues were sent back to the AO.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/income-tax/itat-mumbai-section-80g-deduction-csr-donations-remands-interest-issues.html"
-  },
-  {
-   "date": "2026-08-08",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ITAT Panaji allows ₹2.09 crore Section 80G deduction on CSR donations (Colorcon Asia, AY 2020-21)",
-   "summary": "Out of ₹4.41 crore CSR spend, the company claimed ₹2.09 crore under Section 80G; the Revenue denied it on the view that mandatory CSR is not a donation. The Tribunal allowed the claim since none of it went to Swachh Bharat Kosh or Clean Ganga Fund.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/income-tax/panaji-itat-section-80g-deduction-csr-donations-csr-spend-remains-donation.html"
-  },
-  {
-   "date": "2026-08-03",
-   "type": "Bill",
-   "status": "Pending",
-   "title": "JPC report on the Corporate Laws (Amendment) Bill, 2026 tabled",
-   "summary": "Backs raising the CSR net-profit trigger from ₹5 crore to ₹10 crore, and recommends removing the government's power to revise that threshold.",
-   "source": "PRS Legislative Research",
-   "url": "https://prsindia.org/billtrack/prs-products/prs-jpc-report-summary"
-  },
-  {
-   "date": "2026-08-03",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ROC Mumbai II penalises Royal Foodstuffs for FY 2023-24 CSR shortfall",
-   "summary": "Suo-motu application; ₹34.08 lakh FY 2023-24 obligation not met; ₹14.16 lakh penalty on the company plus officers under Section 135(7).",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/?p=1065542"
   }
  ]
 }

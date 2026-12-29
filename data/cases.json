@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -28,6 +28,15 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-27",
+   "who": "Coal India Ltd and four subsidiaries (ECL, MCL, NCL, CCL) — ED Mumbai",
+   "type": "Misuse of funds",
+   "what": "About ₹60 crore of CSR grants went to three trusts (DRVA, Swarlipi, R.K. HIV/AIDS Research and Care Centre) now at the centre of the ED's ₹200 crore CSR diversion case.",
+   "result": "ED summons to the PSUs seeking three years of CSR records and the basis for the grants; investigation under PMLA continues.",
+   "url": "https://indianpsu.com/coal-india-csr-probe-ed-legal-jurisdiction",
+   "src": "Indian PSU"
+  },
   {
    "date": "2026-12-23",
    "who": "Complete Sports and Management India Ltd — ROC Mumbai-I",

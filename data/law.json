@@ -1,0 +1,794 @@
+{
+ "updated": "2026-12-31",
+ "note": "Law explainers for Compliance Corner. Plain-language summaries — not legal advice. Check the notified text.",
+ "groups": [
+  {
+   "id": "s135",
+   "t": "Section 135, clause by clause",
+   "k": 4,
+   "d": "The core CSR section of the Companies Act, 2013, as amended in 2019, 2020 and 2021.",
+   "items": [
+    {
+     "id": "s135-1",
+     "ref": "135(1)",
+     "t": "Who must do CSR — and the CSR Committee",
+     "says": "A company with, in the immediately preceding financial year, net worth ≥ ₹500 crore, or turnover ≥ ₹1,000 crore, or net profit ≥ ₹5 crore must form a CSR Committee of the Board: at least 3 directors, at least one of them independent. Any one threshold is enough.",
+     "ex": "A company with turnover of ₹1,200 crore but a loss of ₹3 crore in FY 2025-26 is covered for FY 2026-27, because one threshold (turnover) is met. Its 2% may still be nil if its 3-year average profit is negative.",
+     "watch": "Tests apply to the preceding year only. Holding, subsidiary and foreign companies (Indian branch or project office) are covered too (Rule 3). A pending 2026 Bill proposes a ₹10 crore profit trigger — not law yet.",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "s135-2",
+     "ref": "135(2)",
+     "t": "Disclose the committee in the Board's report",
+     "says": "The Board's report must state the composition of the CSR Committee.",
+     "ex": "Annexure to the Board's report lists committee members, designations, meetings held and attended.",
+     "watch": "Website disclosure of the committee is a separate requirement (Rule 9).",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "s135-3",
+     "ref": "135(3)",
+     "t": "What the CSR Committee does",
+     "says": "The committee (a) formulates and recommends a CSR Policy listing Schedule VII activities, (b) recommends the amount to spend, and (c) monitors the policy. Rule 5(2) adds: it recommends an Annual Action Plan.",
+     "ex": "Committee minutes record the recommended budget split (say 60% education, 30% health, 10% environment) and the list of projects for the year.",
+     "watch": "Monitoring means minutes, field visits and partner reports — not just approving a budget.",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "s135-4",
+     "ref": "135(4)",
+     "t": "What the Board does",
+     "says": "The Board approves the CSR Policy, discloses it in its report and on the website, and ensures the approved activities are actually carried out.",
+     "ex": "Board resolution approving the policy and Annual Action Plan; policy PDF on the company website.",
+     "watch": "The Board can change the Annual Action Plan during the year, with reasonable justification recorded.",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "s135-5",
+     "ref": "135(5)",
+     "t": "The 2% obligation, local preference and set-off",
+     "says": "The Board must ensure the company spends at least 2% of its average net profit of the 3 immediately preceding financial years (or the years since incorporation if fewer). Preference to local areas around operations. Unspent money not tied to an ongoing project goes to a Schedule VII fund within 6 months of year end. Excess spend can be set off over the next 3 years (Rule 7(3)).",
+     "ex": "Net profits (s.198) of ₹120, ₹90 and ₹150 crore → average ₹120 crore → obligation ₹2.4 crore. Use the calculator below.",
+     "watch": "\"Net profit\" is computed under section 198 with Rule 2(1)(h) exclusions — not profit before tax as reported. Set-off needs a Board resolution and cannot include surplus from CSR projects.",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "s135-6",
+     "ref": "135(6)",
+     "t": "Ongoing projects and the Unspent CSR Account",
+     "says": "Unspent money relating to an ongoing project must go to a special \"Unspent Corporate Social Responsibility Account\" in a scheduled bank within 30 days of year end, be spent within 3 financial years of transfer, and any balance then goes to a Schedule VII fund within 30 days of the third year ending.",
+     "ex": "FY 2025-26 ends with ₹40 lakh unspent on an approved 3-year school project → transfer by 30 April 2026 → spend by 31 March 2029 → leftover to PM CARES/another Schedule VII fund by 30 April 2029.",
+     "watch": "Only projects approved as \"ongoing\" (or extended by the Board with reasons) qualify. Keep the dated bank proof.",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "s135-7",
+     "ref": "135(7)",
+     "t": "Penalty for not transferring unspent money",
+     "says": "Company: twice the amount it should have transferred, or ₹1 crore, whichever is less. Every officer in default: one-tenth of that amount, or ₹2 lakh, whichever is less. (A monetary penalty: the 2019 imprisonment provision was replaced in 2020 before it came into force.)",
+     "ex": "Unspent ₹30 lakh not transferred → company penalty ₹60 lakh (less than ₹1 crore); each officer in default ₹3 lakh → capped at ₹2 lakh.",
+     "watch": "Penalties are adjudicated by the ROC under s.454; transferring late does not erase the default.",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "s135-8",
+     "ref": "135(8)",
+     "t": "Government directions",
+     "says": "The Central Government can issue general or special directions to companies to ensure compliance with section 135.",
+     "ex": "MCA FAQs and General Circulars (e.g. the 2014 Schedule VII clarifications and 2021 FAQs) guide interpretation.",
+     "watch": "Circulars clarify but cannot override the Act or Rules.",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "s135-9",
+     "ref": "135(9)",
+     "t": "Small obligations: Board can act as committee",
+     "says": "If the amount to be spent under 135(5) is ₹50 lakh or less, no CSR Committee is required; the Board performs its functions.",
+     "ex": "Average net profit ₹20 crore → 2% = ₹40 lakh → the Board can do the committee's job.",
+     "watch": "A company with any money in its Unspent CSR Account must still have a CSR Committee (2022 amendment to Rule 3).",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/AmendmentAct_29092020.pdf",
+       "Companies (Amendment) Act, 2020 (MCA)"
+      ],
+      [
+       "https://taxguru.in/company-law/companies-csr-policy-amendment-rules-2022.html",
+       "CSR Amendment Rules, 2022 (text)"
+      ]
+     ],
+     "k": 4
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "t": "Companies (CSR Policy) Rules, 2014",
+   "k": 16,
+   "d": "As amended in 2021, 2022 and later. The Rules fill in the detail the Act leaves out.",
+   "items": [
+    {
+     "id": "r2d",
+     "ref": "Rule 2(1)(d)",
+     "t": "What is NOT CSR",
+     "says": "Excluded: (i) activities in the normal course of business; (ii) activities outside India, except training Indian sportspersons representing a State/UT or India; (iii) any contribution to a political party (s.182); (iv) activities benefiting only employees as defined in the Code on Wages; (v) sponsorships for marketing benefit; (vi) activities done to meet another legal obligation.",
+     "ex": "A pharma company's free drug samples to doctors (normal business, marketing) — not CSR. Its TB awareness programme in a district — CSR.",
+     "watch": "A limited COVID-era carve-out allowed R&D on vaccines, drugs and devices in the normal course for FY 2020-21 to 2022-23 only.",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "r2h",
+     "ref": "Rule 2(1)(h)",
+     "t": "Net profit for CSR",
+     "says": "Net profit is the profit computed under section 198, excluding (a) profits of overseas branches (whether run as a separate company or not) and (b) dividends received from other Indian companies that are covered by and comply with section 135.",
+     "ex": "PBT ₹100 crore includes ₹8 crore dividend from an Indian subsidiary that does its own CSR and ₹5 crore profit from a Dubai branch → CSR net profit starts at ₹87 crore before other s.198 adjustments.",
+     "watch": "Foreign companies compute net profit from the accounts prepared under s.381(1)(a), read with s.198.",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "r2i",
+     "ref": "Rule 2(1)(i)",
+     "t": "Ongoing project",
+     "says": "A multi-year project, with a timeline of up to 3 years excluding the year it starts. Includes a project that was not initially multi-year but whose duration the Board extends beyond one year with reasonable justification.",
+     "ex": "A project approved in FY 2025-26 can run until 31 March 2029.",
+     "watch": "Tag projects \"ongoing\" when the Board approves them — this decides whether unspent money goes to the Unspent Account or a fund.",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "r3",
+     "ref": "Rule 3",
+     "t": "Who is covered; ceasing to qualify",
+     "says": "Applies to every company incl. holding and subsidiary companies, and foreign companies with a branch or project office in India, meeting a 135(1) threshold. A company with money in its Unspent CSR Account must keep a CSR Committee and comply with 135(2)–(6).",
+     "ex": "A subsidiary meeting the thresholds has its own obligation; its parent's CSR does not cover it.",
+     "watch": "",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ],
+      [
+       "https://taxguru.in/company-law/companies-csr-policy-amendment-rules-2022.html",
+       "CSR Amendment Rules, 2022 (text)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "r4",
+     "ref": "Rule 4(1)–(2)",
+     "t": "Who can implement CSR (CSR-1)",
+     "says": "Spend directly, or through: (a) a Section 8 company, registered trust or society with 12A + 80G (or 10(23C)) set up by the company alone or with others; (b) one set up by Central/State Government; (c) an entity set up by an Act of Parliament or State legislature; (d) a Section 8 company, registered trust or society with 12A + 80G and a 3-year track record. Every such entity must file Form CSR-1 and hold a CSR Registration Number (from 1 April 2021).",
+     "ex": "Before releasing a tranche, check the NGO's CSR-1 number on the MCA portal, its 12A/80G (now s.332/s.354 under the 2025 Act) and FCRA status if your company is a foreign source.",
+     "watch": "Money given to an agency without a CSR registration number does not count as CSR spend.",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ],
+      [
+       "https://taxguru.in/company-law/companies-csr-policy-amendment-rules-2022.html",
+       "CSR Amendment Rules, 2022 (text)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "r4b",
+     "ref": "Rule 4(3)–(6)",
+     "t": "International bodies, collaboration, utilisation, monitoring",
+     "says": "International organisations may be engaged for design, monitoring, evaluation and capacity building. Companies may collaborate, if each can report separately. The Board must satisfy itself funds were used as approved, and the CFO (or finance head) certifies it. For ongoing projects the Board monitors against timelines and year-wise allocation.",
+     "ex": "Two companies co-fund a hospital wing; each records its own share in its CSR report and CSR-2.",
+     "watch": "Disbursement alone is not enough — keep utilisation certificates and field evidence.",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "r5",
+     "ref": "Rule 5",
+     "t": "CSR Committee and Annual Action Plan",
+     "says": "Committee composition relaxations: a company not required to appoint an independent director may form the committee without one; a private company with 2 directors may have a 2-member committee. The committee recommends an Annual Action Plan covering: projects, implementation mode, fund-use modalities and schedule, monitoring and reporting, and need/impact assessment details.",
+     "ex": "Annual Action Plan table: project · Schedule VII item · ongoing or one-time · agency and CSR-1 no. · budget · schedule · monitoring · IA needed?",
+     "watch": "",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "r7",
+     "ref": "Rule 7",
+     "t": "Spending: overheads, surplus, set-off, capital assets",
+     "says": "Administrative overheads ≤ 5% of the year's total CSR spend. Any surplus from CSR projects is not business profit — plough it back, or move it to the Unspent Account or a Schedule VII fund within 6 months. Excess spend can be set off over the next 3 years. Capital assets created from CSR must be held by an eligible entity with a CSR registration number, beneficiaries (SHGs, collectives) or a public authority.",
+     "ex": "Total CSR spend ₹5 crore → overheads cap ₹25 lakh. Interest earned on CSR money parked with an NGO is surplus — it goes back into the project.",
+     "watch": "Overheads exclude project-related staff and monitoring that sit inside a project budget; keep the split clear.",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "r8",
+     "ref": "Rule 8",
+     "t": "Reporting and impact assessment",
+     "says": "Annual CSR report in the Board's report (Annexure I/II format). If the average CSR obligation of the 3 preceding years is ≥ ₹10 crore, independent impact assessment is required for projects of ≥ ₹1 crore completed at least a year earlier; attach reports to the annual report. Impact assessment cost can be booked as CSR up to 2% of the year's total CSR spend or ₹50 lakh, whichever is HIGHER (2022 amendment).",
+     "ex": "CSR spend ₹40 crore → IA can cost up to ₹80 lakh (2% > ₹50 lakh). CSR spend ₹15 crore → up to ₹50 lakh.",
+     "watch": "Older summaries still say \"5% or ₹50 lakh, whichever is less\" — that was replaced in September 2022.",
+     "src": [
+      [
+       "https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf",
+       "CSR Amendment Rules, 2021 (MCA)"
+      ],
+      [
+       "https://taxguru.in/company-law/companies-csr-policy-amendment-rules-2022.html",
+       "CSR Amendment Rules, 2022 (text)"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "r9",
+     "ref": "Rule 9",
+     "t": "Website disclosure",
+     "says": "The Board must put on the company website: CSR Committee composition, CSR Policy, and projects approved by the Board.",
+     "ex": "A \"CSR\" page with policy PDF, committee list and the year's Annual Action Plan.",
+     "watch": "",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "r10",
+     "ref": "Rule 10",
+     "t": "Where unspent money goes",
+     "says": "Until the Government notifies a specific fund, unspent amounts under 135(5)/(6) go to any fund listed in Schedule VII (e.g. PM National Relief Fund, PM CARES, Swachh Bharat Kosh, Clean Ganga Fund).",
+     "ex": "",
+     "watch": "Keep fund receipts; the auditor reports on these transfers under CARO 3(xx).",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "zczp",
+     "ref": "Schedule VII (xiii) & SSE",
+     "t": "Zero Coupon Zero Principal (ZCZP) instruments",
+     "says": "Subscribing to ZCZP instruments of not-for-profits listed on a Social Stock Exchange counts as CSR — added as Schedule VII item (xiii) on 27 May 2026, capped at 10% of the year's CSR spend.",
+     "ex": "CSR budget ₹10 crore → up to ₹1 crore can go into ZCZP issues on NSE/BSE SSE.",
+     "watch": "Check the instrument and the issuer's project fit the rest of your policy.",
+     "src": [
+      [
+       "https://taxguru.in/?p=1047100",
+       "G.S.R. 416(E), 27 May 2026"
+      ]
+     ],
+     "k": 4
+    }
+   ]
+  },
+  {
+   "id": "co",
+   "t": "Other Companies Act provisions & accounting",
+   "k": 9,
+   "d": "Definitions, disclosures and filings that sit around section 135.",
+   "items": [
+    {
+     "id": "d257",
+     "ref": "Section 2(57)",
+     "t": "Net worth (for the ₹500 crore test)",
+     "says": "Paid-up share capital + reserves created out of profits + securities premium + credit balance of P&L, less accumulated losses, deferred expenditure and miscellaneous expenditure not written off — per the audited balance sheet. Excludes revaluation reserves, write-back of depreciation and amalgamation reserves.",
+     "ex": "Share capital ₹200 cr + general reserve ₹250 cr + securities premium ₹80 cr + revaluation reserve ₹60 cr → net worth ₹530 cr (revaluation excluded) → threshold met.",
+     "watch": "",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "d291",
+     "ref": "Section 2(91)",
+     "t": "Turnover (for the ₹1,000 crore test)",
+     "says": "Gross revenue recognised in the P&L from the sale, supply or distribution of goods or rendering of services, or both, in a financial year.",
+     "ex": "Other income (interest, dividends) is not turnover for this test.",
+     "watch": "",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "s198",
+     "ref": "Section 198",
+     "t": "How \"net profit\" is computed",
+     "says": "Start from the P&L. Do not credit: share/debenture premium, profit on sale of forfeited shares, capital profits (sale of undertaking or fixed assets, unless that is the business), and unrealised fair-value gains. Deduct: working charges, director remuneration, interest, repairs, depreciation (s.123), bad debts, compensation under legal liability. Do not deduct: income-tax, voluntary compensation, capital losses, unrealised fair-value losses.",
+     "ex": "See the calculator: PBT ₹100 cr − profit on sale of land ₹10 cr − fair-value gain ₹4 cr + loss on sale of plant ₹2 cr = s.198 profit ₹88 cr.",
+     "watch": "Treatment of brought-forward losses under s.198(4) needs care — agree the working with your statutory auditor.",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "s134",
+     "ref": "Section 134(3)(o)",
+     "t": "Board's report disclosure",
+     "says": "The Board's report must give details of the CSR policy developed and implemented and initiatives taken during the year (in the Rule 8 annexure format).",
+     "ex": "",
+     "watch": "",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "s181",
+     "ref": "Section 181",
+     "t": "Charitable donations beyond CSR",
+     "says": "The Board may contribute to bona fide charitable funds, but shareholder approval is needed if total such contributions in a year exceed 5% of average net profit of the 3 preceding years.",
+     "ex": "Voluntary donations over and above the 2% CSR spend fall here.",
+     "watch": "Political contributions are governed separately by s.182 and are never CSR.",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "s8",
+     "ref": "Section 8",
+     "t": "Company foundations",
+     "says": "Not-for-profit companies; a common vehicle for corporate foundations that implement CSR. They need CSR-1 registration to receive CSR funds.",
+     "ex": "Most large groups route CSR through an own Section 8 foundation plus external CSR-1 partners.",
+     "watch": "",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "sch3",
+     "ref": "Schedule III (Div. I & II)",
+     "t": "CSR in the financial statements",
+     "says": "Notes to accounts must show: amount required to be spent, amount spent, shortfall, total of previous years' shortfall, reason for shortfall, nature of CSR activities, related-party transactions, and provision movements for ongoing obligations (from FY 2021-22).",
+     "ex": "",
+     "watch": "These numbers must tie to the Board's report annexure and Form CSR-2.",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "csr2",
+     "ref": "Accounts Rules, Rule 12(1B)",
+     "t": "Form CSR-2",
+     "says": "Every company covered by s.135 files Form CSR-2 (CSR report) for FY 2020-21 onwards as an addendum to AOC-4 / AOC-4 XBRL. ROCs have levied penalties under s.450 for non-filing.",
+     "ex": "",
+     "watch": "Check every year since FY 2020-21 has been filed.",
+     "src": [
+      [
+       "https://taxguru.in/?p=1068950",
+       "ROC penalty example"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "caro",
+     "ref": "CARO 2020, clause 3(xx)",
+     "t": "Auditor's check on unspent money",
+     "says": "The statutory auditor reports whether unspent amounts (other than ongoing) went to a Schedule VII fund within 6 months, and whether ongoing-project amounts went to the Unspent CSR Account in time.",
+     "ex": "",
+     "watch": "",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "pen",
+     "ref": "Sections 450, 454, 446B",
+     "t": "Penalties and adjudication",
+     "says": "s.454: ROC adjudicates penalties. s.450: general penalty where none is specified (used for CSR-2 lapses). s.446B: lower penalties for small companies, OPCs, producer companies and start-ups, where it applies.",
+     "ex": "",
+     "watch": "",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "gn",
+     "ref": "ICAI Guidance Note & MCA FAQs",
+     "t": "Accounting and interpretation",
+     "says": "ICAI's Guidance Note on Accounting for CSR expenditure: CSR spend is charged to P&L; provision is made for unspent ongoing obligations. MCA General Circular 21/2014 says Schedule VII items should be read liberally; MCA's 2021 CSR FAQs answer common questions.",
+     "ex": "",
+     "watch": "",
+     "src": [],
+     "k": 4
+    }
+   ]
+  },
+  {
+   "id": "tax",
+   "t": "Income-tax: 1961 Act and the new 2025 Act",
+   "k": 8,
+   "d": "The Income-tax Act, 2025 replaced the 1961 Act from 1 April 2026 (tax year 2026-27). Old section numbers still matter for earlier years.",
+   "items": [
+    {
+     "id": "t37",
+     "ref": "s.37(1) Expl. 2 → s.34(2)(b)",
+     "t": "CSR is not a business expense",
+     "says": "CSR spend under s.135 is not deductible as business expenditure. 1961 Act: Explanation 2 to s.37(1) (since 2014). 2025 Act: s.34(2)(b).",
+     "ex": "A company spends ₹3 crore on CSR — it adds the ₹3 crore back when computing business income.",
+     "watch": "CSR spend that independently qualifies under specific deduction sections (old ss.30–36, e.g. scientific research) can still be claimed under those sections.",
+     "src": [
+      [
+       "https://www.incometaxindia.gov.in/w/section-34-175",
+       "s.34, Income-tax Act 2025"
+      ],
+      [
+       "https://incometaxindia.gov.in/w/section-37-64",
+       "s.37, Income-tax Act 1961"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "t80g",
+     "ref": "s.80G → s.133 (approval s.354)",
+     "t": "Donation deduction on CSR contributions",
+     "says": "Donations to approved funds and charities are deductible (50% or 100%, some within 10% of adjusted gross total income). 1961 Act s.80G → 2025 Act s.133; approval of institutions moves from s.80G(5) to s.354. Many tribunals have allowed s.80G on CSR donations to eligible bodies, holding that the s.37 bar does not extend to it.",
+     "ex": "CSR grant of ₹1 crore to an 80G-approved trust: tribunals have allowed a 50% deduction (₹50 lakh) subject to the limits.",
+     "watch": "Under the 1961 Act, CSR contributions to Swachh Bharat Kosh and Clean Ganga Fund were expressly excluded from s.80G. The tax department contests this issue — take advice.",
+     "src": [
+      [
+       "https://www.incometaxindia.gov.in/w/section-133-94",
+       "s.133, Income-tax Act 2025"
+      ],
+      [
+       "https://taxguru.in/income-tax/csr-donations-eligible-section-80g-deduction-section-37-disallowance-itat-delhi.html",
+       "ITAT ruling on 80G"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "t12a",
+     "ref": "s.12A/12AB, 10(23C) → s.332",
+     "t": "NGO registration",
+     "says": "Charities register for tax exemption under s.332 of the 2025 Act (earlier s.12A/12AA/12AB or s.10(23C)); existing valid registrations continue. 12A + 80G is a precondition for many CSR-1 agencies under Rule 4(1).",
+     "ex": "Ask partners for their registration order and validity period; regular registration is usually for 5 tax years.",
+     "watch": "",
+     "src": [
+      [
+       "https://www.incometaxindia.gov.in/w/section-332-7",
+       "s.332, Income-tax Act 2025"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "tgst",
+     "ref": "CGST s.17(5)(fa)",
+     "t": "No GST input credit on CSR",
+     "says": "From 1 October 2023, input tax credit is blocked on goods and services used for CSR obligations. Budget GST as a cost of the project.",
+     "ex": "Buying ₹50 lakh of laptops for a school programme: the ₹9 lakh GST is a project cost, not a credit.",
+     "watch": "",
+     "src": [
+      [
+       "https://taxguru.in/goods-and-service-tax/prospective-amendment-itc-csr-expenditure-gst.html",
+       "GST amendment"
+      ]
+     ],
+     "k": 4
+    }
+   ]
+  },
+  {
+   "id": "oth",
+   "t": "Other laws and frameworks",
+   "k": 17,
+   "d": "Laws that change who you can fund, how you report, or how you give.",
+   "items": [
+    {
+     "id": "fcra",
+     "ref": "FCRA, 2010",
+     "t": "Foreign-source companies",
+     "says": "A company with more than half its share capital held by foreign entities is a \"foreign source\". The NGO receiving its CSR money needs FCRA registration or prior permission, must receive it in its FCRA account at SBI New Delhi, cannot transfer it to another organisation, and faces a 20% cap on administrative expenses.",
+     "ex": "An Indian subsidiary 74% owned by a US parent wants to fund a local NGO — check FCRA status first.",
+     "watch": "",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "brsr",
+     "ref": "SEBI LODR Reg. 34(2)(f)",
+     "t": "BRSR and BRSR Core",
+     "says": "Top 1,000 listed companies file the Business Responsibility and Sustainability Report; CSR is reported under Principle 8 (inclusive growth). BRSR Core needs reasonable assurance for the largest companies, phased in.",
+     "ex": "",
+     "watch": "CSR numbers in BRSR must match the annual report and CSR-2.",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "sse",
+     "ref": "SEBI SSE framework (ICDR)",
+     "t": "Social Stock Exchange",
+     "says": "Not-for-profits can register on the NSE/BSE Social Stock Exchange and raise money through ZCZP instruments, which are now eligible CSR (Schedule VII item xiii).",
+     "ex": "",
+     "watch": "",
+     "src": [],
+     "k": 4
+    },
+    {
+     "id": "ngrbc",
+     "ref": "NGRBC (2019)",
+     "t": "National Guidelines on Responsible Business Conduct",
+     "says": "Nine principles issued by MCA; the basis for BRSR. Principle 8 covers inclusive growth and equitable development.",
+     "ex": "",
+     "watch": "",
+     "src": [
+      [
+       "https://pib.gov.in/PressReleasePage.aspx?PRID=1568750",
+       "PIB release"
+      ]
+     ],
+     "k": 4
+    },
+    {
+     "id": "wages",
+     "ref": "Code on Wages, s.2(k)",
+     "t": "Who counts as an \"employee\"",
+     "says": "Rule 2(1)(d)(iv) uses the Code on Wages definition: programmes benefiting only such employees and their families are not CSR.",
+     "ex": "A scholarship open to all children in a district, where employees' children may also apply, can be CSR.",
+     "watch": "",
+     "src": [],
+     "k": 4
+    }
+   ]
+  }
+ ],
+ "sch7": [
+  {
+   "n": "i",
+   "t": "Hunger, poverty, health, sanitation and safe water",
+   "ok": [
+    "Mobile health vans in villages",
+    "Anaemia screening and nutrition for adolescent girls",
+    "RO plants with community O&M; toilets in schools; contributions to Swachh Bharat Kosh"
+   ],
+   "no": "A health camp only for your own factory workers and their families (benefits only employees)."
+  },
+  {
+   "n": "ii",
+   "t": "Education, skills and livelihoods",
+   "ok": [
+    "Foundational literacy in government schools",
+    "Scholarships and special education",
+    "Youth skilling with placement; farmer producer organisations"
+   ],
+   "no": "Training dealers or future employees for your own business (normal course of business)."
+  },
+  {
+   "n": "iii",
+   "t": "Gender equality and reducing inequalities",
+   "ok": [
+    "Women's self-help group enterprises",
+    "Hostels for working women; homes for orphans; old-age homes",
+    "Day-care centres; support for socially and economically backward groups"
+   ],
+   "no": "Diversity hiring or maternity benefits for your own staff (employee benefit / statutory)."
+  },
+  {
+   "n": "iv",
+   "t": "Environment, ecology and animal welfare",
+   "ok": [
+    "Watershed development and afforestation",
+    "Animal shelters and wildlife conservation",
+    "Contributions to the Clean Ganga Fund; community renewable energy"
+   ],
+   "no": "An effluent treatment plant or green belt required by your pollution consent (statutory obligation)."
+  },
+  {
+   "n": "v",
+   "t": "National heritage, art and culture",
+   "ok": [
+    "Restoring heritage buildings and sites",
+    "Public libraries",
+    "Traditional arts and handicraft clusters"
+   ],
+   "no": "A cultural festival sponsorship where the main aim is brand visibility (marketing)."
+  },
+  {
+   "n": "vi",
+   "t": "Armed forces and police veterans",
+   "ok": [
+    "Re-skilling veterans for jobs",
+    "Support for war widows and dependants",
+    "Welfare of CAPF and CPMF veterans and families"
+   ],
+   "no": "Funding a regiment's mess or equipment (not a Schedule VII purpose)."
+  },
+  {
+   "n": "vii",
+   "t": "Sports",
+   "ok": [
+    "Coaching rural athletes",
+    "Support for Paralympic sports",
+    "Training for nationally recognised and Olympic sports"
+   ],
+   "no": "Sponsoring a professional league team for logo placement (marketing)."
+  },
+  {
+   "n": "viii",
+   "t": "PM's funds and central-government welfare funds",
+   "ok": [
+    "PM National Relief Fund",
+    "PM CARES Fund",
+    "Central funds for SC, ST, OBC, minorities and women"
+   ],
+   "no": "Chief Minister's relief funds (not listed — though contributions to a State Disaster Management Authority count under item xii)."
+  },
+  {
+   "n": "ix",
+   "t": "Research, incubators and public institutions",
+   "ok": [
+    "Incubators funded by government or PSUs",
+    "Grants to IITs, public universities and national labs",
+    "Research at CSIR, ICMR, ICAR, DRDO and similar bodies aimed at the SDGs"
+   ],
+   "no": "R&D for your own products, or funding a private lab without government funding."
+  },
+  {
+   "n": "x",
+   "t": "Rural development",
+   "ok": [
+    "Village roads, community halls, solar street lights",
+    "Model village programmes",
+    "Village water and sanitation infrastructure"
+   ],
+   "no": "An approach road mainly serving your plant's trucks (business benefit)."
+  },
+  {
+   "n": "xi",
+   "t": "Slum area development",
+   "ok": [
+    "Toilets, drains and street lighting in notified slums",
+    "Community centres in slum areas",
+    "Basic services where the area is declared a slum"
+   ],
+   "no": "Work in an area not declared a slum by a competent authority (fit it under another item instead)."
+  },
+  {
+   "n": "xii",
+   "t": "Disaster management",
+   "ok": [
+    "Flood and cyclone relief kits",
+    "Rebuilding homes and schools after disasters",
+    "Contributions to a State Disaster Management Authority"
+   ],
+   "no": "Restoring your own damaged plant or warehouses."
+  },
+  {
+   "n": "xiii",
+   "t": "Social Stock Exchange — ZCZP",
+   "ok": [
+    "Subscribing to ZCZP instruments of listed not-for-profits",
+    "Funding SSE-registered NGOs' projects through these instruments",
+    "Up to 10% of the year's CSR spend"
+   ],
+   "no": "Going beyond the 10% cap."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A free eye camp only for your factory workers and their families.",
+   "a": "no",
+   "why": "Rule 2(1)(d)(iv): benefits only employees."
+  },
+  {
+   "q": "The same eye camp open to surrounding villages; employees may also attend.",
+   "a": "yes",
+   "why": "Schedule VII (i) — preventive health care for the community."
+  },
+  {
+   "q": "Sponsoring a city marathon with your logo on every banner.",
+   "a": "no",
+   "why": "Rule 2(1)(d)(v): sponsorship for marketing benefit."
+  },
+  {
+   "q": "A donation to the Chief Minister's Relief Fund.",
+   "a": "no",
+   "why": "Not a Schedule VII fund. A contribution to the State Disaster Management Authority would count under item (xii)."
+  },
+  {
+   "q": "A contribution to PM CARES.",
+   "a": "yes",
+   "why": "Schedule VII (viii)."
+  },
+  {
+   "q": "Installing an effluent treatment plant required by your pollution consent.",
+   "a": "no",
+   "why": "Rule 2(1)(d)(vi): meeting another legal obligation."
+  },
+  {
+   "q": "Scholarships for engineering students at a government college.",
+   "a": "yes",
+   "why": "Schedule VII (ii) — education."
+  },
+  {
+   "q": "A grant to an NGO that has no CSR-1 registration number.",
+   "a": "no",
+   "why": "Rule 4(2): implementing agencies must be registered. The activity may fit, but the channel does not."
+  },
+  {
+   "q": "Building a school in Nepal.",
+   "a": "no",
+   "why": "Rule 2(1)(d)(ii): activities outside India are excluded."
+  },
+  {
+   "q": "Training Indian para-athletes at a camp abroad before the Paralympics.",
+   "a": "yes",
+   "why": "Schedule VII (vii) and the exception in Rule 2(1)(d)(ii) for training Indian sports personnel representing India."
+  },
+  {
+   "q": "Salaries of your in-house CSR team.",
+   "a": "depends",
+   "why": "Counts as administrative overheads, capped at 5% of the year's CSR spend (Rule 7(1))."
+  },
+  {
+   "q": "A research grant to an IIT for clean-water technology.",
+   "a": "yes",
+   "why": "Schedule VII (ix)(b)."
+  },
+  {
+   "q": "A bank's financial-literacy camp that signs people up for its own accounts.",
+   "a": "no",
+   "why": "Normal course of business and marketing benefit (Rule 2(1)(d)(i) and (v))."
+  },
+  {
+   "q": "An independent impact assessment of a ₹2 crore project, where your average obligation is ₹12 crore.",
+   "a": "yes",
+   "why": "Rule 8(3): mandatory here, and bookable as CSR up to 2% of the year's spend or ₹50 lakh, whichever is higher."
+  },
+  {
+   "q": "Planting trees as a condition of your environmental clearance.",
+   "a": "no",
+   "why": "Rule 2(1)(d)(vi): it fulfils another statutory obligation."
+  },
+  {
+   "q": "A computer lab in a government school in a notified slum.",
+   "a": "yes",
+   "why": "Schedule VII (ii) and (xi)."
+  }
+ ]
+}

@@ -92,6 +92,51 @@ html,body{overflow-x:clip}
 .promo .btn{white-space:nowrap;text-decoration:none}
 @media (max-width:640px){.promo{flex-wrap:wrap}.promo .pm-b{flex-basis:calc(100% - 40px)}.promo .btn{order:3}}
 @media (prefers-reduced-motion: reduce){.wheel{animation:none}}
+
+/* ===== Law explainers ===== */
+.law-nav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}
+.law-g{margin:26px 0 8px;scroll-margin-top:130px}
+.law-g>h3{margin:0 0 2px;display:flex;align-items:center;gap:10px}
+.law-g>h3:before{content:"";width:10px;height:22px;border-radius:4px;background:var(--k,var(--accent))}
+details.law{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--k,var(--accent));border-radius:12px;margin:8px 0;scroll-margin-top:130px}
+details.law summary{cursor:pointer;list-style:none;padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+details.law summary::-webkit-details-marker{display:none}
+details.law summary:after{content:"+";margin-left:auto;font-weight:700;color:var(--ink-3);font-size:1.1rem}
+details.law[open] summary:after{content:"–"}
+details.law summary b{font-size:.95rem}
+details.law .lb{padding:0 16px 14px;font-size:.9rem}
+details.law .lb p{margin:0 0 10px}
+.law-ex,.law-w{border-radius:10px;padding:9px 12px;margin:8px 0;font-size:.86rem}
+.law-ex{background:color-mix(in srgb,var(--ok,#2e7d32) 9%,transparent)}
+.law-w{background:color-mix(in srgb,#d9822b 11%,transparent)}
+.law-ex b,.law-w b{display:block;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px;opacity:.8}
+.lc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.lc-tbl{width:100%;border-collapse:collapse;font-size:.86rem}
+.lc-tbl td,.lc-tbl th{padding:6px 6px;border-bottom:1px solid var(--line)}
+.lc-tbl input{width:100%;min-width:70px;padding:6px 8px}
+.lc-tbl td:first-child{min-width:190px}
+.lc-tbl .sgn{color:var(--ink-3);font-weight:700;width:16px}
+.lc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px}
+.lc-out div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface-2)}
+.lc-out b{display:block;font-size:1.25rem}
+.lc-out span{font-size:.78rem;color:var(--ink-3)}
+.s7x{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.s7x button{font:inherit;text-align:left;cursor:pointer;border:1px solid var(--line);border-left:5px solid var(--k);background:var(--surface);color:var(--ink);border-radius:10px;padding:9px 10px;font-size:.82rem;line-height:1.25}
+.s7x button small{display:block;font-weight:700;color:var(--ink-3);margin-bottom:2px}
+.s7x button.on{background:color-mix(in srgb,var(--k) 14%,var(--surface));box-shadow:0 0 0 2px color-mix(in srgb,var(--k) 45%,transparent)}
+.s7d{margin-top:12px;border:1px solid var(--line);border-left:6px solid var(--k);border-radius:12px;padding:14px 16px;background:var(--surface)}
+.s7d ul{margin:6px 0 0;padding-left:0;list-style:none}
+.s7d li{padding:3px 0 3px 22px;position:relative;font-size:.88rem}
+.s7d li:before{content:"✓";position:absolute;left:2px;color:var(--ok,#2e7d32);font-weight:700}
+.s7d .no{margin-top:8px;font-size:.88rem}
+.s7d .no:before{content:"✗ ";color:var(--bad,#c62828);font-weight:700}
+.lq-q{font-size:1.05rem;font-weight:600;margin:10px 0 12px;min-height:3em}
+.lq-b{display:flex;gap:8px;flex-wrap:wrap}
+.lq-b button.right{background:color-mix(in srgb,var(--ok,#2e7d32) 18%,var(--surface));border-color:var(--ok,#2e7d32)}
+.lq-b button.wrong{background:color-mix(in srgb,var(--bad,#c62828) 14%,var(--surface));border-color:var(--bad,#c62828)}
+.lq-a{margin-top:10px;font-size:.9rem;min-height:1.4em}
+@media (max-width:640px){.lc-grid{grid-template-columns:1fr}.lc-tbl td:first-child{min-width:130px}.lc-tbl{font-size:.8rem}}
+
 /* ===== Feedback ===== */
 dialog#fb-dlg{max-width:620px;width:calc(100% - 24px);max-height:calc(100dvh - 24px);border:0;border-radius:20px;padding:0;background:var(--surface);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
 dialog#fb-dlg::backdrop{background:rgba(10,16,24,.55);backdrop-filter:blur(3px)}
@@ -597,12 +642,13 @@ dialog#cmp-dlg{max-width:920px}
 <!-- ================= COMPLIANCE ================= -->
 <section class="view" id="v-compliance" style="--accent2:var(--sdg8)" data-accent="var(--sdg4)">
   <div class="hero-h"><h2>Compliance Corner</h2><span class="badge">Not legal advice</span></div>
-  <p class="lede">Section 135 of the Companies Act, 2013, the CSR Policy Rules, 2014 and Schedule VII — the journey, the rules, the checklist, a compliance simulator and real penalty cases. Confirm against notified text: <a href="https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf" target="_blank" rel="noopener">CSR Rules (MCA)</a>.</p>
+  <p class="lede">Section 135 of the Companies Act, 2013, the CSR Policy Rules, 2014 and Schedule VII — the journey, the rules, the checklist, a compliance simulator, real penalty cases and plain-language explainers of every CSR law. Confirm against notified text: <a href="https://www.mca.gov.in/Ministry/pdf/CSRAmendmentRules_22012021.pdf" target="_blank" rel="noopener">CSR Rules (MCA)</a>.</p>
   <div class="subtabs" role="tablist">
     <button data-sub="history">① CSR law journey</button>
     <button data-sub="howto">② How to be compliant</button>
     <button data-sub="checklist">③ Audit-ready checklist</button>
     <button data-sub="simulator">④ Compliance simulator &amp; cases</button>
+    <button data-sub="laws">⑤ Law explainers</button>
     <button data-sub="updates">Latest updates</button>
   </div>
 
@@ -644,7 +690,7 @@ dialog#cmp-dlg{max-width:920px}
         <li>Projects under any Schedule VII item, delivered in India</li>
         <li>Delivery directly, via your own Section 8 foundation, or via a CSR-1-registered agency</li>
         <li>Admin overheads up to 5% of the year's CSR spend (staff, monitoring, capacity building of own staff)</li>
-        <li>Impact assessment cost: up to 5% of spend or ₹50 lakh, whichever is less (where IA is mandatory)</li>
+        <li>Impact assessment cost: up to 2% of the year's spend or ₹50 lakh, whichever is higher (where IA is mandatory)</li>
         <li>Capital assets held by an eligible entity (Section 8 company, registered trust/society, public authority) or beneficiaries/SHGs</li>
         <li>Up to 10% via Social Stock Exchange ZCZP instruments (from May 2026)</li>
         <li>Collaborations with other companies, if each reports separately</li>
@@ -695,6 +741,51 @@ dialog#cmp-dlg{max-width:920px}
       <tr><td>Form CSR-2</td><td>Addendum to AOC-4</td><td>Check every year since FY 2020-21 — ROCs are back-checking</td></tr>
       <tr><td>Impact assessment</td><td>Annual report year after project ends</td><td>Independent assessor</td></tr>
     </tbody></table></div></div></details>
+  </div>
+
+
+  <!-- law explainers -->
+  <div class="subview" id="sub-laws">
+    <div class="card">
+      <h3 style="margin:0">Every CSR law in one place</h3>
+      <p class="muted" style="margin:4px 0 0">Section 135, the CSR Rules, Schedule VII, the related Companies Act, tax, GST, FCRA and SEBI provisions — each in plain language with an example and a watch-out. Tap a topic to open it. <span id="law-upd"></span></p>
+      <div class="law-nav" id="law-nav"></div>
+      <div class="controls" style="margin:10px 0 0"><input type="search" id="law-q" placeholder="Filter explainers, e.g. unspent, 198, FCRA, overheads…" aria-label="Filter law explainers" style="flex:1;min-width:220px"></div>
+    </div>
+    <section class="law-g" id="lg-calc" style="--k:var(--sdg8)">
+      <h3>Does CSR apply, and how much is the 2%?</h3>
+      <p class="muted" style="margin:0 0 10px">Step 1 checks the thresholds. Step 2 works out section 198 net profit for each of the three preceding years and the 2% obligation. Amounts in ₹ crore. Indicative only.</p>
+      <div class="card">
+        <b>Step 1 · Thresholds in the preceding financial year</b>
+        <div class="lc-grid" style="margin-top:8px">
+          <label class="f">Net worth (s.2(57))<input type="number" id="lc-nw" value="420"></label>
+          <label class="f">Turnover (s.2(91))<input type="number" id="lc-to" value="1150"></label>
+          <label class="f">Net profit (s.198)<input type="number" id="lc-np" value="140"></label>
+        </div>
+        <div id="lc-app" style="margin-top:8px;font-weight:600"></div>
+        <hr style="border:0;border-top:1px solid var(--line);margin:14px 0">
+        <b>Step 2 · Net profit for CSR, last three years</b>
+        <div class="tbl" style="max-height:none;margin-top:8px"><table class="lc-tbl" id="lc-tbl"></table></div>
+        <div class="lc-grid" style="margin-top:10px">
+          <label class="f">Excess spend available for set-off<input type="number" id="lc-so" value="0"></label>
+          <label class="f">Planned CSR spend this year<input type="number" id="lc-sp" value=""></label>
+          <label class="f">Average obligation, last 3 years<input type="number" id="lc-av3" value=""></label>
+        </div>
+        <div class="lc-out" id="lc-out"></div>
+        <div class="src" id="lc-notes"></div>
+      </div>
+    </section>
+    <div id="law-groups"><p class="muted">Loading explainers…</p></div>
+    <section class="law-g" id="lg-quiz" style="--k:var(--sdg5)">
+      <h3>Is it eligible? — test yourself</h3>
+      <p class="muted" style="margin:0 0 10px">Real-world situations. Pick an answer to see the rule behind it.</p>
+      <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="pill" id="lq-n"></span><span class="pill" id="lq-s"></span></div>
+        <div class="lq-q" id="lq-q"></div>
+        <div class="lq-b" id="lq-b"><button class="btn" data-a="yes">Counts as CSR</button><button class="btn" data-a="no">Does not count</button><button class="btn" data-a="depends">It depends</button></div>
+        <div class="lq-a" id="lq-a"></div>
+        <div style="display:flex;gap:8px;margin-top:10px"><button class="btn sm" id="lq-prev">‹ Previous</button><button class="btn sm" id="lq-next">Next ›</button><button class="btn sm" id="lq-reset" style="margin-left:auto">Start again</button></div>
+      </div>
+    </section>
   </div>
 
   <!-- checklist -->
@@ -1022,7 +1113,7 @@ function chipGroup(el,opts,cur,cb){el.innerHTML=opts.map(o=>`<button class="chip
 
 /* ===== routing (main + sub views) ===== */
 const views=['whats-new','statistics','compliance','awards','ngos','volunteering','esg'];
-const csubs=['history','howto','checklist','simulator','updates'];
+const csubs=['history','howto','checklist','simulator','updates','laws'];
 let statsDrawn=false, curSub='history';
 function route(){
   let h=(location.hash||'#whats-new').slice(1), v=h, sub=null;
@@ -1214,6 +1305,64 @@ const SCH7=[
 $('#sch7').innerHTML=SCH7.map(r=>`<div class="s7" style="--k:var(--sdg${r[1]})"><span class="pill">(${r[0]}) · SDG ${r[1]}</span><b style="margin-top:6px">${esc(r[2])}</b><div style="font-size:.85rem">${esc(r[3])}</div><div class="ex">Programme ideas: ${esc(r[4])}</div></div>`).join('');
 const qcalc=()=>{const np=+$('#q-np').value||0,ob=Math.max(0,np*0.02);$('#q-out').innerHTML=`Obligation ≈ ₹${fmt(ob)} crore (₹${fmt(ob*100)} lakh)<br><span class="muted">${ob<=0.5?'≤ ₹50 lakh: Board can act as CSR Committee':'> ₹50 lakh: CSR Committee required'}${ob>=10?' · ≥ ₹10 cr: impact assessment applies':''}</span>`;};
 $('#q-np').oninput=qcalc;qcalc();
+
+
+/* ===== Law explainers ===== */
+let LAW=null;
+const LKEY={s135:4,rules:16,co:9,tax:8,oth:17};
+function renderLaw(){if(!LAW)return;
+  $('#law-upd').textContent='Reviewed '+dfmt(LAW.updated)+'.';
+  const g=LAW.groups,html=[];
+  const item=x=>`<details class="law" id="law-${x.id}" data-q="${esc((x.ref+' '+x.t+' '+x.says+' '+x.ex+' '+x.watch).toLowerCase())}"><summary><span class="pill">${esc(x.ref)}</span><b>${esc(x.t)}</b></summary><div class="lb"><p>${esc(x.says)}</p>${x.ex?`<div class="law-ex"><b>Example</b>${esc(x.ex)}</div>`:''}${x.watch?`<div class="law-w"><b>Watch out</b>${esc(x.watch)}</div>`:''}${x.src.length?`<div class="src">Source: ${x.src.map(s=>ext(s[0],esc(s[1]))).join(' · ')}</div>`:''}</div></details>`;
+  g.forEach(gr=>{html.push(`<section class="law-g" id="lg-${gr.id}" style="--k:var(--sdg${gr.k})"><h3>${esc(gr.t)}</h3><p class="muted" style="margin:0 0 6px">${esc(gr.d)}</p>${gr.items.map(item).join('')}</section>`);
+    if(gr.id==='rules')html.push(`<section class="law-g" id="lg-sch7" style="--k:var(--sdg11)"><h3>Schedule VII — what each item covers, with examples</h3><p class="muted" style="margin:0 0 10px">Tap an item. Green ticks are typical eligible programmes; the cross is a common trap. MCA says the items should be read liberally, but every project must clearly fit one.</p><div class="s7x" id="s7x">${LAW.sch7.map((x,i)=>`<button type="button" data-i="${i}" id="law-sch7-${x.n}" style="--k:var(--sdg${(SCH7.find(r=>r[0]===x.n)||[0,11])[1]})"><small>Item (${x.n})</small>${esc(x.t)}</button>`).join('')}</div><div class="s7d" id="s7d"></div></section>`);});
+  $('#law-groups').innerHTML=html.join('');
+  $('#law-nav').innerHTML=[['calc','2% calculator'],...g.slice(0,2).map(x=>[x.id,x.t.split(',')[0].replace(/ —.*/,'')]),['sch7','Schedule VII'],...g.slice(2).map(x=>[x.id,x.t.split(':')[0].replace(/ &.*/,'')]),['quiz','Is it eligible?']].map(([id,t])=>`<button class="chip" data-g="${id}">${esc(t)}</button>`).join('');
+  $$('#law-nav .chip').forEach(c=>c.onclick=()=>{const el=$('#lg-'+c.dataset.g);el&&el.scrollIntoView({behavior:'smooth',block:'start'});});
+  $$('#s7x button').forEach(b=>b.onclick=()=>s7show(+b.dataset.i));s7show(0);
+  lawFilter();}
+function s7show(i){const x=LAW.sch7[i];$$('#s7x button').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));const b=$(`#s7x button[data-i="${i}"]`);
+  const d=$('#s7d');d.style.setProperty('--k',b.style.getPropertyValue('--k'));
+  d.innerHTML=`<span class="pill">Schedule VII (${x.n})</span><h3 style="margin:6px 0 2px">${esc(x.t)}</h3><ul>${x.ok.map(o=>`<li>${esc(o)}</li>`).join('')}</ul><div class="no">${esc(x.no)}</div>`;}
+function lawFilter(){const q=($('#law-q').value||'').trim().toLowerCase(),w=q.split(/\s+/).filter(Boolean);
+  $$('#law-groups details.law').forEach(d=>{const hit=!w.length||w.every(t=>d.dataset.q.includes(t));d.style.display=hit?'':'none';if(w.length&&hit)d.open=true;});
+  $$('#law-groups section.law-g').forEach(sec=>{if(sec.id==='lg-sch7'){sec.style.display=w.length?'none':'';return;}const any=[...sec.querySelectorAll('details.law')].some(d=>d.style.display!=='none');sec.style.display=any?'':'none';});
+  ['#lg-calc','#lg-quiz'].forEach(id=>$(id).style.display=w.length?'none':'');}
+$('#law-q').oninput=lawFilter;
+function openLaw(id){const run=()=>{if(id.startsWith('sch7-')){const i=LAW.sch7.findIndex(x=>'sch7-'+x.n===id);if(i>=0){s7show(i);const el=$('#lg-sch7');el.scrollIntoView({behavior:'smooth',block:'start'});flash($('#s7d'));}return;}
+  if(id.startsWith('lg-')){const el=$('#'+id);el&&el.scrollIntoView({behavior:'smooth',block:'start'});return;}
+  const d=$('#law-'+id);if(!d)return;$('#law-q').value='';lawFilter();d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'});flash(d);};
+  go('compliance-laws',run);}
+window.openLaw=openLaw;
+/* calculator */
+const LC_ROWS=[['pbt','Profit before tax, as reported','+',[150,95,120]],['cap','Capital profits (sale of fixed assets or undertaking)','−',[6,0,10]],['fvg','Unrealised fair-value gains','−',[0,2,4]],['ovs','Profit of overseas branches','−',[0,0,0]],['div','Dividends from Indian companies that comply with s.135','−',[3,3,3]],['cpl','Capital losses (add back)','+',[0,1,2]],['fvl','Unrealised fair-value losses (add back)','+',[0,0,0]]];
+function lcBuild(){const fy=['FY −1 (latest)','FY −2','FY −3'];
+  $('#lc-tbl').innerHTML=`<thead><tr><th>Item</th><th class="sgn"></th>${fy.map(f=>`<th>${f}</th>`).join('')}</tr></thead><tbody>${LC_ROWS.map(r=>`<tr><td>${r[1]}</td><td class="sgn">${r[2]}</td>${r[3].map((v,j)=>`<td><input type="number" data-r="${r[0]}" data-j="${j}" value="${v}" aria-label="${esc(r[1])} ${fy[j]}"></td>`).join('')}</tr>`).join('')}<tr><td><b>Net profit for CSR (s.198 + Rule 2(1)(h))</b></td><td></td>${[0,1,2].map(j=>`<td><b id="lc-n${j}"></b></td>`).join('')}</tr></tbody>`;
+  $$('#lc-tbl input,#lc-nw,#lc-to,#lc-np,#lc-so,#lc-sp,#lc-av3').forEach(i=>i.oninput=lcCalc);lcCalc();}
+function lcCalc(){const v=(r,j)=>+($(`#lc-tbl input[data-r="${r}"][data-j="${j}"]`).value)||0;
+  const np=[0,1,2].map(j=>v('pbt',j)-v('cap',j)-v('fvg',j)-v('ovs',j)-v('div',j)+v('cpl',j)+v('fvl',j));
+  np.forEach((n,j)=>$('#lc-n'+j).textContent='₹'+fmt(n)+' cr');
+  const nw=+$('#lc-nw').value||0,to=+$('#lc-to').value||0,p=+$('#lc-np').value||0,hit=[nw>=500&&'net worth ≥ ₹500 cr',to>=1000&&'turnover ≥ ₹1,000 cr',p>=5&&'net profit ≥ ₹5 cr'].filter(Boolean);
+  $('#lc-app').innerHTML=hit.length?`<span style="color:var(--ok)">✓ Section 135 applies</span> — ${hit.join(', ')}.`:'<span class="muted">No threshold met — section 135 does not apply this year (unless money sits in an Unspent CSR Account).</span>';
+  const avg=(np[0]+np[1]+np[2])/3,ob=hit.length?Math.max(0,avg*0.02):0,so=Math.max(0,+$('#lc-so').value||0),net=Math.max(0,ob-so);
+  const sp=$('#lc-sp').value===''?net:(+$('#lc-sp').value||0),av3=$('#lc-av3').value===''?ob:(+$('#lc-av3').value||0);
+  const L=x=>x<1?`₹${fmt(x*100)} lakh`:`₹${fmt(x)} cr`;
+  $('#lc-out').innerHTML=`<div><span>Average net profit (3 yrs)</span><b>₹${fmt(avg)} cr</b></div><div><span>2% obligation</span><b>${L(ob)}</b></div><div><span>After set-off</span><b>${L(net)}</b></div><div><span>Admin overheads cap (5% of spend)</span><b>${L(sp*0.05)}</b></div><div><span>CSR Committee</span><b style="font-size:1rem">${!hit.length?'Not required':ob<=0.5?'Board can act (≤ ₹50 lakh)':'Required'}</b></div><div><span>Impact assessment</span><b style="font-size:1rem">${av3>=10?'Mandatory for ≥ ₹1 cr projects; cost cap '+L(Math.max(sp*0.02,0.5)):'Not mandatory (avg obligation < ₹10 cr)'}</b></div>`;
+  $('#lc-notes').innerHTML=(avg<=0&&hit.length?'Average net profit is nil or negative, so the 2% is nil — but the committee and reporting duties still apply. ':'')+'Set-off: excess spend of the previous 3 years, with a Board resolution (Rule 7(3)). Brought-forward losses under s.198(4): agree the treatment with your auditor. Leave "planned spend" and "average obligation" blank to use this year\'s figures.';}
+lcBuild();
+/* quiz */
+let LQ_I=0,LQ=store.get('law-quiz',{});
+function lqRender(){if(!LAW)return;const q=LAW.quiz[LQ_I],a=LQ[LQ_I];
+  $('#lq-n').textContent=`Question ${LQ_I+1} of ${LAW.quiz.length}`;
+  const sc=Object.entries(LQ).filter(([i,v])=>LAW.quiz[i]&&v===LAW.quiz[i].a).length;$('#lq-s').textContent=`Score ${sc}/${Object.keys(LQ).length||0}`;
+  $('#lq-q').textContent=q.q;
+  $$('#lq-b button').forEach(b=>{b.classList.remove('right','wrong');if(a){if(b.dataset.a===q.a)b.classList.add('right');else if(b.dataset.a===a)b.classList.add('wrong');}});
+  $('#lq-a').innerHTML=a?`<b>${a===q.a?'Correct.':'Not quite.'}</b> ${q.a==='yes'?'It counts as CSR.':q.a==='no'?'It does not count.':'It depends.'} ${esc(q.why)}`:'';}
+$$('#lq-b button').forEach(b=>b.onclick=()=>{LQ[LQ_I]=b.dataset.a;store.set('law-quiz',LQ);lqRender();});
+$('#lq-next').onclick=()=>{LQ_I=(LQ_I+1)%LAW.quiz.length;lqRender();};
+$('#lq-prev').onclick=()=>{LQ_I=(LQ_I-1+LAW.quiz.length)%LAW.quiz.length;lqRender();};
+$('#lq-reset').onclick=()=>{LQ={};store.set('law-quiz',LQ);LQ_I=0;lqRender();};
+loadJSON('data/law.json').then(d=>{LAW=d;renderLaw();lqRender();GIDX=null;}).catch(()=>{$('#law-groups').innerHTML='<p class="muted">Could not load the explainers. Please refresh.</p>';});
 
 /* ===== checklist ===== */
 const CK=[
@@ -1579,7 +1728,12 @@ function goCard(hash,sel,name){go(hash,()=>{const h=findCard(sel,name);if(h){con
 /* ===== header: global search ===== */
 let GIDX=null;
 function buildIdx(){const I=[];const add=(t,sub,k,fn)=>I.push({t,sub,k,fn,q:(t+' '+sub).toLowerCase()});
-  [['whats-new',"What's New",9],['statistics','CSR Insights',16],['compliance-history','CSR law journey (timeline)',4],['compliance-howto','How to be CSR compliant',4],['compliance-checklist','CSR audit-ready checklist',4],['compliance-simulator','CSR compliance simulator',4],['compliance-updates','Compliance tracker',4],['awards','CSR & sustainability awards',11],['ngos','NGO directory',3],['esg','ESG frameworks',13]].forEach(([h,t,k])=>add(t,'Section',k,()=>go(h)));
+  [['whats-new',"What's New",9],['statistics','CSR Insights',16],['compliance-history','CSR law journey (timeline)',4],['compliance-howto','How to be CSR compliant',4],['compliance-checklist','CSR audit-ready checklist',4],['compliance-simulator','CSR compliance simulator',4],['compliance-updates','Compliance tracker',4],['compliance-laws','CSR law explainers',4],['awards','CSR & sustainability awards',11],['ngos','NGO directory',3],['esg','ESG frameworks',13]].forEach(([h,t,k])=>add(t,'Section',k,()=>go(h)));
+  add('Law explainers — every CSR law in plain language','Section · Compliance Corner',4,()=>go('compliance-laws'));
+  add('2% CSR calculator (section 198 net profit)','Tool · applicability and obligation',8,()=>openLaw('lg-calc'));
+  add('Is it eligible? CSR quiz','Quiz · Schedule VII and Rule 2(1)(d)',5,()=>openLaw('lg-quiz'));
+  if(LAW){LAW.groups.forEach(g=>g.items.forEach(x=>add(`${x.ref} — ${x.t}`,'Law explainer · '+g.t,g.k,()=>openLaw(x.id))));
+    LAW.sch7.forEach(x=>add(`Schedule VII (${x.n}) explained — ${x.t}`,'Law explainer · examples',(SCH7.find(r=>r[0]===x.n)||[0,11])[1],()=>openLaw('sch7-'+x.n)));}
   SCH7.forEach(r=>add(`Schedule VII (${r[0]}) — ${r[2]}`,'Eligible CSR activity',r[1],()=>go('compliance-howto',()=>{const d=$$('#sub-howto details')[2];d.open=true;d.scrollIntoView({behavior:'smooth'});})));
   const vgo=(sub,fn)=>go('volunteering',()=>{$(`#v-volunteering .subtabs button[data-vsub=${sub}]`).click();fn&&fn();});
   add('Employee volunteering','Section',10,()=>go('volunteering'));
@@ -1704,7 +1858,7 @@ route();
   const D=[
     {tab:'whats-new',c:'var(--sdg9)',h:"What's New",f:['<b>Featured stories</b> in a swipeable strip, refreshed by 6am every day','<b>All stories</b>, filtered by CSR, ESG and events, India or global','The <b>latest compliance changes</b> and <b>penalty cases</b> at a glance']},
     {tab:'statistics',c:'var(--sdg16)',h:'CSR Insights',f:['<b>Ten years of CSR spend</b> from official MCA data','<b>Where the money goes</b>: sectors, top states and a sector explorer','<b>What the big reports say</b>, with a link to each report, and the top spenders']},
-    {tab:'compliance',c:'var(--sdg4)',h:'Compliance Corner',f:['The <b>CSR law journey</b>: tap a bubble to see what changed and when','<b>How to be compliant</b> and an <b>audit-ready checklist</b>','A <b>compliance simulator</b>, real penalty cases and a tracker updated daily']},
+    {tab:'compliance',c:'var(--sdg4)',h:'Compliance Corner',f:['The <b>CSR law journey</b>: tap a bubble to see what changed and when','<b>How to be compliant</b> and an <b>audit-ready checklist</b>','A <b>compliance simulator</b>, real penalty cases and a tracker updated daily','<b>Law explainers</b>: every CSR law and rule in plain language, a 2% calculator and an eligibility quiz']},
     {tab:'awards',c:'#b07d12',h:'Awards',f:['<b>CSR and sustainability awards</b> with organiser, eligibility, categories and fees','A <b>month strip</b> of usual deadlines, so you can plan entries early','Links to each award\'s <b>official page</b>']},
     {tab:'ngos',c:'var(--sdg3)',h:'NGO Directory',f:['<b>Established NGOs</b> with websites, annual reports and audited financials','A <b>0–100 score</b> built from public data, and how it is worked out','<b>Sort and compare</b> partners before you shortlist']},
     {tab:'volunteering',c:'var(--sdg10)',h:'Volunteering',f:['<b>Find the right format</b> for your people, time and skills','An <b>impact calculator</b>, a <b>myth or fact</b> quiz and programmes that work','<b>Who can help</b>, what the CSR law says, and an 8-step plan']},

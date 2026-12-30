@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-29",
+   "tag": "ESG",
+   "region": "India",
+   "title": "SBTi validates UltraTech's revised 1.5°C-aligned emissions targets for 2035",
+   "summary": "UltraTech Cement's new near-term targets use 2025 as the base year: a 34.6% cut in Scope 1 intensity per tonne of cementitious material, a 70.7% cut in Scope 2, and, for the first time, a 36.9% cut in Scope 3 emissions from purchased clinker and cement.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/ultratech-sbti-2035-emissions-reduction-targets/"
+  },
+  {
+   "date": "2026-12-29",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Shell's CSR-funded EV skills programme has trained 37,428 people, with 16,378 placed",
+   "summary": "Figures given to the Lok Sabha show the Shell India partnership with the Directorate General of Training runs 20 EV labs in NSTIs and ITIs across five states, with a placement rate of about 44%. Placement was highest on the longer 240-hour course; Shell's spend on the project was not disclosed.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/shell-csr-green-skills-ev-training-16378-placements/"
+  },
+  {
+   "date": "2026-12-29",
+   "tag": "CSR",
+   "region": "India",
+   "title": "UDISE+ data: about 37% of India's government schools still have no internet",
+   "summary": "Of roughly 10 lakh government schools, about 63% have internet and 67% have computers, according to 2025-26 figures shared in Parliament. The data counts facilities only, not connection quality or classroom use, a gap that matters for CSR digital-education programmes.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/government-schools-internet-computer-access-udise-2025-26-india/"
+  },
+  {
+   "date": "2026-12-29",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Telangana tank revival shows how CSR water projects could measure real impact",
+   "summary": "Anandana (The Coca-Cola India Foundation) and S M Sehgal Foundation restored 15 village tanks in Medak district, with about 205 million litres of storage and recharge potential. With only ₹98.5 crore of Telangana's ₹1,446 crore FY25 CSR going to environment, the piece urges tracking well levels, dry months and upkeep costs rather than spend.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/how-should-telangana-measure-the-impact-of-csr-water-projects/"
+  },
+  {
+   "date": "2026-12-29",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Government has sanctioned 662 Nagar Van urban forests covering 19,534 hectares",
+   "summary": "A Lok Sabha reply puts the approved cost of the projects, sanctioned since 2020-21 across 28 states and 3 UTs, at ₹706.71 crore, of which about 82% has been released. No data was given on completion or tree survival.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/india-nagar-van-662-urban-forest-projects-2026/"
+  },
+  {
+   "date": "2026-12-29",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "California conditionally approves packaging producer responsibility plan under SB 54",
+   "summary": "CalRecycle approved parts of the Circular Action Alliance plan to take effect in 2027, but gave the producer group until January 2028 to add clearer, measurable actions and timelines. The law targets a 25% cut in single-use plastic packaging and 65% recycling by 2032.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/california-conditionally-approves-producer-responsibility-plan-for-packaging-waste/"
+  },
   {
    "date": "2026-12-27",
    "tag": "CSR",
@@ -667,60 +721,6 @@
    "summary": "The package is expected to add 42 million tonnes of recycling a year and cut companies' compliance costs by €3.8 billion annually. A new e-waste regulation would replace the WEEE Directive to recover more critical raw materials. The EU's circular material use rate was only 11.8% in 2023.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/eu-commission-launches-circular-economy-act/"
-  },
-  {
-   "date": "2026-12-16",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Maharashtra panel to study a Dubai-style 'NGO City' in Mumbai",
-   "summary": "Industries Minister Uday Samant said an expert committee led by the Chief Secretary will report within 60 to 90 days. The idea is modelled on Dubai Humanitarian, a hub of around 80 members including UN organisations, and the panel will draw officials from eight state departments.",
-   "source": "Indian Masterminds",
-   "url": "https://indianmasterminds.com/news/maharashtra-ngo-city-mumbai-chief-secretary-panel-258744/"
-  },
-  {
-   "date": "2026-12-16",
-   "tag": "CSR",
-   "region": "India",
-   "title": "PepsiCo India to train 5,000 young people for food processing jobs with FICSI and NIFTEM",
-   "summary": "The 60-hour pre-apprenticeship course will run in Uttar Pradesh, Madhya Pradesh, Assam and Tamil Nadu, covering food safety, quality standards and workplace readiness. It aims to place at least 90% of certified participants in apprenticeships.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/pepsico-india-partners-with-ficsi-and-niftem-to-skill-5-000-youth-for-food-processing-sector"
-  },
-  {
-   "date": "2026-12-16",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Nestlé India's Project Hilldaari now manages waste in 10 tourist destinations",
-   "summary": "Shimla and Theog are among the newer locations. The company says the programme, launched in 2020, has diverted more than 66,000 tonnes of waste from landfills, reached 1.46 lakh households and supported over 1,500 sanitation workers.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/nestl-india-strengthens-community-led-waste-management-across-10-tourist-destinations-through-project-hilldaari"
-  },
-  {
-   "date": "2026-12-16",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Parliamentary petitions panel discusses steering CSR money only to free public healthcare",
-   "summary": "At a study visit in Tirupati, where SJVN's chief presented the company's healthcare CSR work, the Committee on Petitions discussed changing CSR norms so that funds go exclusively to free public health facilities, including AIIMS-like institutions in every district. This is a discussion, not a rule change.",
-   "source": "Indian Masterminds",
-   "url": "https://indianmasterminds.com/news/sjvn-cmd-bhupender-gupta-healthcare-csr-initiatives-258938/"
-  },
-  {
-   "date": "2026-12-16",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Yamaha equips Kanchipuram's government cancer hospital and funds traffic signals",
-   "summary": "India Yamaha Motor's CSR gave laboratory equipment and two ICU ventilators to the Arignar Anna Memorial Cancer Hospital. It also supported new signals at two junctions in the SIPCOT industrial park at Vallam Vadagal.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/yamaha-strengthens-public-healthcare-and-road-safety-infrastructure-in-kanchipuram"
-  },
-  {
-   "date": "2026-12-15",
-   "tag": "ESG",
-   "region": "India",
-   "title": "SEBI consults on lighter, standalone rules for ESG rating providers",
-   "summary": "SEBI proposes a separate framework for ESG rating providers (only 19 registered so far): merging two categories, dropping six mandatory products, letting foreign providers enter via subsidiaries or branches, and requiring unsolicited ratings to show separate E, S and G scores. Comments are open until 24 January 2027.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/india-proposes-easing-regulatory-burden-for-esg-ratings-providers/"
   }
  ]
 }

@@ -90,6 +90,31 @@ html,body{overflow-x:clip}
 .promo .btn{white-space:nowrap;text-decoration:none}
 @media (max-width:640px){.promo{flex-wrap:wrap}.promo .pm-b{flex-basis:calc(100% - 40px)}.promo .btn{order:3}}
 @media (prefers-reduced-motion: reduce){.wheel{animation:none}}
+/* ===== Feedback ===== */
+dialog#fb-dlg{max-width:620px;width:calc(100% - 24px);max-height:calc(100dvh - 24px);border:0;border-radius:20px;padding:0;background:var(--surface);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog#fb-dlg::backdrop{background:rgba(10,16,24,.55);backdrop-filter:blur(3px)}
+#fb-form{padding:22px 24px 20px}
+#fb-form h3{font-family:Fraunces,serif;font-size:1.4rem;margin:0 0 4px}
+#fb-form .q{margin:16px 0 6px;font-weight:600;font-size:.92rem}
+#fb-form .q small{font-weight:400;color:var(--ink-3)}
+#fb-form textarea,#fb-form input[type=email]{width:100%;font:inherit;font-size:.92rem;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface);color:var(--ink);resize:vertical}
+#fb-form textarea{min-height:70px}
+.fb-steps{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px;padding:0;list-style:none;counter-reset:f}
+.fb-steps li{counter-increment:f;flex:1 1 150px;background:var(--surface-2);border-radius:12px;padding:8px 10px;font-size:.8rem;color:var(--ink-2)}
+.fb-steps li::before{content:counter(f) ". ";font-weight:700;color:var(--accent)}
+.fb-stars{display:flex;gap:4px}
+.fb-stars button{font-size:1.7rem;line-height:1;background:none;border:0;cursor:pointer;color:var(--line);padding:2px}
+.fb-stars button.on{color:#f5a623}
+.fb-chips{display:flex;flex-wrap:wrap;gap:6px}
+.fb-chips button{font:inherit;font-size:.82rem;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:5px 12px;cursor:pointer}
+.fb-chips button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink,#fff)}
+.fb-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fb-foot{display:flex;gap:8px;justify-content:flex-end;align-items:center;flex-wrap:wrap;margin-top:18px}
+.fb-msg{margin-right:auto;font-size:.85rem;color:var(--ink-2)}
+.fb-msg.err{color:#c5192d}
+.fb-done{text-align:center;padding:30px 10px}
+.fb-done .big{font-size:2.4rem}
+.hdr-btns{display:flex;gap:8px;flex-wrap:wrap}
 /* ===== Welcome + guided tour ===== */
 .tour-again{margin-top:12px;font:inherit;font-size:.85rem;font-weight:600;color:var(--hdr-ink,var(--ink));background:transparent;border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
 .tour-again:hover{background:var(--surface-2)}
@@ -921,6 +946,27 @@ dialog#cmp-dlg{max-width:920px}
 </section>
 </main>
 
+<dialog id="fb-dlg" aria-labelledby="fb-h"><form id="fb-form" novalidate>
+  <h3 id="fb-h">Help improve CSR Playbook India</h3>
+  <p class="muted" style="margin:0">A one-minute survey. Every question is optional.</p>
+  <ul class="fb-steps" aria-label="How your feedback is used"><li>Every response is read</li><li>Fixes go into the next update</li><li>Bigger ideas join the roadmap</li></ul>
+  <div class="q" id="fb-q1">How useful is the site for your work?</div>
+  <div class="fb-stars" role="radiogroup" aria-labelledby="fb-q1"></div>
+  <div class="q" id="fb-q2">I am a…</div>
+  <div class="fb-chips" data-name="role" data-single="1" role="group" aria-labelledby="fb-q2"></div>
+  <div class="q" id="fb-q3">Which sections did you use? <small>(pick any)</small></div>
+  <div class="fb-chips" data-name="sections" role="group" aria-labelledby="fb-q3"></div>
+  <label class="q" for="fb-liked" style="display:block">What works well?</label>
+  <textarea id="fb-liked" maxlength="1500" placeholder="Tools, data or sections you found useful"></textarea>
+  <label class="q" for="fb-improve" style="display:block">What should we improve?</label>
+  <textarea id="fb-improve" maxlength="3000" placeholder="Anything confusing, missing, slow or wrong"></textarea>
+  <label class="q" for="fb-wish" style="display:block">What would you like us to add?</label>
+  <textarea id="fb-wish" maxlength="1500" placeholder="New data, tools, templates or topics"></textarea>
+  <label class="q" for="fb-email" style="display:block">Your email <small>(optional, only used to reply to you)</small></label>
+  <input type="email" id="fb-email" maxlength="120" autocomplete="email" placeholder="name@example.com">
+  <div class="fb-hp" aria-hidden="true"><label>Website <input type="text" id="fb-web" tabindex="-1" autocomplete="off"></label></div>
+  <div class="fb-foot"><span class="fb-msg" id="fb-msg" role="status"></span><button type="button" class="btn" id="fb-cancel">Cancel</button><button type="submit" class="btn primary" id="fb-send">Send feedback</button></div>
+</form></dialog>
 <button class="theme-fab" id="theme-fab" type="button" aria-label="Switch theme"><span class="ic2" id="theme-ic">☾</span><span class="lbl" id="theme-lbl">Dark mode</span></button>
 <dialog id="ngo-dlg" aria-labelledby="ngo-dlg-h"><form method="dialog">
   <div class="dlg-bar"></div>
@@ -946,7 +992,7 @@ dialog#cmp-dlg{max-width:920px}
   <div class="tbl" style="max-height:60vh" id="cmp-body"></div>
   <div style="display:flex;justify-content:flex-end;margin-top:14px"><button class="btn primary" value="ok">Close</button></div>
 </form></dialog>
-<footer><div class="sdgstrip" aria-hidden="true" style="height:4px;margin-top:-24px;margin-bottom:24px"><i style="background:var(--sdg1)"></i><i style="background:var(--sdg2)"></i><i style="background:var(--sdg3)"></i><i style="background:var(--sdg4)"></i><i style="background:var(--sdg5)"></i><i style="background:var(--sdg6)"></i><i style="background:var(--sdg7)"></i><i style="background:var(--sdg8)"></i><i style="background:var(--sdg9)"></i><i style="background:var(--sdg10)"></i><i style="background:var(--sdg11)"></i><i style="background:var(--sdg12)"></i><i style="background:var(--sdg13)"></i><i style="background:var(--sdg14)"></i><i style="background:var(--sdg15)"></i><i style="background:var(--sdg16)"></i><i style="background:var(--sdg17)"></i></div><div class="wrap"><p>CSR Playbook India · What's New and the Compliance Corner refresh daily, CSR Insights weekly, and Volunteering and ESG frameworks monthly. Not legal or investment advice. NGO scores use public data (Give Discover, HelpYourNGO, NGO reports) and are not endorsements. SDG colours are used for navigation and theme coding.</p><p id="visits" hidden style="margin-top:6px"></p></div></footer>
+<footer><div class="sdgstrip" aria-hidden="true" style="height:4px;margin-top:-24px;margin-bottom:24px"><i style="background:var(--sdg1)"></i><i style="background:var(--sdg2)"></i><i style="background:var(--sdg3)"></i><i style="background:var(--sdg4)"></i><i style="background:var(--sdg5)"></i><i style="background:var(--sdg6)"></i><i style="background:var(--sdg7)"></i><i style="background:var(--sdg8)"></i><i style="background:var(--sdg9)"></i><i style="background:var(--sdg10)"></i><i style="background:var(--sdg11)"></i><i style="background:var(--sdg12)"></i><i style="background:var(--sdg13)"></i><i style="background:var(--sdg14)"></i><i style="background:var(--sdg15)"></i><i style="background:var(--sdg16)"></i><i style="background:var(--sdg17)"></i></div><div class="wrap"><p>CSR Playbook India · What's New and the Compliance Corner refresh daily, CSR Insights weekly, and Volunteering and ESG frameworks monthly. Not legal or investment advice. NGO scores use public data (Give Discover, HelpYourNGO, NGO reports) and are not endorsements. SDG colours are used for navigation and theme coding.</p><p style="margin-top:6px"><a href="#" id="fb-foot-link">Share feedback or suggest an improvement</a></p><p id="visits" hidden style="margin-top:6px"></p></div></footer>
 
 <script>
 /* ===== helpers ===== */
@@ -1236,38 +1282,7 @@ $('#sim-run').onclick=runSim;window._simScroll=false;runSim();
 
 /* ===== awards ===== */
 const MON=['J','F','M','A','M','J','J','A','S','O','N','D'];
-const AWARDS=[
- {n:'National CSR Awards',o:'Ministry of Corporate Affairs (with IICA)',sc:'India – national',fee:'Free',f:'No fee; nominations routed through ministries, state governments and professional bodies',prize:'Apex government recognition; presented by the President in 2019',cat:'Excellence in CSR (by spend), aspirational districts / difficult terrains, national priority areas; MSME slots',who:'Companies under Section 135',when:'Irregular: 1st edition Oct 2019; 2020 winners announced Aug 2022; NCSRA 2022 cycle announced. No newer cycle found.',dl:null,ce:null,u:'https://iepf.gov.in/content/csr/global/master/home/national-csr-awards.html'},
- {n:'FICCI CSR Awards',o:'FICCI Aditya Birla CSR Centre for Excellence',sc:'India – national',fee:'Check',f:'Fee: check — apply via csrcfe@ficci.com',prize:'Trophy; 3-tier jury assessment',cat:'Women empowerment, skills & livelihood, education, PwD inclusion, food security & agriculture, aspirational districts, environment, SMEs',who:'PSUs, private companies, SMEs',when:'India\'s first CSR award (1999). Calls typically open in March.',dl:3,ce:8,u:'https://csrcfe.org/?p=3417'},
- {n:'CII-ITC Sustainability Awards',o:'CII-ITC Centre of Excellence for Sustainable Development',sc:'India – national',fee:'Paid',f:'₹25,000–₹1,75,000 (Corporate Excellence, by turnover) + taxes',prize:'Recognition plus a detailed feedback report; site assessment',cat:'Corporate Excellence; domain excellence (environment, CSR, biodiversity etc.)',who:'Large to micro enterprises and units, 5+ years in India',when:'2026: intent by 22 May, questionnaire by 3 Jul, awards announced Dec 2026',dl:5,ce:12,u:'https://sustainabledevelopment.in/wp-content/themes/CII-Sustainable-Development/Awards/template-awards-2026.html'},
- {n:'Golden Peacock Award for CSR',o:'Institute of Directors (IOD)',sc:'India – national',fee:'Paid',f:'₹69,500 + 18% GST',prize:'Trophy and certificate; use of logo',cat:'Sector-wise CSR excellence; a separate Global CSR award exists',who:'Organisations of all sectors',when:'2025 awards presented Feb 2026 in Mumbai at IOD\'s CSR conference',dl:null,ce:2,u:'https://www.goldenpeacockaward.com/national-awards/golden-peacock-award-for-corporate-social-responsibility.html'},
- {n:'CSR Times Awards & Bharat ESG Awards',o:'CSR Times',sc:'India – national',fee:'Paid',f:'₹60,000 + GST (corporates/PSUs); ₹30,000 + GST (NGOs, MSMEs, government)',prize:'Trophy and media coverage',cat:'Thematic CSR categories; ESG & sustainability',who:'Projects at least one year old',when:'2026 nominations closed 10 Jun 2026',dl:6,ce:null,u:'https://csrtimes.org/nomination-form-2026/'},
- {n:'India CSR Awards',o:'India CSR Network',sc:'India – national',fee:'Check',f:'Fee: check',prize:'Recognition at the India CSR Summit',cat:'Innovation, sustainability, scalability, replicability',who:'Companies and NGOs',when:'19th edition 2026; India CSR Summit & Awards on 21 Nov 2026, New Delhi',dl:null,ce:11,u:'https://indiacsr.in/awards/'},
- {n:'The CSR Journal Excellence Awards',o:'The CSR Journal',sc:'India – national',fee:'Paid',f:'₹15,000 nomination fee',prize:'Trophy and coverage',cat:'Thematic CSR categories',who:'Companies, PSUs, NGOs',when:'Annual',dl:null,ce:null,u:'https://thecsrjournal.in/excellenceawards/nprocess.html'},
- {n:'Mahatma Award',o:'Founded by Amit Sachdeva; supported by Aditya Birla Group',sc:'India – national',fee:'Check',f:'Fee: check',prize:'Recognition',cat:'CSR excellence across themes; leaders',who:'Companies, PSUs, NGOs, leaders',when:'Around Gandhi Jayanti; 2026: 1,900+ entries, 70 winners',dl:null,ce:10,u:'https://www.outlookbusiness.com/spotlight/pr-wire/bisleri-international-receives-mahatma-award-2026-for-csr-excellence'},
- {n:'Social Impact Conference & Awards (SICA)',o:'TheCSRUniverse',sc:'India – national',fee:'Free',f:'Zero nomination fee (CASCA climate awards also free)',prize:'Recognition; story featured',cat:'Corporates, NGOs, social enterprises, individuals',who:'Pan-India',when:'Annual',dl:null,ce:null,u:'https://thecsruniverse.com/events/social-impact-conference-and-awards-sica/'},
- {n:'Greentech CSR India Awards',o:'Greentech Foundation',sc:'India – national',fee:'Check',f:'Fee: check',prize:'Trophy',cat:'CSR leadership across sectors',who:'PSUs, corporates, foundations, MSMEs, NGOs',when:'12th edition, 12–13 May 2026, New Delhi',dl:null,ce:5,u:'https://www.greentechevents.com/12th-greentech-csr-india-awards-2026'},
- {n:'ISC-FICCI Sanitation Awards',o:'India Sanitation Coalition & FICCI',sc:'India – national',fee:'Check',f:'Fee: check',prize:'Recognition; WASH finance awards alongside',cat:'Ten WASH categories (build, use, maintain, treat, reuse…)',who:'Organisations and individuals in WASH',when:'10th edition; nominations by 31 May 2026',dl:5,ce:null,u:'https://www.indiasanitationcoalition.org/isc-ficci-sanitaion-awards.html'},
- {n:'SETU Bandhan CSR Awards',o:'Bandhan Konnagar',sc:'India – national',fee:'Check',f:'Fee: check',prize:'Recognition',cat:'Education, health, livelihoods, skills, women, climate',who:'CSR leaders and initiatives',when:'2026 nominations invited mid-year',dl:8,ce:null,u:'https://indiacsr.in/setu-bandhan-csr-awards/'},
- {n:'Jamnalal Bajaj Awards',o:'Jamnalal Bajaj Foundation',sc:'India – national',fee:'Free',f:'Free',prize:'₹20 lakh per award, citation and trophy',cat:'Gandhian constructive work, women & children welfare, science for rural development, international',who:'Individuals only',when:'Nominations by 31 Jan; 48th awards on 25 Nov 2026',dl:1,ce:11,u:'https://www.jamnalalbajajawards.org/nomination-forms'},
- {n:'FKCCI Global CSR & Sustainability Awards',o:'FKCCI (Karnataka)',sc:'India – state',fee:'Paid',f:'₹15,000 per category (corporates/PSUs); concessional for NGOs/MSMEs',prize:'Recognition at the FKCCI summit',cat:'11 categories; 2026: 127 entries, 45 awardees',who:'Corporates, NGOs, MSMEs, institutions',when:'Annual, Bengaluru',dl:null,ce:null,u:'https://indiacsr.in/fkcci-global-csr-sustainability-awards/'},
- {n:'BridgeBharat CSR Awards',o:'Odisha Corporate Foundation with Govt of Odisha (Public Enterprise Dept)',sc:'India – state',fee:'Check',f:'Fee: check',prize:'Includes CSR Lifetime Achievement; presented by the Governor in 2026',cat:'CSR leadership in Odisha',who:'Companies and PSUs active in Odisha',when:'BridgeBharat 2026 national seminar, Bhubaneswar',dl:null,ce:null,u:'https://www.psuconnect.in/award/odisha-governor-presents-csr-lifetime-achievement-award-to-cmd-ireda'},
- {n:'Sambad Corporate Excellence Awards',o:'Sambad / Kanak News (Odisha)',sc:'India – state',fee:'Check',f:'Fee: check',prize:'Includes "Brand of the Year – CSR"',cat:'Corporate excellence including CSR',who:'Companies in Odisha',when:'2026 edition held 30 Jan 2026',dl:null,ce:1,u:'https://indiacsr.in/jindal-stainless-wins-brand-of-the-year-csr-award-odisha/'},
- {n:'Nava Bharat CSR Awards',o:'Nava Bharat group (Maharashtra)',sc:'India – state',fee:'Check',f:'Fee: check',prize:'Presented by the Maharashtra Governor',cat:'CSR excellence',who:'Companies and organisations',when:'4th edition presented 4 Feb 2025, Mumbai',dl:null,ce:2,u:'https://rajbhavan-maharashtra.gov.in/?p=55228'},
- {n:'Maharashtra CSR Awards',o:'India CSR',sc:'India – state',fee:'Check',f:'Fee: check',prize:'Recognition at the Maharashtra CSR Summit',cat:'Organisations and leaders in CSR and social development',who:'Maharashtra-focused',when:'Held with the Maharashtra CSR Summit',dl:null,ce:null,u:'https://indiacsr.in/maharashtra-csr-awards-an-honour-for-social-development-organisations-and-leaders'},
- {n:'Citizens Awards (Corporate Citizenship)',o:'U.S. Chamber of Commerce Foundation',sc:'Global',fee:'Free',f:'No entry fee',prize:'Public recognition; no cash prize',cat:'Nine categories incl. Best Corporate Steward (large / small)',who:'Businesses, chambers, associations',when:'2026 nominations closed late June; finalists early autumn; ceremony at Business Solves (Oct)',dl:6,ce:10,u:'https://www.uschamberfoundation.org/citizens-awards-1'},
- {n:'Reuters Events Global Sustainability Awards',o:'Reuters Events (formerly Responsible Business Awards)',sc:'Global',fee:'Check',f:'Fee: check (entry pack on site)',prize:'Recognition at an in-person gala',cat:'Net zero leadership, supply-chain decarbonisation, biodiversity, social impact, DE&I, responsible investor…',who:'Companies worldwide',when:'Entries usually close ~April; 2026 gala 21 Oct, London',dl:4,ce:10,u:'https://events.reutersevents.com/sustainable-business/responsible-business-awards'},
- {n:'edie Awards',o:'edie (UK)',sc:'Global',fee:'Paid',f:'Paid entry',prize:'UK\'s largest corporate sustainability awards',cat:'23 categories incl. ESG Strategy, Staff Engagement, AI in ESG',who:'Organisations with UK operations',when:'2027 entries opened late Oct 2026; ceremony at edie 27, 13–14 Apr 2027, London',dl:1,ce:4,u:'https://event.edie.net/awards_2027/about'},
- {n:'Ashden Awards',o:'Ashden (UK charity)',sc:'Global',fee:'Free',f:'Free to enter',prize:'Cash prize up to £40,000, film, investor and policy connections',cat:'Clean energy access, nature-based solutions — UK and Global South',who:'Businesses, NGOs, public bodies, social enterprises',when:'2026 cycle closed 8 Dec 2025; winners June 2026; next cycle usually opens in autumn',dl:12,ce:6,u:'https://ashden.org/awards/'},
- {n:'Responsible Business Awards (Northern Ireland)',o:'Business in the Community NI',sc:'Global',fee:'Free',f:'Free for members and non-members',prize:'Gala recognition',cat:'Community impact, DE&I, nature, wellbeing, skills, responsible company of the year…',who:'Organisations in Northern Ireland',when:'Entries Feb–1 May 2026; gala 17 Sep 2026, Belfast',dl:5,ce:9,u:'https://www.bitcni.org.uk/post-events/2026-responsible-business-awards-in-northern-ireland-deadline-for-entries/'},
- {n:'Global CSR & ESG Awards',o:'Pinnacle Group International',sc:'Global',fee:'Check',f:'Fee: check',prize:'Recognition at the Global CSR & ESG Summit',cat:'CSR, ESG and sustainability leadership',who:'Organisations across Asia and beyond',when:'18th edition, 23 Apr 2026, Bangkok',dl:null,ce:4,u:'https://www.acnnewswire.com/press-release/english/106788/'},
- {n:'Asia Responsible Enterprise Awards (AREA)',o:'Enterprise Asia',sc:'Global',fee:'Check',f:'Fee: check',prize:'Recognition; 69 honourees in 2026',cat:'Social empowerment, investment in people, green leadership, responsible digital practice, sustainable investing…',who:'Companies across Asia',when:'2026 ceremony Kuala Lumpur (July); China chapter Aug 2026',dl:null,ce:7,u:'https://www.aap.com.au/aapreleases/cision20260702ae94060/'},
- {n:'Asia Sustainability Reporting Awards (ASRA)',o:'CSRWorks International',sc:'Global',fee:'Paid',f:'US$445–850 (large companies); lower for public sector/SMEs',prize:'Recognition for reporting quality',cat:'Best sustainability report and specialist categories',who:'Organisations publishing sustainability reports',when:'2026: early bird 30 Jun; final 10 Nov 2026',dl:11,ce:null,u:'https://www.csrworks.com/asra/?p=9883'},
- {n:'Global Corporate Sustainability Awards (GCSA)',o:'Taiwan Institute for Sustainable Energy',sc:'Global',fee:'Paid',f:'Registration US$830 per organisation + US$470 per entry',prize:'Recognition',cat:'Sustainability reporting (50% disclosure quality) and performance categories',who:'Companies worldwide',when:'Annual',dl:null,ce:null,u:'https://globalcsaward.com/award/sra'},
- {n:'The Global Sustainability Awards',o:'Sustainability LIVE / Sustainability Magazine',sc:'Global',fee:'Paid',f:'Paid; multi-category discounts',prize:'Black-tie gala, London',cat:'Enterprise and executive categories',who:'Companies and executives',when:'Entries closed 29 Jun 2026; ceremony 8 Sep 2026',dl:6,ce:9,u:'https://sustainabilitymag.com/events/sustainability-live/sustainability-live-global-awards-2026'},
- {n:'Global Good Awards',o:'Global Good Awards (UK)',sc:'Global',fee:'Paid',f:'First entry free, then £100 each; non-profits free in one category',prize:'Recognition; 1% of revenue donated to Cool Earth',cat:'Purpose, sustainability and social impact',who:'Businesses, charities, public sector',when:'2026 deadline 8 May',dl:5,ce:null,u:'https://globalgoodawards.co.uk/?p=11223'},
- {n:'TALHero Awards',o:'Touch-A-Life Foundation',sc:'Global',fee:'Free',f:'Free',prize:'Honours in India and the US',cat:'Individuals, nonprofits, CSR leaders',who:'India & US',when:'2026 nominations closed 15 Aug; ceremony 29 Oct 2026, San Diego',dl:8,ce:10,u:'https://touchalife.org/talhero-awards-2026/'}
-];
+let AWARDS=[];
 let awScope='',awFee='';
 function renderAwards(){
   $('#awards-list').innerHTML=AWARDS.filter(a=>(!awScope||a.sc===awScope)&&(!awFee||a.fee===awFee)).map(a=>`<div class="card lift aw"><div class="top"><div><h3 style="margin:0">${esc(a.n)}</h3><div class="muted">${esc(a.o)}</div></div><span class="pill ${a.fee==='Free'?'ok':a.fee==='Paid'?'warn':''}">${a.fee==='Check'?'Fee: check':a.fee}</span></div>
@@ -1275,42 +1290,26 @@ function renderAwards(){
     ${(a.dl||a.ce)?`<div class="cal" aria-label="Typical calendar">${MON.map((m,i)=>`<div class="${a.dl===i+1?'dl':a.ce===i+1?'ce':''}" title="${a.dl===i+1?'Typical deadline':a.ce===i+1?'Typical ceremony':''}">${m}</div>`).join('')}</div>`:''}
     <div class="linkrow">${ext(a.u,'Official / source page ↗')}</div></div>`).join('')||'<p class="muted">No awards match.</p>';}
 chipGroup($('#aw-scope'),[['','All scopes'],['Global','🌍 Global'],['India – national','🇮🇳 India – national'],['India – state','📍 India – state / regional']],'',v=>{awScope=v;renderAwards();});
-chipGroup($('#aw-fee'),[['','Free + paid'],['Free','Free only'],['Paid','Paid only'],['Check','Fee not published']],'',v=>{awFee=v;renderAwards();});renderAwards();
+chipGroup($('#aw-fee'),[['','Free + paid'],['Free','Free only'],['Paid','Paid only'],['Check','Fee not published']],'',v=>{awFee=v;renderAwards();});
+loadJSON('data/awards.json').then(d=>{AWARDS=d.items||[];renderAwards();GIDX=null;}).catch(()=>{$('#awards-list').innerHTML='<p class="muted">Awards could not be loaded.</p>';});
 
 /* ===== NGOs ===== */
-const NGOS=[
- {n:'Pratham Education Foundation',th:'Education',exp:313.97,r:95.2,y:'Give, 2024',c:'Silver',h:'Reached 80 lakh+ children in 2024-25 via direct work and government partnerships; runs the ASER survey.',sdg:4,L:[['https://pratham.org','Website'],['https://www.pratham.org/wp-content/uploads/2026/01/AR-NEW_2JAN.pdf','Annual report 2024-25'],['https://pratham.org/?p=25748','Audited financials'],['https://give.do/discover/17G3/pratham-education-foundation/','Give profile']]},
- {n:'Smile Foundation',th:'Education',exp:147.0,r:93.7,y:'Audited FY 2024-25',c:'',h:'Education, mobile health and skilling; 1.43 lakh youth skilled across 25 states in FY 2024-25.',sdg:4,L:[['https://www.smilefoundationindia.org','Website'],['https://smilefoundationindia.org/annual-report/','Annual reports'],['https://www.smilefoundationindia.org/imfact/2025/financials.html','Financials 2024-25'],['https://give.do/discover/M8H/smile-foundation/','Give profile']]},
- {n:'Educate Girls',th:'Girls & child rights',exp:134,r:null,y:'FY 2023-24',c:'',h:'Enrolled 2,85,237 out-of-school girls in FY 2024-25; first Indian organisation to win the Ramon Magsaysay Award (2025).',sdg:5,L:[['https://www.educategirls.ngo','Website'],['https://www.educategirls.ngo/wp-content/uploads/2026/02/Annual-Report-2024–2025.pdf','Annual report 2024-25'],['https://www.educategirls.ngo/wp-content/uploads/2025/05/Educate-Girls-Annual-Progress-Report-FY2024-25.pdf','Progress report FY25']]},
- {n:'CRY – Child Rights and You',th:'Girls & child rights',exp:56.32,r:77.3,y:'Give, 2020',c:'Gold',h:'Grant-making model through ~150 grassroots partners in 20 states — expect higher fundraising cost.',sdg:16,L:[['https://www.cry.org','Website'],['https://discover.give.do/KMR/child-rights-and-you/','Give profile'],['https://www.helpyourngo.com/ngo/358/children/child-rights-and-you-cry','HelpYourNGO']]},
- {n:'The Akshaya Patra Foundation',th:'Nutrition & relief',exp:758.59,r:79.6,y:'Give, 2024',c:'',h:'Served 52.6 crore meals in FY 2024-25 under PM POSHAN and partner programmes; graded IRR NGO 1.',sdg:2,L:[['https://www.akshayapatra.org','Website'],['https://akshayapatra.org/includefiles/financialreports/Annual-Report-2023-24_pdf.pdf','Annual report 2023-24'],['https://give.do/discover/17JU/the-akshaya-patra-foundation/','Give profile'],['https://www.helpyourngo.com/ngo-details.php?ngo=117','HelpYourNGO']]},
- {n:'Goonj',th:'Nutrition & relief',exp:86.65,r:90.0,y:'Give, 2023',c:'Silver',h:'Material-for-work model and disaster relief across India.',sdg:1,L:[['https://goonj.org','Website'],['https://give.do/discover/LDS/goonj/','Give profile'],['https://www.helpyourngo.com/ngo/309/comprehensive-empowerment/goonj','HelpYourNGO']]},
- {n:'Sankara Eye Foundation India',th:'Health & elder care',exp:184.76,r:82.6,y:'Give, 2022',c:'Gold',h:'2.3 million+ free sight-restoring cataract surgeries under its Gift of Vision programme.',sdg:3,L:[['https://sankaraeye.com','Website'],['https://discover.give.do/19A2/sankara-eye-foundation-india-a-unit-of-sri-kanchi-kamakoti-medical-trust/','Give profile']]},
- {n:'HelpAge India',th:'Health & elder care',exp:123.09,r:93.9,y:'Give, 2023',c:'Gold',h:'Mobile healthcare units, cataract surgeries and livelihood support for elders.',sdg:3,L:[['https://www.helpageindia.org','Website'],['https://discover.give.do/3RJ/helpage-india/','Give profile']]},
- {n:'PRADAN',th:'Livelihoods & rural',exp:234.64,r:85.3,y:'HelpYourNGO, latest',c:'Gold',h:'Women-led agriculture and livelihood collectives in central India\'s tribal belt.',sdg:8,L:[['https://www.pradan.net','Website'],['https://discover.give.do/LY3/pradan-professional-assistance-for-development-action/','Give profile'],['https://www.helpyourngo.com/ngo/228/comprehensive-empowerment/professional-assistance-for-development-action-pradan','HelpYourNGO']]},
- {n:'Aga Khan Rural Support Programme (India)',th:'Livelihoods & rural',exp:55.51,r:92.0,y:'Give, 2020',c:'Gold',h:'Natural resource management, women\'s enterprise and climate resilience in 2,700+ villages.',sdg:8,L:[['https://www.akrspi.org','Website'],['https://discover.give.do/VXX/aga-khan-rural-support-programme-india/','Give profile']]},
- {n:'Magic Bus India Foundation',th:'Livelihoods & rural',exp:181.12,r:86.5,y:'HelpYourNGO, latest',c:'Silver',h:'Childhood-to-livelihood model: life skills, employability and placement for young people.',sdg:8,L:[['https://www.magicbus.org','Website'],['https://www.magicbus.org/assets/images/uploads/fcra-audited/FY-2022-23.pdf','FCRA audited FY23'],['https://discover.give.do/U8Q/magic-bus-india-foundation/','Give profile'],['https://www.helpyourngo.com/ngo/595/children/magic-bus-india-foundation','HelpYourNGO']]},
- {n:'Watershed Organisation Trust (WOTR)',th:'Water & sanitation',exp:71.28,r:86.3,y:'Give, 2023',c:'',h:'Watershed restoration, water budgeting and climate-resilient agriculture.',sdg:6,L:[['https://wotr.org','Website'],['https://give.do/discover/A0H/watershed-organisation-trust-wotr/','Give profile']]},
- {n:'Gram Vikas',th:'Water & sanitation',exp:29.77,r:89.2,y:'Give, 2023',c:'Bronze',h:'Village water supply and sanitation in Odisha and Jharkhand; 82,000 households in its water-security programme (2022-23).',sdg:6,L:[['https://www.gramvikas.org','Website'],['https://gramvikas.org/wp-content/uploads/2024/09/Audit-Report-2023-24.pdf','Audit report 2023-24'],['https://www.gramvikas.org/wp-content/uploads/2026/07/Audited-FC-Financial-Statements-2024-2025.pdf','FC audited 2024-25'],['https://give.do/discover/18PH/gram-vikas/','Give profile']]},
- {n:'SankalpTaru Foundation',th:'Environment & climate',exp:32.46,r:88.6,y:'Give, 2023',c:'Gold',h:'Tech-enabled tree planting with farmer livelihood models.',sdg:15,L:[['https://sankalptaru.org','Website'],['https://give.do/discover/T0Y/sankalptaru-foundation/','Give profile']]},
- {n:'Give Me Trees Trust',th:'Environment & climate',exp:4.52,r:84.5,y:'Give, FY 2022-23',c:'Gold',h:'Urban and rural tree planting with school programmes.',sdg:15,L:[['https://www.givemetrees.org','Website'],['https://give.do/discover/LD4/give-me-trees-trust/','Give profile']]},
- {n:'Samarthanam Trust for the Disabled',th:'Disability inclusion',exp:79.99,r:90.5,y:'Give, 2023',c:'Gold',h:'Education, hostels, livelihoods and sport for persons with disabilities.',sdg:10,L:[['https://www.samarthanam.org','Website'],['https://discover.give.do/IWX/samarthanam-trust-for-the-disabled/','Give profile'],['https://www.helpyourngo.com/ngo/612/disability/samarthanam-trust-for-the-disabled','HelpYourNGO']]},
- {n:'Amar Seva Sangam',th:'Disability inclusion',exp:16.18,r:86.3,y:'Give, 2024',c:'Gold',h:'Rehabilitation and tech-enabled early intervention for children with disabilities in rural Tamil Nadu.',sdg:10,L:[['https://www.amarseva.org','Website'],['https://give.do/discover/6YE/amar-seva-sangam/','Give profile'],['https://www.helpyourngo.com/ngo/56/disability/amar-seva-sangam','HelpYourNGO']]},
- {n:'Enable India',th:'Disability inclusion',exp:8.98,r:96.4,y:'Give, 2021 (₹23.9 cr in 2024)',c:'Bronze',h:'Employability and workplace inclusion for persons with disabilities.',sdg:10,L:[['https://www.enableindia.org','Website'],['https://discover.give.do/185V/enable-india/','Give profile']]}];
+let NGOS=[];
 const scaleS=e=>e>=500?100:e>=100?85:e>=50?70:e>=20?55:40, accS=c=>({Gold:100,Silver:80,Bronze:60}[c]||50);
-NGOS.forEach(o=>o.score=o.r==null?null:Math.round(.5*o.r+.25*scaleS(o.exp)+.25*accS(o.c)));
-const themes=[...new Set(NGOS.map(o=>o.th))];let ngoTheme='';
-function renderNGOs(){const so=$('#ngo-sort').value,key={score:o=>o.score??-1,exp:o=>o.exp,ratio:o=>o.r??-1}[so];
+let themes=[],ngoTheme='';
+function scoreNGOs(){NGOS.forEach(o=>o.score=o.r==null?null:Math.round(.5*o.r+.25*scaleS(o.exp||0)+.25*accS(o.c)));themes=[...new Set(NGOS.map(o=>o.th))];}
+function renderNGOs(){const so=$('#ngo-sort').value,key={score:o=>o.score??-1,exp:o=>o.exp??-1,ratio:o=>o.r??-1}[so];
   const rankIn={};themes.forEach(t=>NGOS.filter(o=>o.th===t&&o.score!=null).sort((a,b)=>b.score-a.score).forEach((o,i)=>rankIn[o.n]=i+1));
   $('#ngo-list').innerHTML=NGOS.filter(o=>!ngoTheme||o.th===ngoTheme).sort((a,b)=>key(b)-key(a)).map(o=>{const ini=o.n.replace(/^The /,'').split(/\s+/).filter(w=>/^[A-Z]/.test(w)).slice(0,2).map(w=>w[0]).join('');const col=SDG(o.sdg);
     return `<div class="card lift ngo"><div class="mono" style="background:${col}" aria-hidden="true">${ini}</div><div>
     <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><h3 style="margin:0">${esc(o.n)}</h3><span>${o.score!=null?`<span class="rank">#${rankIn[o.n]}</span> <span class="muted">in theme</span>`:'<span class="pill">Not scored</span>'}</span></div>
     <p class="muted" style="margin:2px 0 0">${esc(o.th)} · SDG ${o.sdg}${o.c?` · Give ${o.c}`:''}</p>
-    <div class="stat-row"><div><b>${o.score??'—'}</b><span>Score /100</span></div><div><b>₹${fmt(o.exp)} cr</b><span>Annual expenses</span></div><div><b>${o.r!=null?o.r+'%':'n/d'}</b><span>Programme ratio</span></div></div>
+    <div class="stat-row"><div><b>${o.score??'—'}</b><span>Score /100</span></div><div><b>${o.exp!=null?'₹'+fmt(o.exp)+' cr':'n/d'}</b><span>Annual expenses</span></div><div><b>${o.r!=null?o.r+'%':'n/d'}</b><span>Programme ratio</span></div></div>
     ${o.score!=null?`<div class="bar"><span style="width:${o.score}%;background:${col}"></span></div>`:''}
     <p style="margin:.6rem 0 .2rem;font-size:.9rem">${esc(o.h)}</p><div class="muted" style="font-size:.75rem">Financial data: ${esc(o.y)}</div>
     <div class="linkrow">${o.L.map(l=>ext(l[0],esc(l[1])+' ↗')).join('')}</div></div></div>`;}).join('');}
-chipGroup($('#ngo-theme'),[['','All themes'],...themes.map(t=>[t,t])],'',v=>{ngoTheme=v;renderNGOs();});$('#ngo-sort').oninput=renderNGOs;renderNGOs();
+$('#ngo-sort').oninput=renderNGOs;
+loadJSON('data/ngos.json').then(d=>{NGOS=d.items||[];scoreNGOs();chipGroup($('#ngo-theme'),[['','All themes'],...themes.map(t=>[t,t])],'',v=>{ngoTheme=v;renderNGOs();});renderNGOs();GIDX=null;}).catch(()=>{$('#ngo-list').innerHTML='<p class="muted">The NGO directory could not be loaded.</p>';});
 
 /* ===== VOLUNTEERING ===== */
 let VOL=null,vtCat='',vaType='',vcReg='';
@@ -1749,6 +1748,39 @@ route();
   window.cpiTour=open;
   const q=location.search;let seen=false;try{seen=localStorage.getItem('cpi-tour')==='done';}catch(e){}
   if(/[?&]tour\b/.test(q)||(!seen&&!/[?&](notour|promo)\b/.test(q)))setTimeout(open,700);
+})();
+</script>
+<script>
+/* ===== Feedback survey -> /api/feedback (saved, then emailed) ===== */
+(()=>{
+  const d=document.getElementById('fb-dlg'),f=document.getElementById('fb-form');if(!d||!f)return;
+  const ROLES=['CSR leader or team','Consultant or adviser','ESG or sustainability','NGO or implementing partner','Student or new to CSR','Other'];
+  const SECS=["What's New",'CSR Insights','Compliance Corner','Awards','NGO Directory','Volunteering','ESG Frameworks'];
+  const blank=f.innerHTML;let rating=0;
+  const setup=()=>{rating=0;
+    const st=f.querySelector('.fb-stars');st.innerHTML=[1,2,3,4,5].map(n=>`<button type="button" role="radio" aria-checked="false" aria-label="${n} out of 5" data-n="${n}">★</button>`).join('');
+    st.onclick=e=>{const b=e.target.closest('button');if(!b)return;rating=+b.dataset.n;[...st.children].forEach(x=>{const on=+x.dataset.n<=rating;x.classList.toggle('on',on);x.setAttribute('aria-checked',+x.dataset.n===rating);});};
+    f.querySelectorAll('.fb-chips').forEach(g=>{const list=g.dataset.name==='role'?ROLES:SECS;g.innerHTML=list.map(t=>`<button type="button" aria-pressed="false">${t}</button>`).join('');
+      g.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(g.dataset.single)[...g.children].forEach(x=>{if(x!==b){x.classList.remove('on');x.setAttribute('aria-pressed','false');}});b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'));};});
+    const cur=(location.hash.slice(1)||'whats-new').split('-')[0];const map={whats:"What's New",statistics:'CSR Insights',compliance:'Compliance Corner',awards:'Awards',ngos:'NGO Directory',volunteering:'Volunteering',esg:'ESG Frameworks'};
+    const pre=map[cur];if(pre){const b=[...f.querySelectorAll('[data-name=sections] button')].find(x=>x.textContent===pre);if(b){b.classList.add('on');b.setAttribute('aria-pressed','true');}}
+    f.querySelector('#fb-cancel').onclick=()=>d.close();
+  };
+  const open=e=>{if(e)e.preventDefault();f.innerHTML=blank;setup();if(d.showModal)d.showModal();else d.setAttribute('open','');};
+  f.addEventListener('submit',async e=>{e.preventDefault();const msg=f.querySelector('#fb-msg'),btn=f.querySelector('#fb-send');
+    const pick=n=>[...f.querySelectorAll(`[data-name=${n}] button.on`)].map(b=>b.textContent);
+    const body={rating,role:pick('role')[0]||'',sections:pick('sections'),liked:f.querySelector('#fb-liked').value,improve:f.querySelector('#fb-improve').value,wish:f.querySelector('#fb-wish').value,email:f.querySelector('#fb-email').value,website:f.querySelector('#fb-web').value,page:location.hash.slice(1)||'home'};
+    if(!rating&&!body.liked.trim()&&!body.improve.trim()&&!body.wish.trim()){msg.textContent='Please add a rating or a comment.';msg.className='fb-msg err';return;}
+    if(body.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(body.email)){msg.textContent='That email address does not look right.';msg.className='fb-msg err';return;}
+    btn.disabled=true;msg.className='fb-msg';msg.textContent='Sending…';
+    try{const r=await fetch('/api/feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));
+      if(r.ok&&j.ok){f.innerHTML='<div class="fb-done"><div class="big">🙏</div><h3>Thank you!</h3><p class="muted">Your feedback has reached the team and will shape the next updates.</p><button type="button" class="btn primary" id="fb-close">Close</button></div>';f.querySelector('#fb-close').onclick=()=>d.close();}
+      else{msg.textContent=j.error||'Could not send right now. Please try again.';msg.className='fb-msg err';btn.disabled=false;}}
+    catch(_){msg.textContent='Could not send right now. Please check your connection and try again.';msg.className='fb-msg err';btn.disabled=false;}});
+  document.getElementById('fb-foot-link').onclick=open;
+  const hm=document.querySelector('.hdr-main');if(hm){let row=hm.querySelector('.hdr-btns');const t=hm.querySelector('.tour-again');if(!row){row=document.createElement('div');row.className='hdr-btns';hm.appendChild(row);if(t)row.appendChild(t);}
+    const b=document.createElement('button');b.type='button';b.className='tour-again';b.innerHTML='<span aria-hidden="true">💬</span> Feedback';b.onclick=open;row.appendChild(b);}
+  window.cpiFeedback=open;
 })();
 </script>
 </body>

@@ -1,0 +1,430 @@
+{
+ "updated": "2026-12-31",
+ "note": "NGO directory. Fields: n name, th theme, exp annual expenses in ₹ crore, r programme-spend ratio % (null if not published), y source and year of the financial data, c Give accreditation (Gold|Silver|Bronze or empty), h one-line highlight, sdg 1-17, L [[url,label]] links, added.",
+ "items": [
+  {
+   "n": "Pratham Education Foundation",
+   "th": "Education",
+   "exp": 313.97,
+   "r": 95.2,
+   "y": "Give, 2024",
+   "c": "Silver",
+   "h": "Reached 80 lakh+ children in 2024-25 via direct work and government partnerships; runs the ASER survey.",
+   "sdg": 4,
+   "L": [
+    [
+     "https://pratham.org",
+     "Website"
+    ],
+    [
+     "https://www.pratham.org/wp-content/uploads/2026/01/AR-NEW_2JAN.pdf",
+     "Annual report 2024-25"
+    ],
+    [
+     "https://pratham.org/?p=25748",
+     "Audited financials"
+    ],
+    [
+     "https://give.do/discover/17G3/pratham-education-foundation/",
+     "Give profile"
+    ]
+   ]
+  },
+  {
+   "n": "Smile Foundation",
+   "th": "Education",
+   "exp": 147,
+   "r": 93.7,
+   "y": "Audited FY 2024-25",
+   "c": "",
+   "h": "Education, mobile health and skilling; 1.43 lakh youth skilled across 25 states in FY 2024-25.",
+   "sdg": 4,
+   "L": [
+    [
+     "https://www.smilefoundationindia.org",
+     "Website"
+    ],
+    [
+     "https://smilefoundationindia.org/annual-report/",
+     "Annual reports"
+    ],
+    [
+     "https://www.smilefoundationindia.org/imfact/2025/financials.html",
+     "Financials 2024-25"
+    ],
+    [
+     "https://give.do/discover/M8H/smile-foundation/",
+     "Give profile"
+    ]
+   ]
+  },
+  {
+   "n": "Educate Girls",
+   "th": "Girls & child rights",
+   "exp": 134,
+   "r": null,
+   "y": "FY 2023-24",
+   "c": "",
+   "h": "Enrolled 2,85,237 out-of-school girls in FY 2024-25; first Indian organisation to win the Ramon Magsaysay Award (2025).",
+   "sdg": 5,
+   "L": [
+    [
+     "https://www.educategirls.ngo",
+     "Website"
+    ],
+    [
+     "https://www.educategirls.ngo/wp-content/uploads/2026/02/Annual-Report-2024–2025.pdf",
+     "Annual report 2024-25"
+    ],
+    [
+     "https://www.educategirls.ngo/wp-content/uploads/2025/05/Educate-Girls-Annual-Progress-Report-FY2024-25.pdf",
+     "Progress report FY25"
+    ]
+   ]
+  },
+  {
+   "n": "CRY – Child Rights and You",
+   "th": "Girls & child rights",
+   "exp": 56.32,
+   "r": 77.3,
+   "y": "Give, 2020",
+   "c": "Gold",
+   "h": "Grant-making model through ~150 grassroots partners in 20 states — expect higher fundraising cost.",
+   "sdg": 16,
+   "L": [
+    [
+     "https://www.cry.org",
+     "Website"
+    ],
+    [
+     "https://discover.give.do/KMR/child-rights-and-you/",
+     "Give profile"
+    ],
+    [
+     "https://www.helpyourngo.com/ngo/358/children/child-rights-and-you-cry",
+     "HelpYourNGO"
+    ]
+   ]
+  },
+  {
+   "n": "The Akshaya Patra Foundation",
+   "th": "Nutrition & relief",
+   "exp": 758.59,
+   "r": 79.6,
+   "y": "Give, 2024",
+   "c": "",
+   "h": "Served 52.6 crore meals in FY 2024-25 under PM POSHAN and partner programmes; graded IRR NGO 1.",
+   "sdg": 2,
+   "L": [
+    [
+     "https://www.akshayapatra.org",
+     "Website"
+    ],
+    [
+     "https://akshayapatra.org/includefiles/financialreports/Annual-Report-2023-24_pdf.pdf",
+     "Annual report 2023-24"
+    ],
+    [
+     "https://give.do/discover/17JU/the-akshaya-patra-foundation/",
+     "Give profile"
+    ],
+    [
+     "https://www.helpyourngo.com/ngo-details.php?ngo=117",
+     "HelpYourNGO"
+    ]
+   ]
+  },
+  {
+   "n": "Goonj",
+   "th": "Nutrition & relief",
+   "exp": 86.65,
+   "r": 90,
+   "y": "Give, 2023",
+   "c": "Silver",
+   "h": "Material-for-work model and disaster relief across India.",
+   "sdg": 1,
+   "L": [
+    [
+     "https://goonj.org",
+     "Website"
+    ],
+    [
+     "https://give.do/discover/LDS/goonj/",
+     "Give profile"
+    ],
+    [
+     "https://www.helpyourngo.com/ngo/309/comprehensive-empowerment/goonj",
+     "HelpYourNGO"
+    ]
+   ]
+  },
+  {
+   "n": "Sankara Eye Foundation India",
+   "th": "Health & elder care",
+   "exp": 184.76,
+   "r": 82.6,
+   "y": "Give, 2022",
+   "c": "Gold",
+   "h": "2.3 million+ free sight-restoring cataract surgeries under its Gift of Vision programme.",
+   "sdg": 3,
+   "L": [
+    [
+     "https://sankaraeye.com",
+     "Website"
+    ],
+    [
+     "https://discover.give.do/19A2/sankara-eye-foundation-india-a-unit-of-sri-kanchi-kamakoti-medical-trust/",
+     "Give profile"
+    ]
+   ]
+  },
+  {
+   "n": "HelpAge India",
+   "th": "Health & elder care",
+   "exp": 123.09,
+   "r": 93.9,
+   "y": "Give, 2023",
+   "c": "Gold",
+   "h": "Mobile healthcare units, cataract surgeries and livelihood support for elders.",
+   "sdg": 3,
+   "L": [
+    [
+     "https://www.helpageindia.org",
+     "Website"
+    ],
+    [
+     "https://discover.give.do/3RJ/helpage-india/",
+     "Give profile"
+    ]
+   ]
+  },
+  {
+   "n": "PRADAN",
+   "th": "Livelihoods & rural",
+   "exp": 234.64,
+   "r": 85.3,
+   "y": "HelpYourNGO, latest",
+   "c": "Gold",
+   "h": "Women-led agriculture and livelihood collectives in central India's tribal belt.",
+   "sdg": 8,
+   "L": [
+    [
+     "https://www.pradan.net",
+     "Website"
+    ],
+    [
+     "https://discover.give.do/LY3/pradan-professional-assistance-for-development-action/",
+     "Give profile"
+    ],
+    [
+     "https://www.helpyourngo.com/ngo/228/comprehensive-empowerment/professional-assistance-for-development-action-pradan",
+     "HelpYourNGO"
+    ]
+   ]
+  },
+  {
+   "n": "Aga Khan Rural Support Programme (India)",
+   "th": "Livelihoods & rural",
+   "exp": 55.51,
+   "r": 92,
+   "y": "Give, 2020",
+   "c": "Gold",
+   "h": "Natural resource management, women's enterprise and climate resilience in 2,700+ villages.",
+   "sdg": 8,
+   "L": [
+    [
+     "https://www.akrspi.org",
+     "Website"
+    ],
+    [
+     "https://discover.give.do/VXX/aga-khan-rural-support-programme-india/",
+     "Give profile"
+    ]
+   ]
+  },
+  {
+   "n": "Magic Bus India Foundation",
+   "th": "Livelihoods & rural",
+   "exp": 181.12,
+   "r": 86.5,
+   "y": "HelpYourNGO, latest",
+   "c": "Silver",
+   "h": "Childhood-to-livelihood model: life skills, employability and placement for young people.",
+   "sdg": 8,
+   "L": [
+    [
+     "https://www.magicbus.org",
+     "Website"
+    ],
+    [
+     "https://www.magicbus.org/assets/images/uploads/fcra-audited/FY-2022-23.pdf",
+     "FCRA audited FY23"
+    ],
+    [
+     "https://discover.give.do/U8Q/magic-bus-india-foundation/",
+     "Give profile"
+    ],
+    [
+     "https://www.helpyourngo.com/ngo/595/children/magic-bus-india-foundation",
+     "HelpYourNGO"
+    ]
+   ]
+  },
+  {
+   "n": "Watershed Organisation Trust (WOTR)",
+   "th": "Water & sanitation",
+   "exp": 71.28,
+   "r": 86.3,
+   "y": "Give, 2023",
+   "c": "",
+   "h": "Watershed restoration, water budgeting and climate-resilient agriculture.",
+   "sdg": 6,
+   "L": [
+    [
+     "https://wotr.org",
+     "Website"
+    ],
+    [
+     "https://give.do/discover/A0H/watershed-organisation-trust-wotr/",
+     "Give profile"
+    ]
+   ]
+  },
+  {
+   "n": "Gram Vikas",
+   "th": "Water & sanitation",
+   "exp": 29.77,
+   "r": 89.2,
+   "y": "Give, 2023",
+   "c": "Bronze",
+   "h": "Village water supply and sanitation in Odisha and Jharkhand; 82,000 households in its water-security programme (2022-23).",
+   "sdg": 6,
+   "L": [
+    [
+     "https://www.gramvikas.org",
+     "Website"
+    ],
+    [
+     "https://gramvikas.org/wp-content/uploads/2024/09/Audit-Report-2023-24.pdf",
+     "Audit report 2023-24"
+    ],
+    [
+     "https://www.gramvikas.org/wp-content/uploads/2026/07/Audited-FC-Financial-Statements-2024-2025.pdf",
+     "FC audited 2024-25"
+    ],
+    [
+     "https://give.do/discover/18PH/gram-vikas/",
+     "Give profile"
+    ]
+   ]
+  },
+  {
+   "n": "SankalpTaru Foundation",
+   "th": "Environment & climate",
+   "exp": 32.46,
+   "r": 88.6,
+   "y": "Give, 2023",
+   "c": "Gold",
+   "h": "Tech-enabled tree planting with farmer livelihood models.",
+   "sdg": 15,
+   "L": [
+    [
+     "https://sankalptaru.org",
+     "Website"
+    ],
+    [
+     "https://give.do/discover/T0Y/sankalptaru-foundation/",
+     "Give profile"
+    ]
+   ]
+  },
+  {
+   "n": "Give Me Trees Trust",
+   "th": "Environment & climate",
+   "exp": 4.52,
+   "r": 84.5,
+   "y": "Give, FY 2022-23",
+   "c": "Gold",
+   "h": "Urban and rural tree planting with school programmes.",
+   "sdg": 15,
+   "L": [
+    [
+     "https://www.givemetrees.org",
+     "Website"
+    ],
+    [
+     "https://give.do/discover/LD4/give-me-trees-trust/",
+     "Give profile"
+    ]
+   ]
+  },
+  {
+   "n": "Samarthanam Trust for the Disabled",
+   "th": "Disability inclusion",
+   "exp": 79.99,
+   "r": 90.5,
+   "y": "Give, 2023",
+   "c": "Gold",
+   "h": "Education, hostels, livelihoods and sport for persons with disabilities.",
+   "sdg": 10,
+   "L": [
+    [
+     "https://www.samarthanam.org",
+     "Website"
+    ],
+    [
+     "https://discover.give.do/IWX/samarthanam-trust-for-the-disabled/",
+     "Give profile"
+    ],
+    [
+     "https://www.helpyourngo.com/ngo/612/disability/samarthanam-trust-for-the-disabled",
+     "HelpYourNGO"
+    ]
+   ]
+  },
+  {
+   "n": "Amar Seva Sangam",
+   "th": "Disability inclusion",
+   "exp": 16.18,
+   "r": 86.3,
+   "y": "Give, 2024",
+   "c": "Gold",
+   "h": "Rehabilitation and tech-enabled early intervention for children with disabilities in rural Tamil Nadu.",
+   "sdg": 10,
+   "L": [
+    [
+     "https://www.amarseva.org",
+     "Website"
+    ],
+    [
+     "https://give.do/discover/6YE/amar-seva-sangam/",
+     "Give profile"
+    ],
+    [
+     "https://www.helpyourngo.com/ngo/56/disability/amar-seva-sangam",
+     "HelpYourNGO"
+    ]
+   ]
+  },
+  {
+   "n": "Enable India",
+   "th": "Disability inclusion",
+   "exp": 8.98,
+   "r": 96.4,
+   "y": "Give, 2021 (₹23.9 cr in 2024)",
+   "c": "Bronze",
+   "h": "Employability and workplace inclusion for persons with disabilities.",
+   "sdg": 10,
+   "L": [
+    [
+     "https://www.enableindia.org",
+     "Website"
+    ],
+    [
+     "https://discover.give.do/185V/enable-india/",
+     "Give profile"
+    ]
+   ]
+  }
+ ]
+}

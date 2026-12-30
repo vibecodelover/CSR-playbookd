@@ -27,7 +27,7 @@
    "man": "Voluntary",
    "d": "National Guidelines on Responsible Business Conduct — successor to the 2011 NVGs and the backbone of BRSR.",
    "status": "Reference framework.",
-   "url": "https://www.mca.gov.in"
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1568750"
   },
   {
    "n": "Section 135 CSR",
@@ -72,7 +72,7 @@
    "man": "Mandatory",
    "d": "SEBI regulates ESG rating providers (e.g. CRISIL ESG, ICRA ESG) operating in Indian markets.",
    "status": "In force.",
-   "url": "https://www.sebi.gov.in"
+   "url": "https://www.sebi.gov.in/legal/circulars/apr-2025/clarificatory-and-procedural-changes-to-aid-and-strengthen-esg-rating-providers-erps-_93704.html"
   },
   {
    "n": "ICAI SSAE 3000 / 3410",
@@ -108,7 +108,7 @@
    "man": "Voluntary",
    "d": "77 industry-specific metric sets, now maintained by the ISSB and used with IFRS S1.",
    "status": "Maintained by IFRS Foundation.",
-   "url": "https://www.ifrs.org"
+   "url": "https://sasb.ifrs.org/standards/"
   },
   {
    "n": "Integrated Reporting Framework",
@@ -117,7 +117,7 @@
    "man": "Voluntary",
    "d": "Value-creation reporting across six capitals; IFRS Foundation guidance links it with IFRS S1/S2.",
    "status": "Maintained by IFRS Foundation.",
-   "url": "https://www.ifrs.org"
+   "url": "https://integratedreporting.ifrs.org/resource/international-ir-framework/"
   },
   {
    "n": "TCFD",
@@ -126,7 +126,7 @@
    "man": "Voluntary",
    "d": "Climate disclosure recommendations (governance, strategy, risk, metrics) — fully built into IFRS S2.",
    "status": "Task force disbanded 2023; monitoring passed to ISSB.",
-   "url": "https://www.ifrs.org"
+   "url": "https://www.ifrs.org/sustainability/tcfd/"
   },
   {
    "n": "TNFD",
@@ -144,7 +144,7 @@
    "man": "Voluntary",
    "d": "Investor and customer questionnaire on climate, water and forests; feeds supplier and investor scores.",
    "status": "Annual disclosure cycle.",
-   "url": "https://www.cdp.net"
+   "url": "https://www.cdp.net/en/disclose/how-to-disclose"
   },
   {
    "n": "GHG Protocol",
@@ -171,7 +171,7 @@
    "man": "Voluntary",
    "d": "Ten principles on human rights, labour, environment and anti-corruption; annual Communication on Progress.",
    "status": "Active; India network hosts summits.",
-   "url": "https://unglobalcompact.org"
+   "url": "https://unglobalcompact.org/what-is-gc/mission/principles"
   },
   {
    "n": "UN SDGs",
@@ -189,7 +189,7 @@
    "man": "Voluntary",
    "d": "Protect, respect, remedy — the basis for human-rights due diligence laws.",
    "status": "Endorsed 2011.",
-   "url": "https://www.ohchr.org"
+   "url": "https://unglobalcompact.org/library/2"
   },
   {
    "n": "OECD Guidelines for MNEs",
@@ -198,7 +198,7 @@
    "man": "Voluntary",
    "d": "Responsible business conduct expectations, updated in 2023 (climate, tech, value chains).",
    "status": "Updated 2023.",
-   "url": "https://mneguidelines.oecd.org"
+   "url": "https://mneguidelines.oecd.org/mneguidelines/"
   },
   {
    "n": "UN PRI",
@@ -207,7 +207,7 @@
    "man": "Voluntary",
    "d": "Six principles for responsible investment signed by asset owners and managers.",
    "status": "Active.",
-   "url": "https://www.unpri.org"
+   "url": "https://www.unpri.org/about-us/what-are-the-principles-for-responsible-investment"
   },
   {
    "n": "Equator Principles & IFC Performance Standards",
@@ -216,7 +216,7 @@
    "man": "Voluntary",
    "d": "Environmental and social risk standards for project finance.",
    "status": "Widely used by lenders.",
-   "url": "https://equator-principles.com"
+   "url": "https://equator-principles.com/about/"
   },
   {
    "n": "ISO 26000",
@@ -225,7 +225,7 @@
    "man": "Voluntary",
    "d": "Guidance (not certifiable) on social responsibility.",
    "status": "Reference standard.",
-   "url": "https://www.iso.org"
+   "url": "https://www.iso.org/iso-26000-social-responsibility.html"
   },
   {
    "n": "ISO 14001 / 45001 / 50001 / 14064",
@@ -234,7 +234,7 @@
    "man": "Voluntary",
    "d": "Certifiable systems for environment, health & safety, energy, and GHG quantification.",
    "status": "Widely certified.",
-   "url": "https://www.iso.org"
+   "url": "https://www.iso.org/iso-14001-environmental-management.html"
   },
   {
    "n": "SA8000 & B Corp",
@@ -243,7 +243,7 @@
    "man": "Voluntary",
    "d": "Social accountability (labour) certification; B Corp whole-company impact certification.",
    "status": "Active.",
-   "url": "https://sa-intl.org"
+   "url": "https://sa-intl.org/programs/sa8000/"
   },
   {
    "n": "ISSA 5000 / ISAE 3000 / AA1000AS",
@@ -252,7 +252,7 @@
    "man": "Voluntary",
    "d": "International sustainability assurance standards.",
    "status": "ISSA 5000 issued by IAASB.",
-   "url": "https://www.iaasb.org"
+   "url": "https://www.iaasb.org/ISSA5000"
   },
   {
    "n": "MSCI, Sustainalytics, S&P CSA (DJSI), FTSE4Good, ISS ESG",
@@ -288,7 +288,7 @@
    "man": "Mandatory",
    "d": "Classification of environmentally sustainable activities; KPI disclosure for in-scope firms.",
    "status": "Simplified under Omnibus.",
-   "url": "https://finance.ec.europa.eu"
+   "url": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/eu-taxonomy-sustainable-activities_en"
   },
   {
    "n": "EU SFDR",

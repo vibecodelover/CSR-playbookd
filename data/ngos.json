@@ -13,8 +13,12 @@
    "sdg": 4,
    "L": [
     [
-     "https://pratham.org",
-     "Website"
+     "https://pratham.org/about/financials/",
+     "Financials"
+    ],
+    [
+     "https://pratham.org/resources/publications/",
+     "Publications & reports"
     ],
     [
      "https://www.pratham.org/wp-content/uploads/2026/01/AR-NEW_2JAN.pdf",
@@ -41,8 +45,12 @@
    "sdg": 4,
    "L": [
     [
-     "https://www.smilefoundationindia.org",
-     "Website"
+     "https://www.smilefoundationindia.org/annual-report/",
+     "Annual reports"
+    ],
+    [
+     "https://www.smilefoundationindia.org/corporate-partnership/",
+     "Corporate partnerships"
     ],
     [
      "https://smilefoundationindia.org/annual-report/",
@@ -69,8 +77,8 @@
    "sdg": 5,
    "L": [
     [
-     "https://www.educategirls.ngo",
-     "Website"
+     "https://www.educategirls.ngo/wp-content/uploads/2026/02/Annual-Report-2024%E2%80%932025.pdf",
+     "Annual report 2024-25"
     ],
     [
      "https://www.educategirls.ngo/wp-content/uploads/2026/02/Annual-Report-2024–2025.pdf",
@@ -93,8 +101,12 @@
    "sdg": 16,
    "L": [
     [
-     "https://www.cry.org",
-     "Website"
+     "https://www.cry.org/financials/",
+     "Financials"
+    ],
+    [
+     "https://www.cry.org/corporate-partnerships/",
+     "Corporate partnerships"
     ],
     [
      "https://discover.give.do/KMR/child-rights-and-you/",
@@ -117,8 +129,12 @@
    "sdg": 2,
    "L": [
     [
-     "https://www.akshayapatra.org",
-     "Website"
+     "https://www.akshayapatra.org/financial-reports",
+     "Financial reports"
+    ],
+    [
+     "https://www.akshayapatra.org/csr-opportunities",
+     "CSR opportunities"
     ],
     [
      "https://akshayapatra.org/includefiles/financialreports/Annual-Report-2023-24_pdf.pdf",
@@ -145,8 +161,12 @@
    "sdg": 1,
    "L": [
     [
-     "https://goonj.org",
-     "Website"
+     "https://goonj.org/annual-reports/",
+     "Annual reports"
+    ],
+    [
+     "https://goonj.org/financial/",
+     "Financials"
     ],
     [
      "https://give.do/discover/LDS/goonj/",
@@ -169,8 +189,8 @@
    "sdg": 3,
    "L": [
     [
-     "https://sankaraeye.com",
-     "Website"
+     "https://sankaraeye.com/annual-reports/",
+     "Annual reports"
     ],
     [
      "https://discover.give.do/19A2/sankara-eye-foundation-india-a-unit-of-sri-kanchi-kamakoti-medical-trust/",
@@ -189,8 +209,8 @@
    "sdg": 3,
    "L": [
     [
-     "https://www.helpageindia.org",
-     "Website"
+     "https://www.helpageindia.org/documents/financials",
+     "Financials"
     ],
     [
      "https://discover.give.do/3RJ/helpage-india/",
@@ -209,8 +229,8 @@
    "sdg": 8,
    "L": [
     [
-     "https://www.pradan.net",
-     "Website"
+     "https://pradan.net/news-publications/statutory-reports/annual-reports-financial-reports/",
+     "Annual & financial reports"
     ],
     [
      "https://discover.give.do/LY3/pradan-professional-assistance-for-development-action/",
@@ -233,10 +253,6 @@
    "sdg": 8,
    "L": [
     [
-     "https://www.akrspi.org",
-     "Website"
-    ],
-    [
      "https://discover.give.do/VXX/aga-khan-rural-support-programme-india/",
      "Give profile"
     ]
@@ -253,8 +269,8 @@
    "sdg": 8,
    "L": [
     [
-     "https://www.magicbus.org",
-     "Website"
+     "https://www.magicbus.org/report.php",
+     "Reports"
     ],
     [
      "https://www.magicbus.org/assets/images/uploads/fcra-audited/FY-2022-23.pdf",
@@ -281,8 +297,8 @@
    "sdg": 6,
    "L": [
     [
-     "https://wotr.org",
-     "Website"
+     "https://wotr.org/annual-reports-and-fcra/",
+     "Annual reports & FCRA"
     ],
     [
      "https://give.do/discover/A0H/watershed-organisation-trust-wotr/",
@@ -301,8 +317,8 @@
    "sdg": 6,
    "L": [
     [
-     "https://www.gramvikas.org",
-     "Website"
+     "https://www.gramvikas.org/mandatory-disclosure/",
+     "Audited financials & reports"
     ],
     [
      "https://gramvikas.org/wp-content/uploads/2024/09/Audit-Report-2023-24.pdf",
@@ -329,8 +345,8 @@
    "sdg": 15,
    "L": [
     [
-     "https://sankalptaru.org",
-     "Website"
+     "https://sankalptaru.org/corporate-partnership-program/",
+     "Corporate partnerships"
     ],
     [
      "https://give.do/discover/T0Y/sankalptaru-foundation/",
@@ -349,8 +365,8 @@
    "sdg": 15,
    "L": [
     [
-     "https://www.givemetrees.org",
-     "Website"
+     "https://www.givemetrees.org/get-involved",
+     "Get involved"
     ],
     [
      "https://give.do/discover/LD4/give-me-trees-trust/",
@@ -369,8 +385,12 @@
    "sdg": 10,
    "L": [
     [
-     "https://www.samarthanam.org",
-     "Website"
+     "https://samarthanam.org/annual-reports",
+     "Annual reports"
+    ],
+    [
+     "https://samarthanam.org/csr",
+     "CSR partnership"
     ],
     [
      "https://discover.give.do/IWX/samarthanam-trust-for-the-disabled/",
@@ -393,8 +413,12 @@
    "sdg": 10,
    "L": [
     [
-     "https://www.amarseva.org",
-     "Website"
+     "https://www.amarseva.org/audit-reports/",
+     "Audit reports & accounts"
+    ],
+    [
+     "https://www.amarseva.org/csr-cell/",
+     "CSR cell"
     ],
     [
      "https://give.do/discover/6YE/amar-seva-sangam/",
@@ -417,14 +441,177 @@
    "sdg": 10,
    "L": [
     [
-     "https://www.enableindia.org",
-     "Website"
+     "https://www.enableindia.org/reports/",
+     "Reports"
     ],
     [
      "https://discover.give.do/185V/enable-india/",
      "Give profile"
     ]
    ]
+  },
+  {
+   "n": "The Akanksha Foundation",
+   "th": "Education",
+   "exp": 74.03,
+   "r": 95.4,
+   "y": "Give, 2024",
+   "c": "",
+   "h": "Runs a network of schools in Mumbai, Pune and Nagpur for children from low-income communities.",
+   "sdg": 4,
+   "L": [
+    [
+     "https://akanksha.org/resources/annual-reports",
+     "Annual reports"
+    ],
+    [
+     "https://akanksha.org/resources/financials",
+     "Financials"
+    ],
+    [
+     "https://discover.give.do/KPV/the-akanksha-foundation/",
+     "Give profile"
+    ]
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Agastya International Foundation",
+   "th": "Education",
+   "exp": 25.32,
+   "r": 75.2,
+   "y": "Give, 2024",
+   "c": "Silver",
+   "h": "Hands-on science learning for government-school children and teachers, via mobile labs and a Kuppam campus.",
+   "sdg": 4,
+   "L": [
+    [
+     "https://www.agastya.org/aboutus",
+     "Annual reports & financials"
+    ],
+    [
+     "https://discover.give.do/I9Y/agastya-international-foundation/",
+     "Give profile"
+    ]
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Swades Foundation",
+   "th": "Livelihoods & rural",
+   "exp": 73.3,
+   "r": 82.0,
+   "y": "Give, 2024",
+   "c": "Gold",
+   "h": "Holistic rural development across 2,700 villages in Raigad and Nashik: water, health, livelihoods, education.",
+   "sdg": 1,
+   "L": [
+    [
+     "https://swadesfoundation.org/videos-media#financials",
+     "Financial reports"
+    ],
+    [
+     "https://swadesfoundation.org/csr",
+     "CSR"
+    ],
+    [
+     "https://discover.give.do/KPO/swades-foundation/",
+     "Give profile"
+    ]
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Udayan Care",
+   "th": "Girls & child rights",
+   "exp": 30.82,
+   "r": 91.0,
+   "y": "Give, 2024",
+   "c": "Gold",
+   "h": "Group homes for children without parental care, aftercare, and the Udayan Shalini Fellowship for girls.",
+   "sdg": 10,
+   "L": [
+    [
+     "https://udayancare.org/resources/",
+     "Financials & resources"
+    ],
+    [
+     "https://discover.give.do/MFN/udayan-care/",
+     "Give profile"
+    ]
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "n": "SOS Children's Villages of India",
+   "th": "Girls & child rights",
+   "exp": 198.34,
+   "r": 79.0,
+   "y": "Give, 2024",
+   "c": "Gold",
+   "h": "Family-like care in 32 children's villages plus family-strengthening programmes; 83,414 lives reached in 2022-23.",
+   "sdg": 1,
+   "L": [
+    [
+     "https://www.soschildrensvillages.in/financial-information-and-transparency",
+     "Financial information"
+    ],
+    [
+     "https://www.soschildrensvillages.in/annual-reports",
+     "Annual reports"
+    ],
+    [
+     "https://discover.give.do/4CY/sos-childrens-villages-of-india/",
+     "Give profile"
+    ]
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "n": "WaterAid India",
+   "th": "Water & sanitation",
+   "exp": 50.22,
+   "r": 76.6,
+   "y": "Give, 2023",
+   "c": "Silver",
+   "h": "Safe water, sanitation and hygiene for marginalised communities; working in India since 1986.",
+   "sdg": 6,
+   "L": [
+    [
+     "https://www.wateraid.org/in/",
+     "Website"
+    ],
+    [
+     "https://give.do/discover/3VG/wateraid-india/",
+     "Give profile"
+    ]
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Wildlife Trust of India",
+   "th": "Environment & climate",
+   "exp": 21.2,
+   "r": 83.5,
+   "y": "Give, 2020",
+   "c": "Bronze",
+   "h": "Wildlife rescue, species recovery, anti-trafficking and forest-guard training across India.",
+   "sdg": 15,
+   "L": [
+    [
+     "https://www.wti.org.in/our-financials/",
+     "Financials"
+    ],
+    [
+     "https://www.wti.org.in/resource-centre/annual-reports/",
+     "Annual reports"
+    ],
+    [
+     "https://give.do/discover/CPH/wildlife-trust-of-india/",
+     "Give profile"
+    ]
+   ],
+   "added": "2026-12-31"
   }
  ]
 }

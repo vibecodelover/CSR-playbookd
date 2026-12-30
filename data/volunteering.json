@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-31",
  "bench": [
   {
    "big": "25%",
@@ -307,7 +307,7 @@
    "type": "Volunteering intermediary",
    "reg": "India",
    "does": "Matches volunteers with NGO needs; runs corporate group, virtual and skill-based volunteering across major metros. Free for NGOs and volunteers.",
-   "u": "https://www.connectfor.org"
+   "u": "https://www.connectfor.org/corporates"
   },
   {
    "n": "United Way Mumbai",
@@ -342,21 +342,21 @@
    "type": "NGO partner",
    "reg": "India",
    "does": "Collection drives and material-for-work relief; a common partner for donation and disaster volunteering.",
-   "u": "https://goonj.org"
+   "u": "https://goonj.org/partner-with-us/"
   },
   {
    "n": "Give",
    "type": "Giving platform",
    "reg": "India",
    "does": "Online giving platform with NGO due-diligence profiles; used for employee giving and matching campaigns.",
-   "u": "https://give.do"
+   "u": "https://givegrants.in"
   },
   {
    "n": "CAF India",
    "type": "Workplace giving & volunteering",
    "reg": "India",
    "does": "Charities Aid Foundation India — payroll giving, CSR advisory and employee engagement.",
-   "u": "https://www.cafindia.org"
+   "u": "https://theonestage.org/partnership.php"
   },
   {
    "n": "Goodera",
@@ -370,7 +370,7 @@
    "type": "Volunteering platform",
    "reg": "Global",
    "does": "Employee giving, matching and volunteering software used by large multinationals; publishes Benevity Impact Labs data.",
-   "u": "https://benevity.com"
+   "u": "https://benevity.com/products/volunteer"
   },
   {
    "n": "MovingWorlds",
@@ -391,14 +391,14 @@
    "type": "Skills-based platform",
    "reg": "Global",
    "does": "Pioneer of pro bono service; publishes pro bono valuation (about $220/hour in 2024).",
-   "u": "https://taprootfoundation.org"
+   "u": "https://taprootfoundation.org/companies"
   },
   {
    "n": "Catchafire",
    "type": "Skills-based platform",
    "reg": "Global",
    "does": "Online matching of professionals to short skills-based projects for non-profits.",
-   "u": "https://www.catchafire.org"
+   "u": "https://www.catchafire.org/employee-volunteering"
   },
   {
    "n": "IAVE — Global Corporate Volunteer Council",
@@ -412,21 +412,21 @@
    "type": "Network & research",
    "reg": "Global",
    "does": "Global volunteering network; Corporate Service Council and The Civic 50 honours; 2.5 million volunteers engaged across 38 countries in 2025.",
-   "u": "https://www.pointsoflight.org"
+   "u": "https://www.pointsoflight.org/corporate-resources/"
   },
   {
    "n": "UN Volunteers (UNV)",
    "type": "Network & research",
    "reg": "Global",
    "does": "UN agency for volunteerism; coordinates the International Volunteer Year 2026 (UNGA resolution 78/127).",
-   "u": "https://www.unv.org"
+   "u": "https://www.unv.org/become-volunteer"
   },
   {
    "n": "CECP",
    "type": "Network & research",
    "reg": "Global",
    "does": "Chief Executives for Corporate Purpose — Giving in Numbers benchmarks on volunteering, matching gifts and community investment.",
-   "u": "https://cecp.co"
+   "u": "https://cecp.org/giving-in-numbers-and-research/"
   },
   {
    "n": "Independent Sector",
@@ -440,7 +440,103 @@
    "type": "Network & research",
    "reg": "Global",
    "does": "Measurement framework (formerly LBG) for valuing corporate community investment, including employee time.",
-   "u": "https://b4si.net"
+   "u": "https://b4si.net/framework/"
+  },
+  {
+   "n": "Toolbox India Foundation",
+   "type": "Skills-based platform",
+   "reg": "India",
+   "does": "Section 8 non-profit that matches skilled corporate volunteers to NGO capacity-building projects, run on its own virtual-volunteering platform with project management support.",
+   "u": "https://tbxi.org/corporate/",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Nasscom Foundation – MyKartavya",
+   "type": "Volunteering platform",
+   "reg": "India",
+   "does": "Employee volunteering programme of the tech industry body; links member-company employees with 500+ partner NGOs, including tech volunteering.",
+   "u": "https://www.nasscomfoundation.org/mykartavya",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Habitat for Humanity India",
+   "type": "NGO partner",
+   "reg": "India",
+   "does": "Corporate volunteer builds for homes, sanitation and schools; employees sign up as company teams or individually.",
+   "u": "https://habitatindia.org/volunteering-program/",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "eVidyaloka",
+   "type": "NGO partner",
+   "reg": "India",
+   "does": "Volunteers teach children in rural and remote villages through digital classrooms; runs an online corporate volunteering programme.",
+   "u": "https://www.evidyaloka.org/partner",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "SVP India (Social Venture Partners)",
+   "type": "Network & research",
+   "reg": "India",
+   "does": "Network of professionals who give money plus time and skills to partner NGOs; suited to senior-leader engagement.",
+   "u": "https://www.svpindia.org/become-a-partner",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "MY Bharat (Govt of India)",
+   "type": "Volunteering platform",
+   "reg": "India",
+   "does": "Ministry of Youth Affairs portal listing volunteering and experiential-learning opportunities; companies and NGOs can post events.",
+   "u": "https://mybharat.gov.in/pages/events",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Make A Difference (MAD)",
+   "type": "Volunteer-led NGO",
+   "reg": "India",
+   "does": "Youth volunteers support children in shelter homes; 21,500+ volunteers mobilised since 2006.",
+   "u": "https://www.makeadiff.in/volunteer",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Robin Hood Army",
+   "type": "Volunteer-led NGO",
+   "reg": "India",
+   "does": "Zero-funds volunteer movement that redistributes surplus food from restaurants and events; open to employee groups in many cities.",
+   "u": "https://robinhoodarmy.com/sites/main/join-us",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Team4Tech",
+   "type": "Skills-based platform",
+   "reg": "Global",
+   "does": "Runs skills-based tech volunteering projects and design-thinking events for companies with NGOs, including Indian partners.",
+   "u": "https://team4tech.org/corporate-social-impact-volunteer-programs/",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Common Impact",
+   "type": "Skills-based platform",
+   "reg": "Global",
+   "does": "US non-profit that designs skills-based volunteer programmes matching corporate teams with nonprofits; runs the Capacity Commons resource hub.",
+   "u": "https://commonimpact.org/companies/services-for-companies/",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "YourCause (Blackbaud)",
+   "type": "Workplace giving & volunteering",
+   "reg": "Global",
+   "does": "CSR platform for employee giving, volunteering, matching, grants and impact reporting, with a large vetted charity database.",
+   "u": "https://www.blackbaud.com/industry-insights/resources/yourcause/yourcause-blackbaud-employee-giving-and-volunteering-made-easy",
+   "added": "2026-12-31"
+  },
+  {
+   "n": "Deed (Bonterra)",
+   "type": "Workplace giving & volunteering",
+   "reg": "Global",
+   "does": "Mobile-first workplace giving and volunteering platform, now combined with Bonterra grantmaking.",
+   "u": "https://www.bonterratech.com/product/deed",
+   "added": "2026-12-31"
   }
  ],
  "cases": [

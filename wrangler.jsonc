@@ -13,5 +13,9 @@
   // D1 database for the visit counter
   "d1_databases": [
     { "binding": "DB", "database_name": "playbook-visits", "database_id": "da9a11e3-984b-42c3-934b-089d1daf8826" }
+  ],
+  // Feedback form emails (Cloudflare Email Routing must be enabled on the domain)
+  "send_email": [
+    { "name": "FEEDBACK_MAIL", "destination_address": "debanjan.sarmah@gmail.com" }
   ]
 }

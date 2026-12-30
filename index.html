@@ -90,6 +90,84 @@ html,body{overflow-x:clip}
 .promo .btn{white-space:nowrap;text-decoration:none}
 @media (max-width:640px){.promo{flex-wrap:wrap}.promo .pm-b{flex-basis:calc(100% - 40px)}.promo .btn{order:3}}
 @media (prefers-reduced-motion: reduce){.wheel{animation:none}}
+/* ===== Welcome + guided tour ===== */
+.tour-again{margin-top:12px;font:inherit;font-size:.85rem;font-weight:600;color:var(--hdr-ink,var(--ink));background:transparent;border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.tour-again:hover{background:var(--surface-2)}
+.tour{position:fixed;inset:0;z-index:1000;display:none;font-family:inherit}
+.tour.open{display:block}
+.tour .t-back{position:absolute;inset:0;background:rgba(10,18,26,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;transition:opacity .45s ease}
+.tour.open .t-back{opacity:1}
+.tour.demo .t-back{background:linear-gradient(to top,rgba(10,18,26,.55) 0%,rgba(10,18,26,.12) 55%,rgba(10,18,26,0) 100%);backdrop-filter:none;-webkit-backdrop-filter:none;pointer-events:none}
+.t-card{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;background:var(--surface);color:var(--ink);border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.35);padding:30px 30px 22px;touch-action:pan-y;overscroll-behavior:contain}
+.tour.demo .t-card{top:auto;bottom:16px;transform:translateX(-50%);width:min(620px,calc(100vw - 24px));padding:22px 24px 18px;max-height:min(62dvh,520px)}
+.t-top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.t-kicker{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.t-skip{margin-left:auto;font:inherit;font-size:.82rem;color:var(--ink-3);background:none;border:0;cursor:pointer;padding:6px 4px;text-decoration:underline;text-underline-offset:3px}
+.t-skip:hover{color:var(--ink)}
+.t-prog{height:4px;border-radius:99px;background:var(--surface-2);overflow:hidden;margin:4px 0 16px}
+.t-prog i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .45s ease}
+.t-stage{position:relative;overflow:hidden}
+.t-slide{will-change:transform,opacity}
+.t-slide.in-r{animation:tInR .42s cubic-bezier(.2,.8,.2,1) both}
+.t-slide.in-l{animation:tInL .42s cubic-bezier(.2,.8,.2,1) both}
+@keyframes tInR{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
+@keyframes tInL{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:none}}
+.t-slide .st{opacity:0;animation:tUp .5s ease both}
+@keyframes tUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.t-slide h2{font-family:Fraunces,serif;font-size:clamp(1.5rem,4.6vw,2rem);line-height:1.15;margin:0 0 8px;color:var(--ink)}
+.t-slide p{color:var(--ink-2);margin:0 0 10px;line-height:1.5}
+.t-ring{display:block;width:120px;height:120px;margin:4px auto 14px}
+.t-ring circle{fill:none;stroke-width:12;stroke-linecap:butt;stroke-dasharray:0 999;animation:tArc .5s ease forwards}
+@keyframes tArc{to{stroke-dasharray:var(--len) 999}}
+.t-ring text{font-family:Fraunces,serif;font-weight:700;font-size:20px;fill:var(--ink)}
+.t-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 6px}
+.t-tile{background:var(--surface-2);border-radius:14px;padding:12px 14px;border-left:4px solid var(--c,var(--accent))}
+.t-tile b{display:block;font-size:.95rem;color:var(--ink)}
+.t-tile span{font-size:.82rem;color:var(--ink-2);line-height:1.4}
+.t-who{display:flex;flex-direction:column;gap:8px;margin:12px 0 6px;padding:0;list-style:none}
+.t-who li{display:flex;gap:12px;align-items:flex-start;background:var(--surface-2);border-radius:14px;padding:10px 14px}
+.t-who .ic{flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:1.05rem;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
+.t-who b{display:block;font-size:.93rem;color:var(--ink)}
+.t-who span{font-size:.82rem;color:var(--ink-2)}
+.t-steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 6px;display:flex;flex-direction:column;gap:10px}
+.t-steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start}
+.t-steps li::before{content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink,#fff);display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.t-steps b{display:block;color:var(--ink)}
+.t-steps span{font-size:.86rem;color:var(--ink-2)}
+.t-cad{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.t-cad span{font-size:.75rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--surface-2);color:var(--ink-2)}
+.t-tab{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+.t-tab .dot{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.t-tab .n{font-size:.75rem;font-weight:700;color:var(--ink-3);margin-left:auto}
+.t-find{list-style:none;padding:0;margin:8px 0 4px;display:flex;flex-direction:column;gap:8px}
+.t-find li{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;color:var(--ink-2);line-height:1.45}
+.t-find li::before{content:"";flex:0 0 8px;height:8px;margin-top:7px;border-radius:50%;background:var(--c)}
+.t-find b{color:var(--ink)}
+.t-nav{display:flex;align-items:center;gap:10px;margin-top:16px}
+.t-dots{display:flex;gap:5px;flex-wrap:wrap}
+.t-dots i{width:7px;height:7px;border-radius:99px;background:var(--line);transition:all .25s}
+.t-dots i.on{width:20px;background:var(--accent)}
+.t-nav .sp{flex:1}
+.t-btn{white-space:nowrap;font:inherit;font-weight:600;font-size:.92rem;border-radius:999px;padding:10px 18px;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.t-btn:disabled{opacity:.35;cursor:default}
+.t-btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink,#fff)}
+.t-btn:focus-visible,.t-skip:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 45%,transparent);outline-offset:2px}
+.t-hint{font-size:.75rem;color:var(--ink-3);text-align:center;margin-top:10px}
+body.tour-demo nav.tabs{z-index:1001}
+nav.tabs a.tour-hi{position:relative;color:var(--ink);background:color-mix(in srgb,var(--c) 16%,transparent);border-radius:10px;box-shadow:0 0 0 2px var(--c);animation:tPulse 1.6s ease-in-out infinite}
+@keyframes tPulse{0%,100%{box-shadow:0 0 0 2px var(--c)}50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 35%,transparent)}}
+@media (max-width:640px){
+ .t-card{padding:24px 20px 18px;border-radius:20px}
+ .tour.welcome .t-card{top:auto;bottom:0;transform:translateX(-50%);width:100vw;max-height:92dvh;border-radius:22px 22px 0 0;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+ .tour.demo .t-card{bottom:10px;padding:18px 18px 14px}
+ .t-grid{grid-template-columns:1fr}
+ .t-ring{width:96px;height:96px}
+ .t-btn{padding:10px 14px}
+ .t-dots{display:none}
+ .t-hint{margin-top:8px}
+}
+@media (prefers-reduced-motion:reduce){.t-slide.in-r,.t-slide.in-l,.t-slide .st,.t-ring circle{animation:none;opacity:1}.t-ring circle{stroke-dasharray:var(--len) 999}nav.tabs a.tour-hi{animation:none}}
+body.touring .theme-fab{display:none}
 /* main tabs */
 nav.tabs{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav.tabs .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}
@@ -1532,7 +1610,7 @@ $$('.sec-h h3').forEach((h,i)=>h.style.setProperty('--u',`var(--sdg${UC[i%17]})`
 
 /* ===== NGO disclaimer dialog ===== */
 let ngoAck=false;try{ngoAck=sessionStorage.getItem('ngo-ack')==='1'||localStorage.getItem('ngo-ack')==='1';}catch(e){}
-function ngoDialog(force){const d=$('#ngo-dlg');if(!d||(!force&&ngoAck)||d.open)return;if(d.showModal)d.showModal();}
+function ngoDialog(force){const d=$('#ngo-dlg');if(!d||(!force&&ngoAck)||d.open||document.body.classList.contains('touring'))return;if(d.showModal)d.showModal();}
 $('#ngo-dlg').addEventListener('close',()=>{const d=$('#ngo-dlg');if(d.returnValue==='back'){go(window._lastView||'whats-new');return;}ngoAck=true;try{sessionStorage.setItem('ngo-ack','1');if($('#ngo-dlg-skip').checked)localStorage.setItem('ngo-ack','1');}catch(e){}});
 $('#ngo-dlg').addEventListener('cancel',()=>{ngoAck=true;try{sessionStorage.setItem('ngo-ack','1');}catch(e){}});
 $('#ngo-disc-open').onclick=()=>ngoDialog(true);
@@ -1584,6 +1662,93 @@ route();
       lede.after(a);
     });
   }).catch(()=>{});
+})();
+</script>
+<script>
+/* ===== Welcome + guided tour (first visit; replay with "Take the tour") ===== */
+(()=>{
+  const SDG=['#E5243B','#DDA63A','#4C9F38','#C5192D','#FF3A21','#26BDE2','#FCC30B','#A21942','#FD6925','#DD1367','#FD9D24','#BF8B2E','#3F7E44','#0A97D9','#56C02B','#00689D','#19486A'];
+  const ring=()=>{const r=48,C=2*Math.PI*r,seg=C/17;let s='';SDG.forEach((c,i)=>{s+=`<circle r="${r}" cx="60" cy="60" stroke="${c}" style="--len:${(seg-1.6).toFixed(2)};animation-delay:${(.15+i*.05).toFixed(2)}s" transform="rotate(${-90+i*360/17} 60 60)"/>`});
+    return `<svg class="t-ring st" viewBox="0 0 120 120" aria-hidden="true">${s}<text x="60" y="67" text-anchor="middle">CSR</text></svg>`;};
+  const W=[
+    {k:'Welcome · 1 of 3',h:'Welcome to CSR Playbook India',html:()=>ring()+`<p class="st">One free place to follow CSR and ESG in India, with every figure linked to its source.</p>
+      <div class="t-grid">
+       <div class="t-tile st" style="--c:var(--sdg4)"><b>The law</b><span>Section 135, the CSR Rules, Schedule VII and every change, tracked daily</span></div>
+       <div class="t-tile st" style="--c:var(--sdg16)"><b>The money</b><span>Ten years of official CSR spend: who gives, where and on what</span></div>
+       <div class="t-tile st" style="--c:var(--sdg9)"><b>The evidence</b><span>Reports, case studies and what actually works</span></div>
+       <div class="t-tile st" style="--c:var(--sdg3)"><b>The partners</b><span>Awards, NGOs, volunteering help and ESG frameworks</span></div>
+      </div>`},
+    {k:'Welcome · 2 of 3',h:'Who it is for',html:()=>`<p class="st">Built for everyone who plans, funds, delivers or reports on social impact.</p><ul class="t-who">
+       <li class="st" style="--c:var(--sdg9)"><span class="ic">🏢</span><div><b>CSR leaders and teams</b><span>Stay compliant, plan spend and report to the Board</span></div></li>
+       <li class="st" style="--c:var(--sdg16)"><span class="ic">🧭</span><div><b>Consultants and advisers</b><span>Benchmarks, evidence and the latest rules for clients</span></div></li>
+       <li class="st" style="--c:var(--sdg13)"><span class="ic">🌱</span><div><b>ESG and sustainability teams</b><span>BRSR Core, frameworks and assurance in one view</span></div></li>
+       <li class="st" style="--c:var(--sdg3)"><span class="ic">🤝</span><div><b>NGOs and implementing partners</b><span>What companies fund, and how they choose partners</span></div></li>
+       <li class="st" style="--c:var(--sdg4)"><span class="ic">🎓</span><div><b>People new to the sector</b><span>Plain-English explainers, a glossary and quick quizzes</span></div></li></ul>`},
+    {k:'Welcome · 3 of 3',h:'How to use it',html:()=>`<ol class="t-steps">
+       <li class="st"><div><b>Pick a tab</b><span>Seven sections across the top, from today's news to ESG frameworks</span></div></li>
+       <li class="st"><div><b>Search anything</b><span>The search bar finds laws, awards, NGOs, frameworks and stories</span></div></li>
+       <li class="st"><div><b>Open the source</b><span>Tap a figure or a story to see exactly where it comes from</span></div></li></ol>
+       <div class="t-cad st"><span>What's New · daily</span><span>Compliance · daily</span><span>Insights · weekly</span><span>Volunteering &amp; ESG · monthly</span></div>`,next:'Show me around',alt:'Skip, I\'ll explore'}
+  ];
+  const D=[
+    {tab:'whats-new',c:'var(--sdg9)',h:"What's New",f:['<b>Featured stories</b> in a swipeable strip, refreshed by 6am every day','<b>All stories</b>, filtered by CSR, ESG and events, India or global','The <b>latest compliance changes</b> and <b>penalty cases</b> at a glance']},
+    {tab:'statistics',c:'var(--sdg16)',h:'CSR Insights',f:['<b>Ten years of CSR spend</b> from official MCA data','<b>Where the money goes</b>: sectors, top states and a sector explorer','<b>What the big reports say</b>, with a link to each report, and the top spenders']},
+    {tab:'compliance',c:'var(--sdg4)',h:'Compliance Corner',f:['The <b>CSR law journey</b>: tap a bubble to see what changed and when','<b>How to be compliant</b> and an <b>audit-ready checklist</b>','A <b>compliance simulator</b>, real penalty cases and a tracker updated daily']},
+    {tab:'awards',c:'#b07d12',h:'Awards',f:['<b>CSR and sustainability awards</b> with organiser, eligibility, categories and fees','A <b>month strip</b> of usual deadlines, so you can plan entries early','Links to each award\'s <b>official page</b>']},
+    {tab:'ngos',c:'var(--sdg3)',h:'NGO Directory',f:['<b>Established NGOs</b> with websites, annual reports and audited financials','A <b>0–100 score</b> built from public data, and how it is worked out','<b>Sort and compare</b> partners before you shortlist']},
+    {tab:'volunteering',c:'var(--sdg10)',h:'Volunteering',f:['<b>Find the right format</b> for your people, time and skills','An <b>impact calculator</b>, a <b>myth or fact</b> quiz and programmes that work','<b>Who can help</b>, what the CSR law says, and an 8-step plan']},
+    {tab:'esg',c:'var(--sdg13)',h:'ESG Frameworks',f:['<b>Every major framework</b> in one explorer, with a map and side-by-side compare','A <b>quick check</b> of what applies to you, and a <b>BRSR Core readiness</b> check','<b>Assurance</b>, an 8-step tracking guide, a scope sorter and a <b>jargon glossary</b>']}
+  ];
+  const END={k:'All set',h:"You're all set",html:()=>ring()+`<p class="st">Explore at your own pace. Every tab updates on its own, so check back often.</p><p class="st">You can replay this tour any time with <b>▶ Take the tour</b> at the top of the page.</p>`,next:'Start exploring'};
+  const STEPS=[...W.map(s=>({...s,kind:'w'})),...D.map((s,i)=>({...s,kind:'d',n:i})),{...END,kind:'e'}];
+  let i=0,startHash='',el,stage,prog,dots,bPrev,bNext,bSkip,kick,touchX=null,touchY=null;
+  const root=document.createElement('div');root.className='tour';root.setAttribute('role','dialog');root.setAttribute('aria-modal','true');root.setAttribute('aria-labelledby','t-h');
+  root.innerHTML=`<div class="t-back"></div><div class="t-card" tabindex="-1"><div class="t-top"><span class="t-kicker"></span><button class="t-skip" type="button">Skip tour</button></div><div class="t-prog"><i></i></div><div class="t-stage" aria-live="polite"></div><div class="t-nav"><button class="t-btn t-prev" type="button">‹ Previous</button><div class="t-dots" aria-hidden="true"></div><span class="sp"></span><button class="t-btn pri t-next" type="button">Next ›</button></div><p class="t-hint">Swipe or use the arrow keys</p></div>`;
+  document.body.appendChild(root);
+  el=root.querySelector('.t-card');stage=root.querySelector('.t-stage');prog=root.querySelector('.t-prog i');dots=root.querySelector('.t-dots');bPrev=root.querySelector('.t-prev');bNext=root.querySelector('.t-next');bSkip=root.querySelector('.t-skip');kick=root.querySelector('.t-kicker');
+  dots.innerHTML=STEPS.map(()=>'<i></i>').join('');
+  const navLink=t=>document.querySelector(`nav.tabs a[data-v="${t}"]`);
+  const toTab=t=>{const go2=window.go||(h=>{location.hash=h});go2(t);
+    setTimeout(()=>{const sec=document.getElementById('v-'+t),nav=document.querySelector('nav.tabs');if(sec){const y=sec.getBoundingClientRect().top+scrollY-(nav?nav.offsetHeight:0)-8;scrollTo({top:Math.max(0,y),behavior:'smooth'});}
+      document.querySelectorAll('nav.tabs a.tour-hi').forEach(a=>a.classList.remove('tour-hi'));const a=navLink(t);if(a){a.classList.add('tour-hi');a.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});}},60);};
+  function render(dir){
+    const s=STEPS[i],demo=s.kind==='d';
+    root.classList.toggle('demo',demo);root.classList.toggle('welcome',!demo);document.body.classList.toggle('tour-demo',demo);
+    document.documentElement.style.overflow=demo?'':'hidden';
+    if(!demo)document.querySelectorAll('nav.tabs a.tour-hi').forEach(a=>a.classList.remove('tour-hi'));
+    kick.textContent=demo?`Tour · ${s.n+1} of ${D.length}`:s.k;
+    const body=demo?`<div class="t-tab st" style="--c:${s.c}"><span class="dot"></span><h2 id="t-h" style="margin:0">${s.h}</h2><span class="n">Tab ${s.n+1} of ${D.length}</span></div><p class="st">What you will find here:</p><ul class="t-find" style="--c:${s.c}">${s.f.map(x=>`<li class="st"><span>${x}</span></li>`).join('')}</ul>`
+                    :`<h2 id="t-h" class="st">${s.h}</h2>${s.html()}`;
+    stage.innerHTML=`<div class="t-slide in-${dir}">${body}</div>`;
+    stage.querySelectorAll('.st').forEach((n,k)=>{if(!n.style.animationDelay)n.style.animationDelay=(.08+k*.07).toFixed(2)+'s';});
+    prog.style.width=((i+1)/STEPS.length*100)+'%';
+    [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));
+    bPrev.disabled=i===0;bPrev.style.visibility=s.kind==='e'?'hidden':'';
+    bNext.textContent=s.next||(demo&&s.n===D.length-1?'Finish ›':'Next ›');
+    root.querySelector('.t-hint').textContent=s.kind==='e'?'':(matchMedia('(pointer:coarse)').matches?'Swipe left or right':'Swipe or use the arrow keys');bSkip.textContent=s.alt||'Skip tour';bSkip.style.visibility=s.kind==='e'?'hidden':'';
+    if(demo)toTab(s.tab);
+    el.scrollTop=0;bNext.focus({preventScroll:true});
+  }
+  function move(d){const j=i+d;if(j<0)return;if(j>=STEPS.length){close(true);return;}i=j;render(d>0?'r':'l');}
+  function open(){startHash=location.hash.slice(1);i=0;root.classList.add('open');document.body.classList.add('touring');render('r');}
+  function close(done){
+    root.classList.remove('open','demo','welcome');document.body.classList.remove('touring','tour-demo');document.documentElement.style.overflow='';
+    document.querySelectorAll('nav.tabs a.tour-hi').forEach(a=>a.classList.remove('tour-hi'));
+    try{localStorage.setItem('cpi-tour','done');}catch(e){}
+    const back=done?'whats-new':(startHash||'whats-new');(window.go||(h=>{location.hash=h}))(back);setTimeout(()=>scrollTo({top:0,behavior:'smooth'}),80);
+    const again=document.querySelector('.tour-again');if(again)again.focus({preventScroll:true});
+  }
+  bNext.onclick=()=>move(1);bPrev.onclick=()=>move(-1);bSkip.onclick=()=>close(false);
+  root.querySelector('.t-back').onclick=()=>{if(!root.classList.contains('demo'))close(false);};
+  document.addEventListener('keydown',e=>{if(!root.classList.contains('open'))return;if(e.key==='ArrowRight'){e.preventDefault();move(1);}else if(e.key==='ArrowLeft'){e.preventDefault();move(-1);}else if(e.key==='Escape'){close(false);}
+    else if(e.key==='Tab'){const f=[...el.querySelectorAll('button:not([disabled])')].filter(b=>b.style.visibility!=='hidden');if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}}});
+  el.addEventListener('touchstart',e=>{const t=e.touches[0];touchX=t.clientX;touchY=t.clientY;},{passive:true});
+  el.addEventListener('touchend',e=>{if(touchX===null)return;const t=e.changedTouches[0],dx=t.clientX-touchX,dy=t.clientY-touchY;touchX=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3)move(dx<0?1:-1);},{passive:true});
+  // "Take the tour" button in the header
+  const hm=document.querySelector('.hdr-main');if(hm){const b=document.createElement('button');b.type='button';b.className='tour-again';b.innerHTML='<span aria-hidden="true">▶</span> Take the tour';b.onclick=open;hm.appendChild(b);}
+  window.cpiTour=open;
+  const q=location.search;let seen=false;try{seen=localStorage.getItem('cpi-tour')==='done';}catch(e){}
+  if(/[?&]tour\b/.test(q)||(!seen&&!/[?&](notour|promo)\b/.test(q)))setTimeout(open,700);
 })();
 </script>
 </body>

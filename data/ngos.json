@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "note": "NGO directory. Fields: n name, th theme, exp annual expenses in ₹ crore, r programme-spend ratio % (null if not published), y source and year of the financial data, c Give accreditation (Gold|Silver|Bronze or empty), h one-line highlight, sdg 1-17, L [[url,label]] links, added.",
+ "note": "NGO directory. Fields: n name, th theme, exp annual expenses in ₹ crore, r programme-spend ratio % (null if not published), y source and year of the financial data, c Give accreditation (Gold|Silver|Bronze or empty), h one-line highlight, sdg 1-17, L [[url,label]] links, added. st = states where programmes are listed on the Give profile (or annual report); stn = coverage note when states are not itemised; hq = headquarters; b = registrations shown on Give {csr1,a12,g80,fcra}: true shown, false marked not available, null not checked.",
  "items": [
   {
    "n": "Pratham Education Foundation",
@@ -32,7 +32,35 @@
      "https://give.do/discover/17G3/pratham-education-foundation/",
      "Give profile"
     ]
-   ]
+   ],
+   "st": [
+    "Andhra Pradesh",
+    "Bihar",
+    "Chhattisgarh",
+    "Delhi",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Karnataka",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Odisha",
+    "Punjab",
+    "Rajasthan",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+   ],
+   "stn": "",
+   "hq": "Delhi",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Smile Foundation",
@@ -64,7 +92,36 @@
      "https://give.do/discover/M8H/smile-foundation/",
      "Give profile"
     ]
-   ]
+   ],
+   "st": [
+    "Andaman and Nicobar Islands",
+    "Andhra Pradesh",
+    "Bihar",
+    "Chhattisgarh",
+    "Delhi",
+    "Gujarat",
+    "Haryana",
+    "Jammu and Kashmir",
+    "Karnataka",
+    "Kerala",
+    "Maharashtra",
+    "Odisha",
+    "Punjab",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+   ],
+   "stn": "",
+   "hq": "New Delhi, Delhi",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Educate Girls",
@@ -88,7 +145,21 @@
      "https://www.educategirls.ngo/wp-content/uploads/2025/05/Educate-Girls-Annual-Progress-Report-FY2024-25.pdf",
      "Progress report FY25"
     ]
-   ]
+   ],
+   "st": [
+    "Bihar",
+    "Madhya Pradesh",
+    "Rajasthan",
+    "Uttar Pradesh"
+   ],
+   "stn": "",
+   "hq": "",
+   "b": {
+    "csr1": null,
+    "a12": null,
+    "g80": null,
+    "fcra": null
+   }
   },
   {
    "n": "CRY – Child Rights and You",
@@ -116,7 +187,37 @@
      "https://www.helpyourngo.com/ngo/358/children/child-rights-and-you-cry",
      "HelpYourNGO"
     ]
-   ]
+   ],
+   "st": [
+    "Andhra Pradesh",
+    "Bihar",
+    "Chhattisgarh",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Odisha",
+    "Punjab",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh",
+    "West Bengal"
+   ],
+   "stn": "",
+   "hq": "Mumbai, Maharashtra",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "The Akshaya Patra Foundation",
@@ -148,7 +249,33 @@
      "https://www.helpyourngo.com/ngo-details.php?ngo=117",
      "HelpYourNGO"
     ]
-   ]
+   ],
+   "st": [
+    "Andhra Pradesh",
+    "Assam",
+    "Chhattisgarh",
+    "Dadra and Nagar Haveli and Daman and Diu",
+    "Delhi",
+    "Gujarat",
+    "Karnataka",
+    "Maharashtra",
+    "Odisha",
+    "Puducherry",
+    "Rajasthan",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand"
+   ],
+   "stn": "",
+   "hq": "Bengaluru, Karnataka",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Goonj",
@@ -176,7 +303,36 @@
      "https://www.helpyourngo.com/ngo/309/comprehensive-empowerment/goonj",
      "HelpYourNGO"
     ]
-   ]
+   ],
+   "st": [
+    "Andhra Pradesh",
+    "Assam",
+    "Bihar",
+    "Chhattisgarh",
+    "Gujarat",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Maharashtra",
+    "Manipur",
+    "Odisha",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+   ],
+   "stn": "",
+   "hq": "New Delhi, Delhi",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Sankara Eye Foundation India",
@@ -196,7 +352,26 @@
      "https://discover.give.do/19A2/sankara-eye-foundation-india-a-unit-of-sri-kanchi-kamakoti-medical-trust/",
      "Give profile"
     ]
-   ]
+   ],
+   "st": [
+    "Gujarat",
+    "Karnataka",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Punjab",
+    "Rajasthan",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh"
+   ],
+   "stn": "",
+   "hq": "Coimbatore, Tamil Nadu",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "HelpAge India",
@@ -216,7 +391,29 @@
      "https://discover.give.do/3RJ/helpage-india/",
      "Give profile"
     ]
-   ]
+   ],
+   "st": [
+    "Assam",
+    "Bihar",
+    "Gujarat",
+    "Jammu and Kashmir",
+    "Kerala",
+    "Ladakh",
+    "Odisha",
+    "Punjab",
+    "Tamil Nadu",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+   ],
+   "stn": "mobile health units in 23 states",
+   "hq": "New Delhi, Delhi",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "PRADAN",
@@ -240,7 +437,22 @@
      "https://www.helpyourngo.com/ngo/228/comprehensive-empowerment/professional-assistance-for-development-action-pradan",
      "HelpYourNGO"
     ]
-   ]
+   ],
+   "st": [
+    "Bihar",
+    "Chhattisgarh",
+    "Jharkhand",
+    "Odisha",
+    "Rajasthan"
+   ],
+   "stn": "7 states",
+   "hq": "New Delhi, Delhi",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Aga Khan Rural Support Programme (India)",
@@ -256,7 +468,20 @@
      "https://discover.give.do/VXX/aga-khan-rural-support-programme-india/",
      "Give profile"
     ]
-   ]
+   ],
+   "st": [
+    "Bihar",
+    "Gujarat",
+    "Madhya Pradesh"
+   ],
+   "stn": "",
+   "hq": "Ahmedabad, Gujarat",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Magic Bus India Foundation",
@@ -284,7 +509,16 @@
      "https://www.helpyourngo.com/ngo/595/children/magic-bus-india-foundation",
      "HelpYourNGO"
     ]
-   ]
+   ],
+   "st": [],
+   "stn": "22 states",
+   "hq": "Navi Mumbai, Maharashtra",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Watershed Organisation Trust (WOTR)",
@@ -304,7 +538,16 @@
      "https://give.do/discover/A0H/watershed-organisation-trust-wotr/",
      "Give profile"
     ]
-   ]
+   ],
+   "st": [],
+   "stn": "10 states",
+   "hq": "Pune, Maharashtra",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Gram Vikas",
@@ -332,7 +575,19 @@
      "https://give.do/discover/18PH/gram-vikas/",
      "Give profile"
     ]
-   ]
+   ],
+   "st": [
+    "Jharkhand",
+    "Odisha"
+   ],
+   "stn": "",
+   "hq": "Berhampur, Odisha",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "SankalpTaru Foundation",
@@ -352,7 +607,33 @@
      "https://give.do/discover/T0Y/sankalptaru-foundation/",
      "Give profile"
     ]
-   ]
+   ],
+   "st": [
+    "Andhra Pradesh",
+    "Assam",
+    "Delhi",
+    "Gujarat",
+    "Haryana",
+    "Karnataka",
+    "Ladakh",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Punjab",
+    "Rajasthan",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+   ],
+   "stn": "",
+   "hq": "Dehradun, Uttarakhand",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Give Me Trees Trust",
@@ -372,7 +653,16 @@
      "https://give.do/discover/LD4/give-me-trees-trust/",
      "Give profile"
     ]
-   ]
+   ],
+   "st": [],
+   "stn": "27 states",
+   "hq": "New Delhi, Delhi",
+   "b": {
+    "csr1": false,
+    "a12": true,
+    "g80": true,
+    "fcra": false
+   }
   },
   {
    "n": "Samarthanam Trust for the Disabled",
@@ -400,7 +690,21 @@
      "https://www.helpyourngo.com/ngo/612/disability/samarthanam-trust-for-the-disabled",
      "HelpYourNGO"
     ]
-   ]
+   ],
+   "st": [
+    "Delhi",
+    "Karnataka",
+    "Maharashtra",
+    "Telangana"
+   ],
+   "stn": "",
+   "hq": "Bengaluru, Karnataka",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Amar Seva Sangam",
@@ -428,7 +732,18 @@
      "https://www.helpyourngo.com/ngo/56/disability/amar-seva-sangam",
      "HelpYourNGO"
     ]
-   ]
+   ],
+   "st": [
+    "Tamil Nadu"
+   ],
+   "stn": "",
+   "hq": "Tirunelveli, Tamil Nadu",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Enable India",
@@ -448,7 +763,20 @@
      "https://discover.give.do/185V/enable-india/",
      "Give profile"
     ]
-   ]
+   ],
+   "st": [
+    "Jharkhand",
+    "Karnataka",
+    "Uttar Pradesh"
+   ],
+   "stn": "",
+   "hq": "Bengaluru, Karnataka",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "The Akanksha Foundation",
@@ -456,7 +784,7 @@
    "exp": 74.03,
    "r": 95.4,
    "y": "Give, 2024",
-   "c": "",
+   "c": "Silver",
    "h": "Runs a network of schools in Mumbai, Pune and Nagpur for children from low-income communities.",
    "sdg": 4,
    "L": [
@@ -473,7 +801,18 @@
      "Give profile"
     ]
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "st": [
+    "Maharashtra"
+   ],
+   "stn": "",
+   "hq": "Mumbai, Maharashtra",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Agastya International Foundation",
@@ -494,7 +833,16 @@
      "Give profile"
     ]
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "st": [],
+   "stn": "22+ states",
+   "hq": "Bengaluru, Karnataka",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Swades Foundation",
@@ -519,7 +867,18 @@
      "Give profile"
     ]
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "st": [
+    "Maharashtra"
+   ],
+   "stn": "",
+   "hq": "Mumbai, Maharashtra",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Udayan Care",
@@ -540,7 +899,32 @@
      "Give profile"
     ]
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "st": [
+    "Bihar",
+    "Delhi",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Karnataka",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Punjab",
+    "Rajasthan",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+   ],
+   "stn": "",
+   "hq": "New Delhi, Delhi",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "SOS Children's Villages of India",
@@ -565,7 +949,28 @@
      "Give profile"
     ]
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "st": [
+    "Andaman and Nicobar Islands",
+    "Andhra Pradesh",
+    "Assam",
+    "Gujarat",
+    "Jammu and Kashmir",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Puducherry",
+    "Punjab",
+    "Tamil Nadu",
+    "Uttarakhand"
+   ],
+   "stn": "",
+   "hq": "New Delhi, Delhi",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "WaterAid India",
@@ -586,7 +991,29 @@
      "Give profile"
     ]
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "st": [
+    "Andhra Pradesh",
+    "Bihar",
+    "Chhattisgarh",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Odisha",
+    "Rajasthan",
+    "Telangana",
+    "Uttar Pradesh"
+   ],
+   "stn": "",
+   "hq": "New Delhi, Delhi",
+   "b": {
+    "csr1": true,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   },
   {
    "n": "Wildlife Trust of India",
@@ -611,7 +1038,16 @@
      "Give profile"
     ]
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "st": [],
+   "stn": "23 states",
+   "hq": "Noida, Uttar Pradesh",
+   "b": {
+    "csr1": false,
+    "a12": true,
+    "g80": true,
+    "fcra": true
+   }
   }
  ]
 }

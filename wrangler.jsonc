@@ -16,6 +16,12 @@
   ],
   // Feedback form emails (Cloudflare Email Routing must be enabled on the domain)
   "send_email": [
-    { "name": "FEEDBACK_MAIL", "destination_address": "debanjan.sarmah@gmail.com" }
-  ]
+    { "name": "FEEDBACK_MAIL", "destination_address": "debanjan.sarmah@gmail.com" },
+    // Weekly digest. Free plan: reaches verified addresses only (the owner's copy).
+    // To email every subscriber: upgrade to Workers Paid, onboard the domain in Email Sending, then set DIGEST_PUBLIC to "1".
+    { "name": "DIGEST_MAIL" }
+  ],
+  "vars": { "DIGEST_PUBLIC": "0" },
+  // Weekly digest: Mondays 08:00 IST (02:30 UTC)
+  "triggers": { "crons": ["30 2 * * 1"] }
 }

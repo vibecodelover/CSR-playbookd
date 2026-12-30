@@ -93,6 +93,55 @@ html,body{overflow-x:clip}
 @media (max-width:640px){.promo{flex-wrap:wrap}.promo .pm-b{flex-basis:calc(100% - 40px)}.promo .btn{order:3}}
 @media (prefers-reduced-motion: reduce){.wheel{animation:none}}
 
+
+/* ===== Round 3 improvements ===== */
+@media (max-width:760px){nav.tabs .wrap{-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 34px),transparent);padding-right:34px}}
+@media (max-width:640px){.subtabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;position:static;-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 30px),transparent);padding-right:30px}.subtabs::-webkit-scrollbar{display:none}.subtabs button{white-space:nowrap;flex:none}}
+.subtabs-hint{display:none;font-size:.72rem;color:var(--ink-3);margin:-12px 0 12px}
+@media (max-width:640px){.subtabs-hint{display:block}}
+.more-btn{display:block;margin:12px auto 0;font:inherit;font-weight:600;font-size:.86rem;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.more-btn:hover{background:var(--surface-2)}
+.grid>.more-btn{grid-column:1/-1}
+.mini-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.mini{font:inherit;font-size:.72rem;font-weight:600;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink-3);cursor:pointer}
+.mini:hover{color:var(--ink);background:var(--surface-2)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--surface);padding:9px 16px;border-radius:999px;font-size:.85rem;font-weight:600;opacity:0;transition:all .25s;z-index:2000;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.ngo-badges{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.ngo-badges span{font-size:.68rem;font-weight:700;padding:2px 7px;border-radius:6px;border:1px solid var(--line)}
+.ngo-badges .y{background:color-mix(in srgb,var(--ok,#2e7d32) 12%,transparent);color:var(--ok,#2e7d32);border-color:color-mix(in srgb,var(--ok,#2e7d32) 35%,transparent)}
+.ngo-badges .n{background:color-mix(in srgb,var(--bad,#c62828) 10%,transparent);color:var(--bad,#c62828);border-color:color-mix(in srgb,var(--bad,#c62828) 35%,transparent)}
+.ngo-badges .u{color:var(--ink-3)}
+.ngo-where{font-size:.8rem;color:var(--ink-2);margin-top:6px}
+.stale{font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:6px;background:color-mix(in srgb,#d9822b 16%,transparent);color:#9a5a12;margin-left:4px}
+.ngo-filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+details.score-card>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+details.score-card>summary::-webkit-details-marker{display:none}
+details.score-card>summary h3:after{content:" +";color:var(--ink-3)}
+details.score-card[open]>summary h3:after{content:" –"}
+.upcoming{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-bottom:16px}
+.upcoming .card{padding:12px 14px;border-left:5px solid #b07d12}
+.upcoming .card b{display:block}
+.upcoming .when{font-size:.78rem;color:var(--ink-3)}
+.bm-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:10px}
+.bm-out div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface-2)}
+.bm-out b{display:block;font-size:1.15rem}
+.bm-out span{font-size:.78rem;color:var(--ink-3)}
+.imp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.imp{border-left:5px solid var(--k)}
+.imp table{width:100%;border-collapse:collapse;font-size:.84rem;margin-top:6px}
+.imp td{padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.imp td:first-child{font-weight:700;width:78px;color:var(--ink-3);font-size:.74rem;text-transform:uppercase;letter-spacing:.03em}
+.dac{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.dac div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface)}
+.dac b{display:block}
+.dac span{font-size:.8rem;color:var(--ink-3)}
+.digest{border-left:5px solid var(--sdg9)}
+.digest input[type=email],.digest select{width:100%;margin-top:6px}
+.digest label.ck{display:flex;gap:8px;align-items:flex-start;font-size:.8rem;color:var(--ink-2);margin-top:8px}
+.digest .msg{font-size:.82rem;margin-top:6px}
+.verify-note{font-size:.8rem}
+
 /* ===== Law explainers ===== */
 .law-nav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}
 .law-g{margin:26px 0 8px;scroll-margin-top:130px}
@@ -546,10 +595,10 @@ dialog#cmp-dlg{max-width:920px}
 </svg><div class="wheel"></div></div>
   <div class="wrap hdr" style="padding-top:16px;padding-bottom:22px;position:relative;z-index:3">
     <div class="hdr-main"><h1>CSR Playbook India</h1>
-    <p>The open repository for everyone working in CSR and ESG — CSR leaders, consultants, ESG and sustainability teams, and people new to the sector. Track the law, the money, the evidence and the partners in one place, with every figure linked to its source.</p></div>
+    <p>Everything a CSR team needs to plan, comply and report — the law, the money, the partners and the evidence. Free, updated daily, and every figure linked to its source.</p></div>
     <div class="hdr-search"><input type="search" id="gs" placeholder="Search laws, awards, NGOs, frameworks, news…" aria-label="Search the playbook" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="gs-res"><div class="gs-res" id="gs-res" role="listbox"></div></div>
   </div>
-  <span class="sdg-hint" aria-hidden="true">Hover the SDG bar to see CSR by goal ↓</span>
+  <span class="sdg-hint" aria-hidden="true">Hover or tap the SDG bar to see CSR by goal ↓</span>
   <div class="sdgbar" id="sdgbar" role="list" aria-label="The 17 Sustainable Development Goals — select one to explore CSR on that goal"></div>
   <div class="sdgtip" id="sdgtip" role="tooltip"></div>
 </header>
@@ -577,6 +626,11 @@ dialog#cmp-dlg{max-width:920px}
     <div class="card"><div class="feed" id="news-feed"><p class="muted">Loading feed…</p></div></div>
     <div>
       <div class="card"><h3>Latest compliance changes</h3><div class="feed" id="news-comp-mini"></div><a href="#compliance-updates">Open the compliance tracker →</a></div>
+      <div class="card digest" style="margin-top:14px" id="digest-card"><h3 style="margin:0">Get the weekly digest</h3><p class="muted" style="margin:4px 0 0;font-size:.85rem">Every Monday: the week's CSR and ESG news, compliance changes, penalty cases and award deadlines — each with its source.</p>
+        <form id="dg-form" novalidate><input type="email" id="dg-email" placeholder="you@company.com" aria-label="Email address" autocomplete="email" maxlength="120"><select id="dg-role" aria-label="Your role"><option value="">I am a… (optional)</option><option>CSR leader or team</option><option>Consultant or adviser</option><option>ESG or sustainability</option><option>NGO or implementing partner</option><option>Student or new to CSR</option><option>Other</option></select>
+        <label class="ck"><input type="checkbox" id="dg-ok"> I agree to receive the weekly digest. I can unsubscribe from any email.</label><input type="text" id="dg-web" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <button class="btn primary" type="submit" style="margin-top:8px;width:100%">Subscribe</button><div class="msg" id="dg-msg" role="status"></div></form>
+        <p class="muted" style="font-size:.75rem;margin:6px 0 0">Preview <a href="/digest" target="_blank" rel="noopener">this week's digest</a> · <a href="/feed.xml" target="_blank" rel="noopener">RSS feed</a></p></div>
       <div class="card" style="margin-top:14px"><h3>Latest penalty cases</h3><div class="feed" id="news-case-mini"></div><a href="#compliance-simulator">See all cases →</a></div>
       <div class="card" style="margin-top:14px"><h3>Primary sources</h3><ul class="clean">
         <li><a href="https://www.csr.gov.in" target="_blank" rel="noopener">National CSR Portal (MCA)</a></li>
@@ -634,6 +688,10 @@ dialog#cmp-dlg{max-width:920px}
     <div class="card"><div class="chartbox sm"><canvas id="c-fy25"></canvas></div><div class="src" id="fy25-src"></div></div>
     <div class="card"><h3>Top spenders</h3><div class="tbl" id="t-top"></div></div>
   </div>
+  <div class="card" id="bm" style="margin-top:14px"><h3 style="margin:0">Benchmark your CSR spend</h3>
+    <p class="muted" style="margin:4px 0 0">Compare a company's annual CSR spend with India's average and the top listed spenders. Indicative only — the peer list covers the largest listed companies, not every company.</p>
+    <div class="controls" style="margin:10px 0 0"><label class="f">Your CSR spend (₹ crore)<input type="number" id="bm-v" value="25" min="0" step="0.5"></label><label class="f">Industry<select id="bm-ind"></select></label></div>
+    <div class="bm-out" id="bm-out"></div><div class="src" id="bm-src"></div></div>
 
   <div class="sec-h"><h3>Global context</h3></div>
   <div class="grid g3" id="global"></div>
@@ -649,8 +707,10 @@ dialog#cmp-dlg{max-width:920px}
     <button data-sub="checklist">③ Audit-ready checklist</button>
     <button data-sub="simulator">④ Compliance simulator &amp; cases</button>
     <button data-sub="laws">⑤ Law explainers</button>
+    <button data-sub="impact">⑥ Measuring impact</button>
     <button data-sub="updates">Latest updates</button>
   </div>
+  <div class="subtabs-hint">Swipe the row for more sections →</div>
 
   <!-- history -->
   <div class="subview" id="sub-history">
@@ -668,9 +728,10 @@ dialog#cmp-dlg{max-width:920px}
 
   <!-- how to -->
   <div class="subview" id="sub-howto">
+    <p class="muted" style="margin:0 0 6px">The short version, in eight steps. Each step links to the detailed explainer in <a href="#compliance-laws">⑤ Law explainers</a>.</p>
     <details class="acc" open><summary><span class="n">1</span>Does CSR apply, and how much?</summary><div class="body">
       <div class="grid g3">
-        <div class="card flat"><b>Thresholds — any one, in the preceding FY</b><ul class="clean"><li>Net worth ≥ ₹500 crore</li><li>Turnover ≥ ₹1,000 crore</li><li>Net profit ≥ ₹5 crore</li></ul><p class="muted">Pending: ₹10 crore profit trigger (2026 Bill) — not yet law.</p></div>
+        <div class="card flat"><b>Thresholds — any one, in the preceding FY</b><ul class="clean"><li>Net worth ≥ ₹500 crore</li><li>Turnover ≥ ₹1,000 crore</li><li>Net profit ≥ ₹5 crore</li></ul><p class="muted">Pending: ₹10 crore profit trigger (2026 Bill) — not yet law.</p><a href="#" data-law="lg-calc">Full calculator and section 198 explainer →</a></div>
         <div class="card flat"><b>Obligation</b><p>At least <b>2%</b> of average net profit (computed under Section 198) of the three immediately preceding financial years. New companies use the years available.</p></div>
         <div class="card flat"><b>Quick calculator</b><div class="controls" style="margin:6px 0 0"><label class="f">Avg net profit (₹ cr)<input type="number" id="q-np" value="250"></label></div><div id="q-out" style="font-weight:600"></div></div>
       </div></div></details>
@@ -680,10 +741,10 @@ dialog#cmp-dlg{max-width:920px}
       <li>A company with money in its <b>Unspent CSR Account</b> must have a committee (2022 rules).</li>
       <li><b>CSR Policy</b> approved by the Board and disclosed on the website, with committee composition and approved projects.</li>
       <li><b>Annual Action Plan</b>: projects, ongoing vs one-time, modalities of fund use, implementation schedule, monitoring and impact-assessment plan.</li>
-      <li><b>CFO certificate</b> each year that funds were used for approved purposes.</li></ul></div></details>
+      <li><b>CFO certificate</b> each year that funds were used for approved purposes.</li></ul><a href="#" data-law="lg-s135">Section 135, clause by clause →</a></div></details>
 
     <details class="acc"><summary><span class="n">3</span>Schedule VII — eligible activities, with programme ideas</summary><div class="body"><div class="grid g3" id="sch7"></div>
-      <div class="src">Paraphrased from Schedule VII as amended; item (xiii) per <a href="https://taxguru.in/?p=1047100" target="_blank" rel="noopener">G.S.R. 416(E), 27 May 2026</a>. Programme ideas are illustrative — Schedule VII items should be read liberally but your project must clearly fit one.</div></div></details>
+      <div class="src">Paraphrased from Schedule VII as amended; item (xiii) per <a href="https://taxguru.in/?p=1047100" target="_blank" rel="noopener">G.S.R. 416(E), 27 May 2026</a>. Programme ideas are illustrative — Schedule VII items should be read liberally but your project must clearly fit one. <a href="#" data-law="lg-sch7">Item-by-item examples →</a></div></div></details>
 
     <details class="acc"><summary><span class="n">4</span>What to include — and what to exclude</summary><div class="body"><div class="grid g2">
       <div class="card flat"><b style="color:var(--ok)">Include</b><ul class="clean incl">
@@ -704,19 +765,19 @@ dialog#cmp-dlg{max-width:920px}
         <li>Activities required by another law (e.g. environmental clearance conditions, labour-law obligations)</li>
         <li>Funds routed through an implementing agency without CSR-1 registration</li>
         <li>Surplus from CSR projects added back to business profit</li>
-      </ul></div></div></div></details>
+      </ul></div></div><a href="#" data-law="r2d">What is not CSR — Rule 2(1)(d) →</a></div></details>
 
     <details class="acc"><summary><span class="n">5</span>Unspent money, ongoing projects and set-off</summary><div class="body"><div class="grid g3">
       <div class="card flat"><span class="pill">Ongoing project</span><p>A multi-year project (up to 3 years excluding the start year) approved as ongoing by the Board. Unspent → <b>Unspent CSR Account within 30 days</b> of year end; spend within the next 3 years; leftover → Schedule VII fund within 30 days after the 3rd year.</p></div>
       <div class="card flat"><span class="pill">One-time</span><p>Unspent → a <b>Schedule VII fund within 6 months</b> of year end (e.g. PM National Relief Fund, PM CARES, Swachh Bharat Kosh, Clean Ganga Fund).</p></div>
       <div class="card flat"><span class="pill bad">Penalty — Sec 135(7)</span><p><b>Company:</b> lower of 2× the amount due or ₹1 crore. <b>Each officer in default:</b> lower of 1/10 or ₹2 lakh — paid personally.</p><p class="muted">Excess spend can be set off over the next 3 years, with a Board resolution.</p></div>
-    </div></div></details>
+    </div><a href="#" data-law="s135-6">Unspent money explained →</a></div></details>
 
     <details class="acc"><summary><span class="n">6</span>Implementing agencies, impact assessment, capital assets</summary><div class="body"><ul class="clean">
       <li><b>CSR-1:</b> agencies (Section 8 companies, registered trusts and societies with 12A/80G, or government-established entities) must be registered with MCA; non-company-promoted agencies need a 3-year track record. The form was revised from 14 July 2025.</li>
       <li><b>Impact assessment:</b> if the average CSR obligation of the 3 preceding years is ≥ ₹10 crore, independent impact assessment is required for projects of ≥ ₹1 crore completed at least a year earlier; attach to the annual report.</li>
       <li><b>Capital assets:</b> must be held by an eligible entity or beneficiaries, not the company.</li>
-      <li><b>Utilisation:</b> money disbursed to an agency counts, but the Board must satisfy itself it was used as approved — collect utilisation certificates and field evidence.</li></ul></div></details>
+      <li><b>Utilisation:</b> money disbursed to an agency counts, but the Board must satisfy itself it was used as approved — collect utilisation certificates and field evidence.</li></ul><a href="#" data-law="r4">Implementing agencies (Rule 4) →</a> · <a href="#" data-law="r8">Impact assessment (Rule 8) →</a></div></details>
 
     <details class="acc"><summary><span class="n">7</span>Related laws you must read alongside Section 135</summary><div class="body"><div class="tbl" style="max-height:none"><table><thead><tr><th>Law / rule</th><th>What it means for CSR</th></tr></thead><tbody>
       <tr><td>Companies Act s.135 &amp; Schedule VII</td><td>Applicability, committee, policy, 2% obligation, unspent transfer, penalty, eligible activities</td></tr>
@@ -740,7 +801,7 @@ dialog#cmp-dlg{max-width:920px}
       <tr><td>Annexure II in Board's report</td><td>With annual accounts</td><td>Must reconcile with CSR-2 and books</td></tr>
       <tr><td>Form CSR-2</td><td>Addendum to AOC-4</td><td>Check every year since FY 2020-21 — ROCs are back-checking</td></tr>
       <tr><td>Impact assessment</td><td>Annual report year after project ends</td><td>Independent assessor</td></tr>
-    </tbody></table></div></div></details>
+    </tbody></table></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn sm" id="cal-ics">📅 Add these CSR deadlines to my calendar (.ics)</button><span class="muted" style="font-size:.8rem;align-self:center">Works with Google Calendar, Outlook and Apple Calendar. Repeats every year.</span></div></div></details>
   </div>
 
 
@@ -786,6 +847,40 @@ dialog#cmp-dlg{max-width:920px}
         <div style="display:flex;gap:8px;margin-top:10px"><button class="btn sm" id="lq-prev">‹ Previous</button><button class="btn sm" id="lq-next">Next ›</button><button class="btn sm" id="lq-reset" style="margin-left:auto">Start again</button></div>
       </div>
     </section>
+  </div>
+
+
+  <!-- measuring impact -->
+  <div class="subview" id="sub-impact">
+    <div class="card">
+      <h3 style="margin:0">Measuring impact — examples by theme</h3>
+      <p class="muted" style="margin:4px 0 0">Illustrative indicators to adapt, not a standard. Pick a few per project, define a baseline, and measure at the same points each year. Rule 8(3) makes independent impact assessment mandatory for some projects — see <a href="#" data-law="r8">Rule 8</a>.</p>
+    </div>
+    <div class="sec-h"><h3>The results chain</h3></div>
+    <div class="dac">
+      <div><b>Inputs</b><span>Money, staff, materials. "₹50 lakh, 6 trainers"</span></div>
+      <div><b>Activities</b><span>What the project does. "Run 40 training batches"</span></div>
+      <div><b>Outputs</b><span>Direct, countable results. "1,200 youth trained"</span></div>
+      <div><b>Outcomes</b><span>Change for people, short to medium term. "62% placed within 6 months"</span></div>
+      <div><b>Impact</b><span>Long-term change, harder to attribute. "Higher household income after 2 years"</span></div>
+    </div>
+    <div class="sec-h"><h3>Indicator examples</h3><span class="muted">Output → outcome → impact, with a typical data source</span></div>
+    <div class="imp-grid" id="imp-grid"></div>
+    <div class="sec-h"><h3>Evaluation lenses (OECD DAC criteria)</h3><span class="muted">The six questions most impact assessments answer</span></div>
+    <div class="dac">
+      <div><b>Relevance</b><span>Does it address a real, local need?</span></div>
+      <div><b>Coherence</b><span>Does it fit government schemes and other programmes?</span></div>
+      <div><b>Effectiveness</b><span>Did it achieve its intended outcomes?</span></div>
+      <div><b>Efficiency</b><span>Were resources used well — cost per outcome?</span></div>
+      <div><b>Impact</b><span>What lasting change, intended or not?</span></div>
+      <div><b>Sustainability</b><span>Will benefits continue after funding ends?</span></div>
+    </div>
+    <div class="card flat" style="margin-top:14px"><b>Good habits</b><ul class="clean">
+      <li>Agree 3–5 indicators per project in the MoU, with baseline, target and frequency.</li>
+      <li>Ask partners for disaggregated data (gender, age, social group, disability) from day one.</li>
+      <li>Use government data (UDISE+, HMIS, NFHS, PLFS) as the comparison where you can.</li>
+      <li>Budget for assessment up front: up to 2% of the year's CSR spend or ₹50 lakh, whichever is higher, counts as CSR where it is mandatory.</li>
+    </ul></div>
   </div>
 
   <!-- checklist -->
@@ -859,30 +954,34 @@ dialog#cmp-dlg{max-width:920px}
   <p class="lede">Organiser, eligibility, categories, fees, prizes and typical calendar. The month strip shows the usual <b style="color:var(--sdg9)">deadline</b> and <b style="color:var(--sdg17)">ceremony</b>. Cycles shift every year — always confirm on the organiser's site. "Fee: check" means the organiser does not publish it openly.</p>
   <div class="chips" id="aw-scope"></div>
   <div class="chips" id="aw-fee"></div>
+  <div class="chips" id="aw-sort"></div>
+  <div class="sec-h" style="margin-top:4px"><h3>Deadlines coming up</h3><span class="muted">Based on each award's usual calendar — confirm dates on the organiser's site</span></div>
+  <div class="upcoming" id="aw-upcoming"></div>
   <div class="grid g2" id="awards-list"></div>
 </section>
 
 <!-- ================= NGOs ================= -->
 <section class="view" id="v-ngos" style="--accent2:var(--sdg15)" data-accent="var(--sdg3)">
-  <div class="hero-h"><h2>NGO directory</h2><span class="badge">Ranked by theme</span></div>
-  <p class="lede">Established Indian NGOs with links to their websites, annual reports, audited financials and independent profiles. Scores are a starting point for due diligence, not an endorsement.</p>
-  <div class="card score-card" style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">How the score works (0–100)</h3><button class="btn sm" id="ngo-disc-open">View disclaimer</button></div>
-   <div class="tbl" style="max-height:none;margin-top:10px"><table><thead><tr><th>Parameter</th><th class="num">Weight</th><th>How it is scored</th></tr></thead><tbody>
-<tr><td><b>Programme-spend ratio</b></td><td class="num">50%</td><td>Share of total expenses spent on programmes (vs fundraising and administration), as reported publicly. Score = the ratio itself.</td></tr>
-<tr><td><b>Scale of operations</b></td><td class="num">25%</td><td>Annual expenses: ≥ ₹500 cr = 100 · ₹100–500 cr = 85 · ₹50–100 cr = 70 · ₹20–50 cr = 55 · &lt; ₹20 cr = 40</td></tr>
-<tr><td><b>Independent accreditation</b></td><td class="num">25%</td><td>Give accreditation: Gold = 100 · Silver = 80 · Bronze = 60 · none found = 50</td></tr>
-</tbody></table></div>
-   <p class="muted" style="margin:.6rem 0 0">Public data only — NGO websites, annual reports, audited financials, Give Discover and HelpYourNGO. Financial years differ by NGO and are shown on each card. NGOs that don't publish a programme-spend ratio are listed but not scored. Ranks compare NGOs within the same theme. A score is a starting point for due diligence, not an endorsement.</p></div>
-  <div class="card flat" style="margin-bottom:14px"><b>Verify before you fund</b><div class="linkrow">
+  <div class="hero-h"><h2>NGO directory</h2><span class="badge">Filter by state &amp; theme</span></div>
+  <p class="lede">A curated list of established Indian NGOs, with where they work, their registrations, annual reports and audited financials. Filter by state for local-area preference under section 135(5). Scores measure transparency, not impact.</p>
+  <div class="chips" id="ngo-theme"></div>
+  <div class="ngo-filters"><select id="ngo-state" aria-label="Filter by state"><option value="">All states</option></select><select id="ngo-size" aria-label="Filter by size"><option value="">All sizes</option><option value="s">Small: under ₹20 cr a year</option><option value="m">Mid: ₹20–100 cr</option><option value="l">Large: over ₹100 cr</option></select><label style="font-size:.85rem;display:flex;gap:6px;align-items:center"><input type="checkbox" id="ngo-csr1"> CSR-1 shown on Give</label><select id="ngo-sort" aria-label="Sort"><option value="score">Sort: transparency score</option><option value="exp">Sort: annual expenses</option><option value="ratio">Sort: programme ratio</option><option value="name">Sort: name</option></select><span class="muted" id="ngo-count" style="font-size:.85rem"></span></div>
+  <div class="grid g2" id="ngo-list"></div>
+  <div class="card flat" style="margin-top:16px"><b>Verify before you fund</b><div class="linkrow">
     <a href="https://ngodarpan.gov.in" target="_blank" rel="noopener">NGO Darpan (NITI Aayog)</a>
     <a href="https://www.mca.gov.in" target="_blank" rel="noopener">MCA portal — CSR-1 / company master data</a>
     <a href="https://fcraonline.nic.in" target="_blank" rel="noopener">FCRA status</a>
     <a href="https://www.incometax.gov.in" target="_blank" rel="noopener">Income-tax e-filing (12A/80G)</a>
     <a href="https://give.do/discover" target="_blank" rel="noopener">Give Discover</a>
     <a href="https://www.helpyourngo.com" target="_blank" rel="noopener">HelpYourNGO</a></div></div>
-  <div class="chips" id="ngo-theme"></div>
-  <div class="controls"><select id="ngo-sort"><option value="score">Sort: score</option><option value="exp">Sort: annual expenses</option><option value="ratio">Sort: programme ratio</option></select></div>
-  <div class="grid g2" id="ngo-list"></div>
+  <details class="card score-card" style="margin-top:16px"><summary><h3 style="margin:0">How the transparency score works (0–100)</h3><button class="btn sm" id="ngo-disc-open" type="button">View disclaimer</button></summary>
+   <div class="tbl" style="max-height:none;margin-top:10px"><table><thead><tr><th>Parameter</th><th class="num">Weight</th><th>How it is scored</th></tr></thead><tbody>
+<tr><td><b>Independent accreditation</b></td><td class="num">40%</td><td>Give accreditation: Gold = 100 · Silver = 85 · Bronze = 70 · none found = 50</td></tr>
+<tr><td><b>Recency of published financials</b></td><td class="num">30%</td><td>Latest year on record: 2024 or later = 100 · 2023 = 85 · 2022 = 70 · 2021 = 55 · older = 40</td></tr>
+<tr><td><b>Programme spend in a healthy range</b></td><td class="num">30%</td><td>Programme share of expenses: 65% or more = 100 · 50–65% scales from 60 to 100 · below 50% = 40. Above 65%, a higher ratio earns nothing extra.</td></tr>
+</tbody></table></div>
+   <p class="muted" style="margin:.6rem 0 0">Why this design: a very low overhead is not a sign of quality — NGOs that invest in M&amp;E, systems and people need overheads — so the ratio only checks for a healthy range. Size is shown as a filter, not scored, so smaller, local NGOs are not penalised. NGOs that don't publish a programme-spend ratio are listed but not scored. Public data only (Give Discover, NGO reports). A score is a starting point for due diligence, not an endorsement.</p></details>
+
   <p class="muted" style="margin-top:12px">Photos can't be embedded from NGO websites on this page; use the website and report links for photos and stories.</p>
 </section>
 
@@ -1095,7 +1194,7 @@ dialog#cmp-dlg{max-width:920px}
   <div class="tbl" style="max-height:60vh" id="cmp-body"></div>
   <div style="display:flex;justify-content:flex-end;margin-top:14px"><button class="btn primary" value="ok">Close</button></div>
 </form></dialog>
-<footer><div class="sdgstrip" aria-hidden="true" style="height:4px;margin-top:-24px;margin-bottom:24px"><i style="background:var(--sdg1)"></i><i style="background:var(--sdg2)"></i><i style="background:var(--sdg3)"></i><i style="background:var(--sdg4)"></i><i style="background:var(--sdg5)"></i><i style="background:var(--sdg6)"></i><i style="background:var(--sdg7)"></i><i style="background:var(--sdg8)"></i><i style="background:var(--sdg9)"></i><i style="background:var(--sdg10)"></i><i style="background:var(--sdg11)"></i><i style="background:var(--sdg12)"></i><i style="background:var(--sdg13)"></i><i style="background:var(--sdg14)"></i><i style="background:var(--sdg15)"></i><i style="background:var(--sdg16)"></i><i style="background:var(--sdg17)"></i></div><div class="wrap"><p>CSR Playbook India · What's New and the Compliance Corner refresh daily, CSR Insights weekly, and Volunteering and ESG frameworks monthly. Not legal or investment advice. NGO scores use public data (Give Discover, HelpYourNGO, NGO reports) and are not endorsements. SDG colours are used for navigation and theme coding.</p><p style="margin-top:6px"><a href="#" id="fb-foot-link">Share feedback or suggest an improvement</a></p><p id="visits" hidden style="margin-top:6px"></p></div></footer>
+<footer><div class="sdgstrip" aria-hidden="true" style="height:4px;margin-top:-24px;margin-bottom:24px"><i style="background:var(--sdg1)"></i><i style="background:var(--sdg2)"></i><i style="background:var(--sdg3)"></i><i style="background:var(--sdg4)"></i><i style="background:var(--sdg5)"></i><i style="background:var(--sdg6)"></i><i style="background:var(--sdg7)"></i><i style="background:var(--sdg8)"></i><i style="background:var(--sdg9)"></i><i style="background:var(--sdg10)"></i><i style="background:var(--sdg11)"></i><i style="background:var(--sdg12)"></i><i style="background:var(--sdg13)"></i><i style="background:var(--sdg14)"></i><i style="background:var(--sdg15)"></i><i style="background:var(--sdg16)"></i><i style="background:var(--sdg17)"></i></div><div class="wrap"><p>CSR Playbook India · What's New and the Compliance Corner refresh daily, CSR Insights weekly, and Volunteering and ESG frameworks monthly. Not legal or investment advice. NGO scores use public data (Give Discover, HelpYourNGO, NGO reports) and are not endorsements. SDG colours are used for navigation and theme coding.</p><p class="verify-note" style="margin-top:6px"><b>How content is kept current:</b> scheduled research runs refresh the data daily (news, compliance), weekly (insights, NGOs and awards) and monthly (volunteering, ESG). Every item must carry a working link to its source, and figures show the year they relate to. Spot something wrong? Use “Report an error” on any card.</p><p style="margin-top:6px"><a href="#" id="fb-foot-link">Share feedback or suggest an improvement</a> · <a href="#" id="dg-foot-link">Get the weekly digest</a> · <a href="/feed.xml">RSS</a></p><p id="visits" hidden style="margin-top:6px"></p></div></footer>
 
 <script>
 /* ===== helpers ===== */
@@ -1113,7 +1212,7 @@ function chipGroup(el,opts,cur,cb){el.innerHTML=opts.map(o=>`<button class="chip
 
 /* ===== routing (main + sub views) ===== */
 const views=['whats-new','statistics','compliance','awards','ngos','volunteering','esg'];
-const csubs=['history','howto','checklist','simulator','updates','laws'];
+const csubs=['history','howto','checklist','simulator','updates','laws','impact'];
 let statsDrawn=false, curSub='history';
 function route(){
   let h=(location.hash||'#whats-new').slice(1), v=h, sub=null;
@@ -1128,7 +1227,7 @@ function route(){
   else window._lastView=h;
   window.scrollTo({top:0});
 }
-function showSub(s){curSub=s;$$('#v-compliance .subtabs button').forEach(b=>b.classList.toggle('on',b.dataset.sub===s));$$('#v-compliance .subview').forEach(d=>d.classList.toggle('on',d.id==='sub-'+s));}
+function showSub(s){curSub=s;$$('#v-compliance .subtabs button').forEach(b=>b.classList.toggle('on',b.dataset.sub===s));$$('#v-compliance .subview').forEach(d=>d.classList.toggle('on',d.id==='sub-'+s));const sb=$('#v-compliance .subtabs'),on=sb&&sb.querySelector('button.on');if(sb&&on){const c=sb.getBoundingClientRect(),r=on.getBoundingClientRect();if(r.left<c.left||r.right>c.right)sb.scrollLeft+=r.left-c.left-(c.width-r.width)/2;}}
 $$('#v-compliance .subtabs button').forEach(b=>b.onclick=()=>{history.replaceState(null,'','#compliance-'+b.dataset.sub);showSub(b.dataset.sub);});
 window.addEventListener('hashchange',route);
 
@@ -1164,7 +1263,7 @@ function feedItem(i,kind){
 let newsTag='';
 function renderNews(){const q=$('#news-q').value.toLowerCase();
   const list=NEWS.filter(i=>(!newsTag||i.tag===newsTag||i.region===newsTag)&&(!q||(i.title+' '+i.summary).toLowerCase().includes(q))).sort((a,b)=>b.date.localeCompare(a.date));
-  $('#news-feed').innerHTML=list.length?list.map(i=>feedItem(i,'news')).join(''):'<p class="muted">No items match.</p>';}
+  capList('#news-feed',list,12,i=>feedItem(i,'news'),'stories');}
 $('#news-q').addEventListener('input',renderNews);
 loadJSON('data/news.json').then(d=>{NEWS=d.items||[];$('#news-updated').textContent='Last updated '+dfmt(d.updated)+'.';
   chipGroup($('#news-chips'),[['','All'],['CSR','CSR'],['ESG','ESG'],['Event','Events'],['India','India'],['Global','Global']],'',v=>{newsTag=v;renderNews();});
@@ -1174,7 +1273,7 @@ loadJSON('data/news.json').then(d=>{NEWS=d.items||[];$('#news-updated').textCont
   renderNews();PULSE.news=NEWS.length?[...NEWS].sort((a,b)=>b.date.localeCompare(a.date))[0]:null;renderPulse();}).catch(()=>{$('#news-feed').innerHTML='<p class="muted">The feed could not be loaded right now.</p>';});
 let compType='';
 function renderComp(){const list=COMP.filter(i=>!compType||i.type===compType).sort((a,b)=>b.date.localeCompare(a.date));
-  $('#comp-feed').innerHTML=list.length?list.map(i=>feedItem(i,'comp')).join(''):'<p class="muted">No items match.</p>';}
+  capList('#comp-feed',list,12,i=>feedItem(i,'comp'),'updates');}
 loadJSON('data/compliance-updates.json').then(d=>{COMP=d.items||[];$('#comp-updated').textContent='Last updated '+dfmt(d.updated);
   chipGroup($('#comp-chips'),[['','All'],['Rule','Rules'],['Bill','Bills'],['Enforcement','Enforcement'],['SEBI','SEBI'],['Global','Global']],'',v=>{compType=v;renderComp();});renderComp();
   $('#news-comp-mini').innerHTML=[...COMP].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(i=>feedItem(i,'comp')).join('');}).catch(()=>{$('#comp-feed').innerHTML='<p class="muted">Could not load.</p>';});
@@ -1182,20 +1281,20 @@ loadJSON('data/compliance-updates.json').then(d=>{COMP=d.items||[];$('#comp-upda
 /* ===== cases ===== */
 let caseType='';
 function renderCases(){if(!CASES)return;const list=CASES.items.filter(i=>!caseType||i.type===caseType).sort((a,b)=>b.date.localeCompare(a.date));
-  $('#cases').innerHTML=list.map(c=>`<div class="card lift"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="pill bad">${esc(c.type)}</span><span class="muted">${dfmt(c.date)}</span></div><h3 style="margin-top:8px">${esc(c.who)}</h3><p style="margin:.3rem 0"><b>What happened:</b> ${esc(c.what)}</p><p style="margin:.3rem 0"><b>Result:</b> ${esc(c.result)}</p><div class="src">${ext(c.url,esc(c.src)+' ↗')}</div></div>`).join('');}
+  capList('#cases',list,8,c=>`<div class="card lift"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="pill bad">${esc(c.type)}</span><span class="muted">${dfmt(c.date)}</span></div><h3 style="margin-top:8px">${esc(c.who)}</h3><p style="margin:.3rem 0"><b>What happened:</b> ${esc(c.what)}</p><p style="margin:.3rem 0"><b>Result:</b> ${esc(c.result)}</p><div class="src">${ext(c.url,esc(c.src)+' ↗')}</div><div class="mini-row"><button class="mini" data-copy="case:${esc(c.who)}" data-hash="compliance-simulator">🔗 Copy link</button><button class="mini" data-report="Penalty case: ${esc(c.who)}">⚑ Report an error</button></div></div>`,'cases');tryGo('case');}
 loadJSON('data/cases.json').then(d=>{CASES=d;$('#cases-updated').textContent='Last updated '+dfmt(d.updated)+'.';
   $('#case-stats').innerHTML=d.stats.map((s,i)=>`<div class="card kpi" style="--k:var(--sdg${[4,1,16,10][i%4]})"><div class="v">${esc(s.big)}</div><div class="l">${esc(s.t)}</div><div class="s">${ext(s.url,esc(s.src))}</div></div>`).join('');
   const types=[...new Set(d.items.map(i=>i.type))];chipGroup($('#case-chips'),[['','All cases'],...types.map(t=>[t,t])],'',v=>{caseType=v;renderCases();});renderCases();
   PULSE.cas=[...d.items].sort((a,b)=>b.date.localeCompare(a.date))[0];renderPulse();$('#news-case-mini').innerHTML=[...d.items].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(i=>feedItem(i,'case')).join('');}).catch(()=>{$('#cases').innerHTML='<p class="muted">Could not load cases.</p>';});
 
 /* ===== statistics ===== */
-loadJSON('data/stats.json').then(d=>{STATS=d;$('#stats-updated').textContent='Data as of '+dfmt(d.updated)+'.';buildStatsStatic();PULSE.stat=STATS.trend[STATS.trend.length-1];renderPulse();buildSDGBar();if(location.hash.startsWith('#statistics')&&!statsDrawn){drawStats();statsDrawn=true;}}).catch(()=>{$('#kpis').innerHTML='<p class="muted">Statistics could not be loaded.</p>';});
+loadJSON('data/stats.json').then(d=>{STATS=d;$('#stats-updated').textContent='Data as of '+dfmt(d.updated)+'.';buildStatsStatic();buildBench();PULSE.stat=STATS.trend[STATS.trend.length-1];renderPulse();buildSDGBar();if(location.hash.startsWith('#statistics')&&!statsDrawn){drawStats();statsDrawn=true;}}).catch(()=>{$('#kpis').innerHTML='<p class="muted">Statistics could not be loaded.</p>';});
 function countUp(el,to,pre,suf,dec){const t0=performance.now(),dur=900;const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(to*e,dec)+suf;if(p<1)requestAnimationFrame(step);};requestAnimationFrame(step);}
 function buildStatsStatic(){
   const tr=STATS.trend,last=tr[tr.length-1],prev=tr[tr.length-2],first=tr[0];
   const cagr=(Math.pow(last.value/first.value,1/(tr.length-1))-1)*100, cum=tr.reduce((a,b)=>a+b.value,0);
-  const k=[[last.value,'₹',' cr',0,`CSR spend, ${last.fy}${last.analyst?' (analyst)':''}`,`+${fmt((last.value/prev.value-1)*100,1)}% YoY`,17],
-    [prev.value,'₹',' cr',0,`CSR spend, ${prev.fy} (official)`,prev.companies?fmt(prev.companies,0)+' companies':'',16],
+  const k=[[last.value,'₹',' cr',0,`CSR spend, ${last.fy}${last.analyst?' (analyst est.)':' (official)'}`,`+${fmt((last.value/prev.value-1)*100,1)}% YoY`,17],
+    [prev.value,'₹',' cr',0,`CSR spend, ${prev.fy}${prev.analyst?' (analyst est.)':' (official)'}`,prev.companies?fmt(prev.companies,0)+' companies':'',16],
     [cagr,'','%',1,`CAGR, ${first.fy}–${last.fy}`,`${first.fy} ₹${fmt(first.value,0)} cr → ${last.fy} ₹${fmt(last.value,0)} cr`,4],
     [cum/100000,'₹',' lakh cr',2,'Cumulative CSR since FY 2014-15','Sum of annual figures above',13]];
   $('#kpis').innerHTML=k.map((x,i)=>`<div class="card kpi" style="--k:var(--sdg${x[6]})"><div class="v" id="kv${i}">0</div><div class="l">${x[4]}</div><div class="s">${x[5]}</div></div>`).join('');
@@ -1313,7 +1412,7 @@ const LKEY={s135:4,rules:16,co:9,tax:8,oth:17};
 function renderLaw(){if(!LAW)return;
   $('#law-upd').textContent='Reviewed '+dfmt(LAW.updated)+'.';
   const g=LAW.groups,html=[];
-  const item=x=>`<details class="law" id="law-${x.id}" data-q="${esc((x.ref+' '+x.t+' '+x.says+' '+x.ex+' '+x.watch).toLowerCase())}"><summary><span class="pill">${esc(x.ref)}</span><b>${esc(x.t)}</b></summary><div class="lb"><p>${esc(x.says)}</p>${x.ex?`<div class="law-ex"><b>Example</b>${esc(x.ex)}</div>`:''}${x.watch?`<div class="law-w"><b>Watch out</b>${esc(x.watch)}</div>`:''}${x.src.length?`<div class="src">Source: ${x.src.map(s=>ext(s[0],esc(s[1]))).join(' · ')}</div>`:''}</div></details>`;
+  const item=x=>`<details class="law" id="law-${x.id}" data-q="${esc((x.ref+' '+x.t+' '+x.says+' '+x.ex+' '+x.watch).toLowerCase())}"><summary><span class="pill">${esc(x.ref)}</span><b>${esc(x.t)}</b></summary><div class="lb"><p>${esc(x.says)}</p>${x.ex?`<div class="law-ex"><b>Example</b>${esc(x.ex)}</div>`:''}${x.watch?`<div class="law-w"><b>Watch out</b>${esc(x.watch)}</div>`:''}${x.src.length?`<div class="src">Source: ${x.src.map(s=>ext(s[0],esc(s[1]))).join(' · ')}</div>`:''}<div class="mini-row"><button class="mini" data-copy="law:${x.id}" data-hash="compliance-laws">🔗 Copy link</button><button class="mini" data-report="Law explainer: ${esc(x.ref)} ${esc(x.t)}">⚑ Report an error</button></div></div></details>`;
   g.forEach(gr=>{html.push(`<section class="law-g" id="lg-${gr.id}" style="--k:var(--sdg${gr.k})"><h3>${esc(gr.t)}</h3><p class="muted" style="margin:0 0 6px">${esc(gr.d)}</p>${gr.items.map(item).join('')}</section>`);
     if(gr.id==='rules')html.push(`<section class="law-g" id="lg-sch7" style="--k:var(--sdg11)"><h3>Schedule VII — what each item covers, with examples</h3><p class="muted" style="margin:0 0 10px">Tap an item. Green ticks are typical eligible programmes; the cross is a common trap. MCA says the items should be read liberally, but every project must clearly fit one.</p><div class="s7x" id="s7x">${LAW.sch7.map((x,i)=>`<button type="button" data-i="${i}" id="law-sch7-${x.n}" style="--k:var(--sdg${(SCH7.find(r=>r[0]===x.n)||[0,11])[1]})"><small>Item (${x.n})</small>${esc(x.t)}</button>`).join('')}</div><div class="s7d" id="s7d"></div></section>`);});
   $('#law-groups').innerHTML=html.join('');
@@ -1362,7 +1461,7 @@ $$('#lq-b button').forEach(b=>b.onclick=()=>{LQ[LQ_I]=b.dataset.a;store.set('law
 $('#lq-next').onclick=()=>{LQ_I=(LQ_I+1)%LAW.quiz.length;lqRender();};
 $('#lq-prev').onclick=()=>{LQ_I=(LQ_I-1+LAW.quiz.length)%LAW.quiz.length;lqRender();};
 $('#lq-reset').onclick=()=>{LQ={};store.set('law-quiz',LQ);LQ_I=0;lqRender();};
-loadJSON('data/law.json').then(d=>{LAW=d;renderLaw();lqRender();GIDX=null;}).catch(()=>{$('#law-groups').innerHTML='<p class="muted">Could not load the explainers. Please refresh.</p>';});
+loadJSON('data/law.json').then(d=>{LAW=d;renderLaw();lqRender();GIDX=null;tryGo('law');}).catch(()=>{$('#law-groups').innerHTML='<p class="muted">Could not load the explainers. Please refresh.</p>';});
 
 /* ===== checklist ===== */
 const CK=[
@@ -1441,36 +1540,75 @@ function show(R,cls,h,pen,score){
   if(window._simScroll)$('#sim-out').scrollIntoView({behavior:'smooth',block:'nearest'});window._simScroll=true;}
 $('#sim-run').onclick=runSim;window._simScroll=false;runSim();
 
+
+/* ===== benchmark ===== */
+function buildBench(){if(!STATS||!$('#bm-v'))return;const rows=[...STATS.topFY25.rows].sort((a,b)=>b[2]-a[2]),last=STATS.trend[STATS.trend.length-1];
+  const inds=[...new Set([...STATS.topFY25.rows,...STATS.topListedFY24.rows].map(r=>r[1]))].sort();$('#bm-ind').innerHTML='<option value="">Any industry</option>'+inds.map(i=>`<option>${esc(i)}</option>`).join('');
+  const run=()=>{const v=+$('#bm-v').value||0,ind=$('#bm-ind').value,avg=last.companies?last.value/last.companies:null;
+    const rank=rows.filter(r=>r[2]>v).length+1,cut=rows[rows.length-1][2];
+    const peers=[...STATS.topFY25.rows,...STATS.topListedFY24.rows].filter(r=>!ind||r[1]===ind);const uniq={};peers.forEach(r=>{if(!uniq[r[0]]||uniq[r[0]][2]<r[2])uniq[r[0]]=r;});const P=Object.values(uniq).sort((a,b)=>b[2]-a[2]);
+    const near=P.reduce((a,r)=>!a||Math.abs(r[2]-v)<Math.abs(a[2]-v)?r:a,null);
+    $('#bm-out').innerHTML=`<div><span>vs average reporting company (${esc(last.fy)})</span><b>${avg?fmt(v/avg,1)+'×':'n/a'}</b><span>${avg?'Average ₹'+fmt(avg,2)+' cr across '+fmt(last.companies,0)+' companies':''}</span></div>
+      <div><span>Among the top ${rows.length} listed spenders</span><b>${v>=cut?'#'+rank:'Below the list'}</b><span>${v>=cut?'Would rank here in '+esc(STATS.topFY25.label):'Entry point is ₹'+fmt(cut,0)+' cr'}</span></div>
+      <div><span>Closest company in the top-spender lists${ind?' ('+esc(ind)+')':''}</span><b style="font-size:1rem">${near?esc(near[0]):'—'}</b><span>${near?'₹'+fmt(near[2],0)+' cr · '+esc(near[1]):''}</span></div>
+      <div><span>Share of national CSR (${esc(last.fy)})</span><b>${fmt(v/last.value*100,3)}%</b><span>of ₹${fmt(last.value,0)} cr</span></div>`;
+    $('#bm-src').innerHTML='Sources: '+ext(last.url,esc(last.src))+' · '+ext(STATS.topFY25.url,esc(STATS.topFY25.label))+(STATS.topListedFY24?' · '+ext(STATS.topListedFY24.url,esc(STATS.topListedFY24.label)):'');};
+  $('#bm-v').oninput=run;$('#bm-ind').oninput=run;run();}
+
 /* ===== awards ===== */
 const MON=['J','F','M','A','M','J','J','A','S','O','N','D'];
 let AWARDS=[];
 let awScope='',awFee='';
+let awSort='';
+const curM=()=>new Date().getMonth()+1, mAhead=dl=>dl?((dl-curM()+12)%12):99;
+function renderUpcoming(){const up=AWARDS.filter(a=>a.dl&&mAhead(a.dl)<=2).sort((a,b)=>mAhead(a.dl)-mAhead(b.dl));const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  $('#aw-upcoming').innerHTML=up.length?up.map(a=>`<div class="card"><span class="when">${mAhead(a.dl)===0?'Deadline usually this month':'Deadline usually in '+MN[a.dl-1]}</span><b>${esc(a.n)}</b><span class="muted" style="font-size:.8rem">${esc(a.o)}</span><div class="mini-row"><a class="mini" href="${esc(a.u)}" target="_blank" rel="noopener">Details ↗</a><button class="mini" data-ics="${esc(a.n)}">📅 Remind me</button></div></div>`).join(''):'<p class="muted">No typical deadlines in the next three months.</p>';}
 function renderAwards(){
-  $('#awards-list').innerHTML=AWARDS.filter(a=>(!awScope||a.sc===awScope)&&(!awFee||a.fee===awFee)).map(a=>`<div class="card lift aw"><div class="top"><div><h3 style="margin:0">${esc(a.n)}</h3><div class="muted">${esc(a.o)}</div></div><span class="pill ${a.fee==='Free'?'ok':a.fee==='Paid'?'warn':''}">${a.fee==='Check'?'Fee: check':a.fee}</span></div>
+  const L=AWARDS.filter(a=>(!awScope||a.sc===awScope)&&(!awFee||a.fee===awFee));if(awSort==='dl')L.sort((a,b)=>mAhead(a.dl)-mAhead(b.dl));
+  capList('#awards-list',L,12,a=>`<div class="card lift aw"><div class="top"><div><h3 style="margin:0">${esc(a.n)}</h3><div class="muted">${esc(a.o)}</div></div><span class="pill ${a.fee==='Free'?'ok':a.fee==='Paid'?'warn':''}">${a.fee==='Check'?'Fee: check':a.fee}</span></div>
     <dl><dt>Scope</dt><dd>${esc(a.sc)}</dd><dt>Fee</dt><dd>${esc(a.f)}</dd><dt>Prize</dt><dd>${esc(a.prize)}</dd><dt>Categories</dt><dd>${esc(a.cat)}</dd><dt>Who</dt><dd>${esc(a.who)}</dd><dt>Timing</dt><dd>${esc(a.when)}</dd></dl>
     ${(a.dl||a.ce)?`<div class="cal" aria-label="Typical calendar">${MON.map((m,i)=>`<div class="${a.dl===i+1?'dl':a.ce===i+1?'ce':''}" title="${a.dl===i+1?'Typical deadline':a.ce===i+1?'Typical ceremony':''}">${m}</div>`).join('')}</div>`:''}
-    <div class="linkrow">${ext(a.u,'Official / source page ↗')}</div></div>`).join('')||'<p class="muted">No awards match.</p>';}
+    <div class="linkrow">${ext(a.u,'Official / source page ↗')}</div><div class="mini-row">${a.dl?`<button class="mini" data-ics="${esc(a.n)}">📅 Remind me</button>`:''}<button class="mini" data-copy="award:${esc(a.n)}" data-hash="awards">🔗 Copy link</button><button class="mini" data-report="Award: ${esc(a.n)}">⚑ Report an error</button></div></div>`,'awards');}
 chipGroup($('#aw-scope'),[['','All scopes'],['Global','🌍 Global'],['India – national','🇮🇳 India – national'],['India – state','📍 India – state / regional']],'',v=>{awScope=v;renderAwards();});
 chipGroup($('#aw-fee'),[['','Free + paid'],['Free','Free only'],['Paid','Paid only'],['Check','Fee not published']],'',v=>{awFee=v;renderAwards();});
-loadJSON('data/awards.json').then(d=>{AWARDS=d.items||[];renderAwards();GIDX=null;}).catch(()=>{$('#awards-list').innerHTML='<p class="muted">Awards could not be loaded.</p>';});
+chipGroup($('#aw-sort'),[['','Sort: featured'],['dl','Sort: next deadline']],'',v=>{awSort=v;renderAwards();});
+loadJSON('data/awards.json').then(d=>{AWARDS=d.items||[];renderAwards();renderUpcoming();GIDX=null;tryGo('award');}).catch(()=>{$('#awards-list').innerHTML='<p class="muted">Awards could not be loaded.</p>';});
 
 /* ===== NGOs ===== */
 let NGOS=[];
-const scaleS=e=>e>=500?100:e>=100?85:e>=50?70:e>=20?55:40, accS=c=>({Gold:100,Silver:80,Bronze:60}[c]||50);
+const accS=c=>({Gold:100,Silver:85,Bronze:70}[c]||50);
+const ngoYear=o=>{const m=String(o.y||'').match(/(20\d\d)/);return m?+m[1]:null;};
+const recS=y=>!y?40:y>=2024?100:y===2023?85:y===2022?70:y===2021?55:40;
+const ratioS=r=>r>=65?100:r>=50?Math.round(60+(r-50)/15*40):40;
 let themes=[],ngoTheme='';
-function scoreNGOs(){NGOS.forEach(o=>o.score=o.r==null?null:Math.round(.5*o.r+.25*scaleS(o.exp||0)+.25*accS(o.c)));themes=[...new Set(NGOS.map(o=>o.th))];}
-function renderNGOs(){const so=$('#ngo-sort').value,key={score:o=>o.score??-1,exp:o=>o.exp??-1,ratio:o=>o.r??-1}[so];
+function scoreNGOs(){NGOS.forEach(o=>o.score=o.r==null?null:Math.round(.4*accS(o.c)+.3*recS(ngoYear(o))+.3*ratioS(o.r)));themes=[...new Set(NGOS.map(o=>o.th))];
+  const sts=[...new Set(NGOS.flatMap(o=>o.st||[]))].sort();$('#ngo-state').innerHTML='<option value="">All states</option>'+sts.map(x=>`<option>${esc(x)}</option>`).join('')+'<option value="__multi">Multi-state (states not itemised)</option>';}
+const BADGE=[['csr1','CSR-1'],['a12','12A'],['g80','80G'],['fcra','FCRA']];
+let NGO_N=10;
+function renderNGOs(reset){if(reset!==false)NGO_N=10;const so=$('#ngo-sort').value,st=$('#ngo-state').value,sz=$('#ngo-size').value,c1=$('#ngo-csr1').checked;
+  const key={score:o=>o.score??-1,exp:o=>o.exp??-1,ratio:o=>o.r??-1}[so];
   const rankIn={};themes.forEach(t=>NGOS.filter(o=>o.th===t&&o.score!=null).sort((a,b)=>b.score-a.score).forEach((o,i)=>rankIn[o.n]=i+1));
-  $('#ngo-list').innerHTML=NGOS.filter(o=>!ngoTheme||o.th===ngoTheme).sort((a,b)=>key(b)-key(a)).map(o=>{const ini=o.n.replace(/^The /,'').split(/\s+/).filter(w=>/^[A-Z]/.test(w)).slice(0,2).map(w=>w[0]).join('');const col=SDG(o.sdg);
+  const size=o=>o.exp==null?'':o.exp<20?'s':o.exp<=100?'m':'l';
+  const list=NGOS.filter(o=>(!ngoTheme||o.th===ngoTheme)&&(!st||(st==='__multi'?(!o.st||!o.st.length):(o.st||[]).includes(st)))&&(!sz||size(o)===sz)&&(!c1||(o.b&&o.b.csr1)))
+    .sort(so==='name'?(a,b)=>a.n.replace(/^The /,'').localeCompare(b.n.replace(/^The /,'')):(a,b)=>key(b)-key(a));
+  $('#ngo-count').textContent=`${list.length} of ${NGOS.length} NGOs`;
+  const card=o=>{const ini=o.n.replace(/^The /,'').split(/\s+/).filter(w=>/^[A-Z]/.test(w)).slice(0,2).map(w=>w[0]).join('');const col=SDG(o.sdg);const yr=ngoYear(o);
+    const where=o.st&&o.st.length?(o.st.length>6?o.st.slice(0,6).join(', ')+` +${o.st.length-6} more`:o.st.join(', ')):(o.stn?`Works in ${o.stn} (not itemised on Give)`:'');
+    const bd=o.b?BADGE.map(([k,l])=>`<span class="${o.b[k]===true?'y':o.b[k]===false?'n':'u'}" title="${o.b[k]===true?'Shown on Give profile':o.b[k]===false?'Marked not available on Give — check before funding':'Not checked — verify'}">${l} ${o.b[k]===true?'✓':o.b[k]===false?'✕':'?'}</span>`).join(''):'';
     return `<div class="card lift ngo"><div class="mono" style="background:${col}" aria-hidden="true">${ini}</div><div>
     <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><h3 style="margin:0">${esc(o.n)}</h3><span>${o.score!=null?`<span class="rank">#${rankIn[o.n]}</span> <span class="muted">in theme</span>`:'<span class="pill">Not scored</span>'}</span></div>
-    <p class="muted" style="margin:2px 0 0">${esc(o.th)} · SDG ${o.sdg}${o.c?` · Give ${o.c}`:''}</p>
-    <div class="stat-row"><div><b>${o.score??'—'}</b><span>Score /100</span></div><div><b>${o.exp!=null?'₹'+fmt(o.exp)+' cr':'n/d'}</b><span>Annual expenses</span></div><div><b>${o.r!=null?o.r+'%':'n/d'}</b><span>Programme ratio</span></div></div>
+    <p class="muted" style="margin:2px 0 0">${esc(o.th)} · SDG ${o.sdg}${o.c?` · Give ${o.c}`:''}${o.hq?` · HQ ${esc(o.hq)}`:''}</p>
+    <div class="stat-row"><div><b>${o.score??'—'}</b><span>Transparency /100</span></div><div><b>${o.exp!=null?'₹'+fmt(o.exp)+' cr':'n/d'}</b><span>Annual expenses</span></div><div><b>${o.r!=null?o.r+'%':'n/d'}</b><span>Programme ratio</span></div></div>
     ${o.score!=null?`<div class="bar"><span style="width:${o.score}%;background:${col}"></span></div>`:''}
-    <p style="margin:.6rem 0 .2rem;font-size:.9rem">${esc(o.h)}</p><div class="muted" style="font-size:.75rem">Financial data: ${esc(o.y)}</div>
-    <div class="linkrow">${o.L.map(l=>ext(l[0],esc(l[1])+' ↗')).join('')}</div></div></div>`;}).join('');}
-$('#ngo-sort').oninput=renderNGOs;
-loadJSON('data/ngos.json').then(d=>{NGOS=d.items||[];scoreNGOs();chipGroup($('#ngo-theme'),[['','All themes'],...themes.map(t=>[t,t])],'',v=>{ngoTheme=v;renderNGOs();});renderNGOs();GIDX=null;}).catch(()=>{$('#ngo-list').innerHTML='<p class="muted">The NGO directory could not be loaded.</p>';});
+    ${where?`<div class="ngo-where">📍 ${esc(where)}</div>`:''}
+    ${bd?`<div class="ngo-badges">${bd}</div>`:''}
+    <p style="margin:.6rem 0 .2rem;font-size:.9rem">${esc(o.h)}</p><div class="muted" style="font-size:.75rem">Financial data: ${esc(o.y)}${yr&&yr<=2022?'<span class="stale">Older data</span>':''}</div>
+    <div class="linkrow">${o.L.map(l=>ext(l[0],esc(l[1])+' ↗')).join('')}</div>
+    <div class="mini-row"><button class="mini" data-copy="ngo:${esc(o.n)}" data-hash="ngos">🔗 Copy link</button><button class="mini" data-report="NGO: ${esc(o.n)}">⚑ Report an error</button></div></div></div>`;};
+  $('#ngo-list').innerHTML=(list.slice(0,NGO_N).map(card).join('')||'<p class="muted">No NGOs match these filters.</p>')+(list.length>NGO_N?`<button class="more-btn" id="ngo-more">Show ${list.length-NGO_N} more NGOs</button>`:'');
+  const mb=$('#ngo-more');if(mb)mb.onclick=()=>{NGO_N=999;renderNGOs(false);};}
+['#ngo-sort','#ngo-state','#ngo-size','#ngo-csr1'].forEach(id=>$(id).oninput=()=>renderNGOs());
+loadJSON('data/ngos.json').then(d=>{NGOS=d.items||[];scoreNGOs();chipGroup($('#ngo-theme'),[['','All themes'],...themes.map(t=>[t,t])],'',v=>{ngoTheme=v;renderNGOs();});renderNGOs();GIDX=null;tryGo('ngo');}).catch(()=>{$('#ngo-list').innerHTML='<p class="muted">The NGO directory could not be loaded.</p>';});
 
 /* ===== VOLUNTEERING ===== */
 let VOL=null,vtCat='',vaType='',vcReg='';
@@ -1705,7 +1843,7 @@ function buildSDGBar(){
   const mx=SDGV?Math.max(...Object.values(SDGV.by).map(o=>o.v)):1;
   $('#sdgbar').innerHTML=SDGN.map((n,i)=>{const g=i+1,v=SDGV&&SDGV.by[g]?SDGV.by[g].v:0,h=6+Math.round(28*Math.sqrt(v/mx));
     return `<button role="listitem" style="--k:var(--sdg${g});--h:${h}px" data-g="${g}" aria-label="SDG ${g}: ${esc(n)}"><span>${g}</span></button>`;}).join('');
-  $$('#sdgbar button').forEach(b=>{b.onmouseenter=b.onfocus=()=>sdgTip(b);b.onmouseleave=b.onblur=()=>$('#sdgtip').classList.remove('on');b.onclick=()=>sdgGo(+b.dataset.g);});
+  let sdgTouch=false,sdgArmed=null;$$('#sdgbar button').forEach(b=>{b.onpointerdown=e=>{sdgTouch=e.pointerType!=='mouse';};b.onmouseenter=b.onfocus=()=>{if(!sdgTouch)sdgTip(b);};b.onmouseleave=b.onblur=()=>{$('#sdgtip').classList.remove('on');};b.onclick=e=>{if(sdgTouch&&sdgArmed!==b){e.preventDefault();sdgArmed=b;$('#sdgbar').classList.add('show');sdgTip(b);return;}sdgArmed=null;sdgGo(+b.dataset.g);};});
 }
 function sdgTip(b){const g=+b.dataset.g,t=$('#sdgtip'),hr=$('header.top').getBoundingClientRect(),r=b.getBoundingClientRect();
   const o=SDGV&&SDGV.by[g];t.style.setProperty('--k',`var(--sdg${g})`);
@@ -1723,15 +1861,79 @@ buildSDGBar();
 function go(hash,after){if(location.hash!=='#'+hash)location.hash=hash;else route();if(after)setTimeout(after,380);}
 function flash(el){if(!el)return;el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');}
 function findCard(sel,name){return $$(sel).find(h=>h.textContent.trim()===name);}
-function goCard(hash,sel,name){go(hash,()=>{const h=findCard(sel,name);if(h){const c=h.closest('.card');c.scrollIntoView({behavior:'smooth',block:'center'});flash(c);}});}
+function goCard(hash,sel,name){go(hash,()=>{const box=sel.split(' ')[0];if(!findCard(sel,name))expandAll(box);const h=findCard(sel,name);if(h){const c=h.closest('.card');c.scrollIntoView({behavior:'smooth',block:'center'});flash(c);}});}
+
+
+/* ===== shared: show-more lists, toast, copy link, report error, deep links, calendar ===== */
+const CAP={};
+function capList(sel,list,n,render,noun){const el=$(sel);if(!el)return;const k=sel;if(CAP[k]===undefined||CAP[k].len!==list.length)CAP[k]={open:false,len:list.length};
+  const show=CAP[k].open?list:list.slice(0,n);
+  el.innerHTML=(list.length?show.map(render).join(''):'<p class="muted">No items match.</p>')+(!CAP[k].open&&list.length>n?`<button class="more-btn" data-more="${esc(sel)}">Show ${list.length-n} more ${noun}</button>`:'');
+  const b=el.querySelector('.more-btn');if(b)b.onclick=()=>{CAP[k].open=true;capList(sel,list,n,render,noun);};}
+function expandAll(sel){const b=$(sel+' .more-btn');if(b)b.click();}
+function toast(t){let el=$('#toast');if(!el){el=document.createElement('div');el.id='toast';el.className='toast';document.body.appendChild(el);}el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),1800);}
+document.addEventListener('click',async e=>{
+  const c=e.target.closest('[data-copy]');if(c){e.preventDefault();const u=`${location.origin}/?go=${encodeURIComponent(c.dataset.copy)}#${c.dataset.hash}`;try{await navigator.clipboard.writeText(u);toast('Link copied');}catch(_){prompt('Copy this link',u);}return;}
+  const r=e.target.closest('[data-report]');if(r){e.preventDefault();if(window.cpiFeedback){window.cpiFeedback();setTimeout(()=>{const t=$('#fb-improve');if(t){t.value=`Possible error in "${r.dataset.report}": `;t.focus();t.setSelectionRange(t.value.length,t.value.length);}},60);}return;}
+  const l=e.target.closest('[data-law]');if(l){e.preventDefault();window.openLaw&&openLaw(l.dataset.law);return;}
+  const ic=e.target.closest('[data-ics]');if(ic){e.preventDefault();const a=AWARDS.find(x=>x.n===ic.dataset.ics);if(a)awardICS(a);return;}
+});
+function icsDl(name,events){const pad=n=>String(n).padStart(2,'0'),stamp=new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+  const esc2=t=>String(t).replace(/[\\,;]/g,m=>'\\'+m).replace(/\n/g,'\\n');
+  const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//CSR Playbook India//EN','CALSCALE:GREGORIAN',...events.flatMap(ev=>['BEGIN:VEVENT',`UID:${ev.uid}@csrplaybookindia.org`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${ev.y}${pad(ev.m)}${pad(ev.d)}`,(()=>{const n=new Date(Date.UTC(ev.y,ev.m-1,ev.d+1));return `DTEND;VALUE=DATE:${n.getUTCFullYear()}${pad(n.getUTCMonth()+1)}${pad(n.getUTCDate())}`;})(),...(ev.rr?['RRULE:FREQ=YEARLY']:[]),`SUMMARY:${esc2(ev.t)}`,`DESCRIPTION:${esc2(ev.desc)}`,'BEGIN:VALARM','TRIGGER:-P7D','ACTION:DISPLAY',`DESCRIPTION:${esc2(ev.t)}`,'END:VALARM','END:VEVENT']),'END:VCALENDAR'].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/calendar'}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);}
+function nextDate(m,d){const now=new Date();let y=now.getFullYear();if(new Date(y,m-1,d)<now)y++;return {y,m,d};}
+$('#cal-ics').onclick=()=>{const L='https://csrplaybookindia.org/#compliance-howto';icsDl('csr-deadlines.ics',[
+  {uid:'aap',...nextDate(4,1),rr:1,t:'CSR: Board approves Annual Action Plan',desc:'Start of the financial year: CSR Committee recommends and Board approves the Annual Action Plan (Rule 5(2)). '+L},
+  {uid:'unspent-ongoing',...nextDate(4,30),rr:1,t:'CSR: transfer unspent (ongoing projects) to Unspent CSR Account',desc:'Within 30 days of year end — section 135(6). Keep Board resolution and dated bank proof. '+L},
+  {uid:'unspent-fund',...nextDate(9,30),rr:1,t:'CSR: transfer unspent (non-ongoing) to a Schedule VII fund',desc:'Within 6 months of year end — second proviso to section 135(5). '+L},
+  {uid:'csr2',...nextDate(10,30),rr:1,t:'CSR: file Form CSR-2 with AOC-4',desc:'CSR-2 is filed as an addendum to AOC-4, due within 30 days of the AGM (date shown assumes a 30 September AGM). '+L}]);toast('Calendar file downloaded');};
+function awardICS(a){const d=nextDate(a.dl,1);icsDl(a.n.replace(/[^\w]+/g,'-').toLowerCase()+'.ics',[{uid:'aw-'+a.n.replace(/\W+/g,''),...d,rr:0,t:`Award deadline month: ${a.n}`,desc:`${a.n} (${a.o}) usually closes nominations around this month. Confirm the exact date: ${a.u}`}]);toast('Reminder downloaded');}
+document.addEventListener('click',e=>{if(e.target.closest('#ngo-disc-open'))e.preventDefault();},true);
+/* deep links: ?go=kind:value */
+let PENDING_GO=(()=>{try{const g=new URLSearchParams(location.search).get('go');return g?decodeURIComponent(g):null;}catch(_){return null;}})();
+function openNGO(n){ngoTheme='';$$('#ngo-theme .chip').forEach(c=>c.classList.toggle('on',c.dataset.v===''));['#ngo-state','#ngo-size'].forEach(i=>$(i).value='');$('#ngo-csr1').checked=false;NGO_N=999;renderNGOs(false);goCard('ngos','#ngo-list h3',n);}
+function openAward(n){awScope='';awFee='';$$('#aw-scope .chip,#aw-fee .chip').forEach(c=>c.classList.toggle('on',c.dataset.v===''));renderAwards();expandAll('#awards-list');goCard('awards','#awards-list h3',n);}
+function openCase(n){caseType='';renderCases();expandAll('#cases');goCard('compliance-simulator','#cases h3',n);}
+function tryGo(kind){if(!PENDING_GO)return;const i=PENDING_GO.indexOf(':'),k=PENDING_GO.slice(0,i),v=PENDING_GO.slice(i+1);if(k!==kind)return;PENDING_GO=null;
+  try{history.replaceState(null,'',location.pathname+location.hash);}catch(_){}
+  setTimeout(()=>{if(k==='law')openLaw(v);else if(k==='ngo')openNGO(v);else if(k==='award')openAward(v);else if(k==='case')openCase(v);},300);}
+/* digest signup */
+(()=>{const f=$('#dg-form');if(!f)return;f.onsubmit=async e=>{e.preventDefault();const m=$('#dg-msg'),em=$('#dg-email').value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){m.textContent='Please enter a valid email address.';m.style.color='var(--bad)';return;}
+  if(!$('#dg-ok').checked){m.textContent='Please tick the box to agree.';m.style.color='var(--bad)';return;}
+  m.textContent='Subscribing…';m.style.color='';
+  try{const r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em,role:$('#dg-role').value,consent:true,website:$('#dg-web').value})});const j=await r.json().catch(()=>({}));
+    if(r.ok&&j.ok){f.innerHTML='<p style="margin:8px 0 0"><b>You\'re on the list.</b> The digest goes out on Mondays.</p>';}else{m.textContent=j.error||'Could not subscribe right now.';m.style.color='var(--bad)';}}
+  catch(_){m.textContent='Could not subscribe right now. Please try again.';m.style.color='var(--bad)';}};
+  const fl=$('#dg-foot-link');if(fl)fl.onclick=e=>{e.preventDefault();go('whats-new',()=>{const c=$('#digest-card');c.scrollIntoView({behavior:'smooth',block:'center'});flash(c);});};})();
+/* impact examples */
+const IMPX=[
+ ['Education',4,'Children enrolled in remedial classes; teachers trained','Share of children reading at grade level (e.g. ASER-style test), attendance rate','Higher learning levels and transition to secondary school','Baseline and endline learning tests; UDISE+'],
+ ['Health & nutrition',3,'Screenings done; anaemia tests; health camps held','Share of anaemic adolescents who recover; early referrals completed','Lower anaemia or stunting prevalence in the area','Hb tests; HMIS; NFHS district data'],
+ ['Livelihoods & skilling',8,'Youth trained and certified; farmers in FPOs','Placement within 6 months; income change; FPO turnover','Sustained higher household income','Placement records; income surveys at 6 and 12 months'],
+ ['Water & sanitation',6,'RO plants or recharge structures built; toilets built','Litres of safe water per day; toilet use (not just availability)','Fewer water-borne illness days; groundwater levels','Usage audits; water-quality tests; CGWB data'],
+ ['Environment & climate',13,'Saplings planted; area under watershed treatment','Survival rate after 1–3 years; water table change','Carbon sequestered; biodiversity and soil health','Survival counts; GIS imagery; soil tests'],
+ ['Women & gender',5,'SHGs formed; women trained in enterprise','Credit linkage; women-led enterprises still running after a year','Women\'s income and say in household decisions','SHG records; decision-making surveys'],
+ ['Disability inclusion',10,'Assistive devices given; people with disabilities trained','Device use after 6 months; job placement and retention','Independent living and workforce participation','Follow-up visits; employer records'],
+ ['Rural development',11,'Roads, halls, solar lights built','Usage and maintenance by the panchayat; hours of light','Better access to markets, schools and services','Usage logs; O&M records; panchayat resolutions']];
+$('#imp-grid').innerHTML=IMPX.map(x=>`<div class="card imp" style="--k:var(--sdg${x[1]})"><b>${esc(x[0])}</b> <span class="muted" style="font-size:.78rem">· SDG ${x[1]}</span><table><tr><td>Output</td><td>${esc(x[2])}</td></tr><tr><td>Outcome</td><td>${esc(x[3])}</td></tr><tr><td>Impact</td><td>${esc(x[4])}</td></tr><tr><td>Data</td><td>${esc(x[5])}</td></tr></table></div>`).join('');
+/* keep the active tab / sub-tab visible on small screens */
+function revealIn(container,el){if(!container||!el)return;const c=container.getBoundingClientRect(),r=el.getBoundingClientRect();if(r.left<c.left||r.right>c.right)container.scrollLeft+=r.left-c.left-(c.width-r.width)/2;}
+window.addEventListener('hashchange',()=>setTimeout(()=>{revealIn($('nav.tabs .wrap'),$('nav.tabs a.on'));revealIn($('#v-compliance .subtabs'),$('#v-compliance .subtabs button.on'));},50));
+setTimeout(()=>{revealIn($('nav.tabs .wrap'),$('nav.tabs a.on'));revealIn($('#v-compliance .subtabs'),$('#v-compliance .subtabs button.on'));},400);
 
 /* ===== header: global search ===== */
 let GIDX=null;
 function buildIdx(){const I=[];const add=(t,sub,k,fn)=>I.push({t,sub,k,fn,q:(t+' '+sub).toLowerCase()});
-  [['whats-new',"What's New",9],['statistics','CSR Insights',16],['compliance-history','CSR law journey (timeline)',4],['compliance-howto','How to be CSR compliant',4],['compliance-checklist','CSR audit-ready checklist',4],['compliance-simulator','CSR compliance simulator',4],['compliance-updates','Compliance tracker',4],['compliance-laws','CSR law explainers',4],['awards','CSR & sustainability awards',11],['ngos','NGO directory',3],['esg','ESG frameworks',13]].forEach(([h,t,k])=>add(t,'Section',k,()=>go(h)));
+  [['whats-new',"What's New",9],['statistics','CSR Insights',16],['compliance-history','CSR law journey (timeline)',4],['compliance-howto','How to be CSR compliant',4],['compliance-checklist','CSR audit-ready checklist',4],['compliance-simulator','CSR compliance simulator',4],['compliance-updates','Compliance tracker',4],['compliance-laws','CSR law explainers',4],['compliance-impact','Measuring impact (examples)',17],['awards','CSR & sustainability awards',11],['ngos','NGO directory',3],['esg','ESG frameworks',13]].forEach(([h,t,k])=>add(t,'Section',k,()=>go(h)));
   add('Law explainers — every CSR law in plain language','Section · Compliance Corner',4,()=>go('compliance-laws'));
   add('2% CSR calculator (section 198 net profit)','Tool · applicability and obligation',8,()=>openLaw('lg-calc'));
   add('Is it eligible? CSR quiz','Quiz · Schedule VII and Rule 2(1)(d)',5,()=>openLaw('lg-quiz'));
+  add('Measuring impact — indicator examples by theme','Compliance Corner · M&E',17,()=>go('compliance-impact'));
+  add('Benchmark your CSR spend','Tool · compare with peers',16,()=>go('statistics',()=>{const c=$('#bm');c.scrollIntoView({behavior:'smooth',block:'center'});flash(c);}));
+  add('CSR deadlines calendar (.ics)','Tool · add to your calendar',4,()=>go('compliance-howto',()=>{const d=$$('#sub-howto details')[7];d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'});}));
+  add('Weekly digest — subscribe','Email · every Monday',9,()=>{const fl=$('#dg-foot-link');fl&&fl.click();});
   if(LAW){LAW.groups.forEach(g=>g.items.forEach(x=>add(`${x.ref} — ${x.t}`,'Law explainer · '+g.t,g.k,()=>openLaw(x.id))));
     LAW.sch7.forEach(x=>add(`Schedule VII (${x.n}) explained — ${x.t}`,'Law explainer · examples',(SCH7.find(r=>r[0]===x.n)||[0,11])[1],()=>openLaw('sch7-'+x.n)));}
   SCH7.forEach(r=>add(`Schedule VII (${r[0]}) — ${r[2]}`,'Eligible CSR activity',r[1],()=>go('compliance-howto',()=>{const d=$$('#sub-howto details')[2];d.open=true;d.scrollIntoView({behavior:'smooth'});})));
@@ -1748,10 +1950,10 @@ function buildIdx(){const I=[];const add=(t,sub,k,fn)=>I.push({t,sub,k,fn,q:(t+'
     VOL.agencies.forEach(a=>add(a.n,'Volunteering partner · '+a.type,10,()=>vgo('agencies',()=>{vaType='';$('#va-q').value=a.n;renderVA();flash($('#va-list .card'));})));
     VOL.cases.forEach(c=>add(c.co,'Volunteering programme',c.sdg,()=>vgo('cases',()=>{vcReg='';renderVC();const h=findCard('#vc-list h3',c.co);if(h){h.closest('.card').scrollIntoView({behavior:'smooth',block:'center'});flash(h.closest('.card'));}})));}
   FW.forEach(f=>add(f[0],'ESG framework · '+f[2],13,()=>go('esg',()=>{$('#v-esg .subtabs button').click();$('#fw-q').value=f[0];renderFW();$('#fw-list .fw')&&($('#fw-list .fw').classList.add('open'),flash($('#fw-list .fw')));})));
-  AWARDS.forEach(a=>add(a.n,'Award · '+a.sc+' · '+a.o,11,()=>{awScope='';awFee='';$$('#aw-scope .chip,#aw-fee .chip').forEach(c=>c.classList.toggle('on',c.dataset.v===''));renderAwards();goCard('awards','#awards-list h3',a.n);}));
-  NGOS.forEach(o=>add(o.n,'NGO · '+o.th,o.sdg,()=>{ngoTheme='';$$('#ngo-theme .chip').forEach(c=>c.classList.toggle('on',c.dataset.v===''));renderNGOs();goCard('ngos','#ngo-list h3',o.n);}));
+  AWARDS.forEach(a=>add(a.n,'Award · '+a.sc+' · '+a.o,11,()=>openAward(a.n)));
+  NGOS.forEach(o=>add(o.n,'NGO · '+o.th+(o.st&&o.st.length?' · '+o.st.slice(0,3).join(', '):''),o.sdg,()=>openNGO(o.n)));
   TL.forEach((e,i)=>add(e.title,'Law timeline · '+dfmt(e.date),4,()=>go('compliance-history',()=>{tlKind='';renderTL();showTL(i);$('#tl-detail').scrollIntoView({behavior:'smooth',block:'center'});})));
-  if(CASES)CASES.items.forEach(c=>add(c.who,'Penalty case · '+c.type,10,()=>{caseType='';renderCases();goCard('compliance-simulator','#cases h3',c.who);}));
+  if(CASES)CASES.items.forEach(c=>add(c.who,'Penalty case · '+c.type,10,()=>openCase(c.who)));
   if(STATS&&STATS.reports)STATS.reports.forEach(r=>add(r.name,'Report · '+r.org,r.sdg,()=>go('statistics',()=>{window._showRep&&window._showRep(r.id);$('#rep').scrollIntoView({behavior:'smooth',block:'center'});flash($('#rep'));})));
   NEWS.forEach(n=>add(n.title,'News · '+n.source+' · '+dfmt(n.date),9,()=>window.open(n.url,'_blank','noopener')));
   COMP.forEach(n=>add(n.title,'Compliance update · '+dfmt(n.date),4,()=>go('compliance-updates')));
@@ -1858,7 +2060,7 @@ route();
   const D=[
     {tab:'whats-new',c:'var(--sdg9)',h:"What's New",f:['<b>Featured stories</b> in a swipeable strip, refreshed by 6am every day','<b>All stories</b>, filtered by CSR, ESG and events, India or global','The <b>latest compliance changes</b> and <b>penalty cases</b> at a glance']},
     {tab:'statistics',c:'var(--sdg16)',h:'CSR Insights',f:['<b>Ten years of CSR spend</b> from official MCA data','<b>Where the money goes</b>: sectors, top states and a sector explorer','<b>What the big reports say</b>, with a link to each report, and the top spenders']},
-    {tab:'compliance',c:'var(--sdg4)',h:'Compliance Corner',f:['The <b>CSR law journey</b>: tap a bubble to see what changed and when','<b>How to be compliant</b> and an <b>audit-ready checklist</b>','A <b>compliance simulator</b>, real penalty cases and a tracker updated daily','<b>Law explainers</b>: every CSR law and rule in plain language, a 2% calculator and an eligibility quiz']},
+    {tab:'compliance',c:'var(--sdg4)',h:'Compliance Corner',f:['The <b>CSR law journey</b>: tap a bubble to see what changed and when','<b>How to be compliant</b> and an <b>audit-ready checklist</b>','A <b>compliance simulator</b>, real penalty cases and a tracker updated daily','<b>Law explainers</b>, a 2% calculator, an eligibility quiz and <b>impact indicator examples</b>']},
     {tab:'awards',c:'#b07d12',h:'Awards',f:['<b>CSR and sustainability awards</b> with organiser, eligibility, categories and fees','A <b>month strip</b> of usual deadlines, so you can plan entries early','Links to each award\'s <b>official page</b>']},
     {tab:'ngos',c:'var(--sdg3)',h:'NGO Directory',f:['<b>Established NGOs</b> with websites, annual reports and audited financials','A <b>0–100 score</b> built from public data, and how it is worked out','<b>Sort and compare</b> partners before you shortlist']},
     {tab:'volunteering',c:'var(--sdg10)',h:'Volunteering',f:['<b>Find the right format</b> for your people, time and skills','An <b>impact calculator</b>, a <b>myth or fact</b> quiz and programmes that work','<b>Who can help</b>, what the CSR law says, and an 8-step plan']},

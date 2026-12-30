@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-29",
+   "type": "Bill",
+   "status": "Pending",
+   "title": "Corporate Laws (Amendment) Bill, 2026 not taken up on 29 Dec; only the 30 Dec sitting remains",
+   "summary": "Lok Sabha passed the Anti-Doping and Railways amendment bills on 29 Dec while Rajya Sabha debated tribal rights; the CSR-threshold bill (JPC report presented 3 Aug) was not reached. Lok Sabha meets again on 30 Dec, the session's scheduled last day. Current CSR thresholds stay in force until the bill is passed and notified.",
+   "source": "ETV Bharat live blog, 29 Dec 2026",
+   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-29-lok-sabha-rajya-sabha-tribal-rights-bills-govt-agenda-nda-bjp-congress-opposition-india-discussion-enn26122900945"
+  },
   {
    "date": "2026-12-29",
    "type": "Rule",
@@ -532,15 +541,6 @@
    "summary": "An older Delhi bench order (pronounced Dec 2023, reported Aug 2026) refused the 80G claim on CSR expenditure and remanded a separate rental addition for verification. It runs against the later run of rulings allowing 80G on eligible CSR donations, so the point is not fully settled.",
    "source": "TaxGuru",
    "url": "https://taxguru.in/income-tax/itat-delhi-denies-section-80g-deduction-csr-remands-rental-addition-verification.html"
-  },
-  {
-   "date": "2026-08-15",
-   "type": "Enforcement",
-   "status": "Order",
-   "title": "ITAT Mumbai deletes ₹66.5 lakh Section 80G disallowance on CSR donations (Standard Chartered Capital, AY 2020-21)",
-   "summary": "The Tribunal held that the CSR bar in Explanation 2 to Section 37(1) applies only to business expenditure and has no counterpart in Section 80G, so 50% of ₹1.33 crore given to 80G-approved bodies was allowed; interest issues were sent back to the AO.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/income-tax/itat-mumbai-section-80g-deduction-csr-donations-remands-interest-issues.html"
   }
  ]
 }

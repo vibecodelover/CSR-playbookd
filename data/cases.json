@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "ROC adjudication orders, parliamentary data and news on CSR non-compliance. Updated daily.",
  "stats": [
   {
@@ -576,6 +576,15 @@
    "result": "ROC (27 Jul 2023) levied ₹37.23 lakh on the company and ₹1.86 lakh on the managing director; on appeal the Regional Director cut this to ₹5 lakh and ₹30,000 (13 Dec 2023).",
    "url": "https://taxguru.in/company-law/csr-fund-transfer-defaut-mca-reduces-penalty-rs-39-09-lakh-5-30-lakh.html",
    "src": "TaxGuru"
+  },
+  {
+   "date": "2023-10",
+   "who": "Saankhya Labs Pvt Ltd — ROC Karnataka",
+   "type": "Unspent not transferred",
+   "what": "Unspent CSR for FY 2020-21 and FY 2021-22 was not dealt with as Section 135(5)/(6) require, i.e. not moved to the Unspent CSR Account or a Schedule VII fund in time.",
+   "result": "Section 135(7) penalties of about ₹62.5 lakh on the company (₹31.3 lakh and ₹31.2 lakh for the two years) plus about ₹4.7 lakh on two officers; appeal lies to the Regional Director.",
+   "url": "https://indiacsr.in/csr-violation-mca-saankhya-labs-private-limited/",
+   "src": "India CSR"
   },
   {
    "date": "2023-09-27",

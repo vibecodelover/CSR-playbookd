@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2026-12-30",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Hindustan Zinc reports ₹278 crore CSR spend in FY26, reaching 26 lakh people in 4,149 villages",
+   "summary": "The miner's FY2025-26 CSR covered women's self-help groups (Sakhi, 25,000+ women), support for 13,000+ students in government schools (Shiksha Sambal) and Zinc Kaushal skilling, which has trained 10,000+ young people in Rajasthan and Uttarakhand with an 83% placement rate.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/hindustan-zinc-csr-spending-community-development/"
+  },
+  {
+   "date": "2026-12-30",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "Deloitte Japan teams up with Credibl on sustainability reporting and data",
+   "summary": "Deloitte's Japanese audit and assurance arm will combine AI-based sustainability data software from US firm Credibl with the Workiva reporting platform it offers with Workiva Japan, with a full rollout planned for January 2027 as Japan's sustainability disclosure rules approach.",
+   "source": "ESG Today",
+   "url": "https://www.esgtoday.com/deloitte-credibl-partner-on-sustainability-reporting-and-data-solution-in-japan/"
+  },
+  {
+   "date": "2026-12-29",
+   "tag": "ESG",
+   "region": "India",
+   "title": "India's weather monitoring network expands as climate risks grow",
+   "summary": "The Earth Sciences ministry's year-end review says rain gauges rose to 10,100 and Doppler radars to 54, a new Kerala advisory forecasts swell-driven coastal flooding at village level up to three days ahead, and cyclone track errors have fallen by roughly a third. Useful context for CSR disaster-resilience projects.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/india-weather-monitoring-climate-risk-preparedness-2026/"
+  },
   {
    "date": "2026-12-29",
    "tag": "ESG",
@@ -55,6 +82,33 @@
    "summary": "CalRecycle approved parts of the Circular Action Alliance plan to take effect in 2027, but gave the producer group until January 2028 to add clearer, measurable actions and timelines. The law targets a 25% cut in single-use plastic packaging and 65% recycling by 2032.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/california-conditionally-approves-producer-responsibility-plan-for-packaging-waste/"
+  },
+  {
+   "date": "2026-12-28",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Reliance Foundation selects 5,100 scholars for 2026–27 from over 2.3 lakh applicants",
+   "summary": "The cohort includes 5,000 undergraduates (up to ₹2 lakh each over the course) and 100 postgraduates (up to ₹6 lakh), drawn from all 36 states and UTs, with 199 students with disabilities among them.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/reliance-foundation-scholarships-5100-students-2026-27-results/"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "CSR",
+   "region": "India",
+   "title": "Explainer: what MCA's draft changes to the CSR Rules and Schedule VII would do",
+   "summary": "MCA's November 2026 drafts would revise what counts as CSR spending, tighten implementing-agency obligations and registration cancellation, and make impact assessment voluntary. Comments closed on 11 December; the changes are not yet notified.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/mca-proposes-changes-to-indias-csr-rules-and-schedule-vii/"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "ESG",
+   "region": "India",
+   "title": "Grasim's S&P Global CSA score climbs to 78 from 71",
+   "summary": "Grasim cut Scope 1+2 emissions intensity by about 13% to 1.66 tCO2e per tonne, though absolute emissions edged up to roughly 6.36 million tonnes. It also reported ₹73.35 crore of CSR spending in FY2025-26.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/grasim-industries-sp-global-csa-sustainability-score-78-2026/"
   },
   {
    "date": "2026-12-27",
@@ -667,60 +721,6 @@
    "summary": "A twelve-day camp in Dhamra, Odisha, checked the eyesight of 1,066 truck drivers and provided vision correction, linking driver eye health to road safety.",
    "source": "India CSR",
    "url": "https://indiacsr.in/adani-foundation-dhamra-port-truck-driver-eye-camp/"
-  },
-  {
-   "date": "2026-12-17",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Australia launches A$1.05 billion programme to back sustainable aviation fuel and renewable diesel",
-   "summary": "ARENA's new Cleaner Fuel Program will pay producers of low carbon liquid fuels per unit of output for up to 10 years, aiming to get projects to final investment decision and cut emissions in hard-to-electrify sectors such as aviation and mining.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries/"
-  },
-  {
-   "date": "2026-12-16",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "KPMG survey: 83% of large companies report on sustainability, 76% of top 250 disclose Scope 3",
-   "summary": "KPMG's biennial survey of more than 5,500 large companies found sustainability reporting up four points to 83%. Among the world's 250 biggest reporters, 76% disclose Scope 3 (Europe 86%), while only 70% of top US companies do.",
-   "source": "ESG Dive",
-   "url": "https://www.esgdive.com/news/scope-3-reporting-hits-76-percent-globally-but-us-progress-lags-kpmg/886065/"
-  },
-  {
-   "date": "2026-12-16",
-   "tag": "ESG",
-   "region": "India",
-   "title": "India–EU trade pact brings €500 million for industrial decarbonisation and CBAM safeguards",
-   "summary": "Alongside the free trade agreement, the EU commits €500 million over two years to cut emissions in Indian industry and supply chains, and a CBAM annexe extends to India any concession the EU grants another country; ratification is expected within three to four months.",
-   "source": "Reuters via Khaleej Times",
-   "url": "https://www.khaleejtimes.com/world/india-secures-eu-carbon-rule-safeguards-funding-alongside-landmark-trade-pact"
-  },
-  {
-   "date": "2026-12-16",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "Conference Board survey: 78% of US workers prefer employers that prioritise inclusion",
-   "summary": "The poll of more than 1,300 workers found 80% consider inclusion and diversity efforts effective, though 74% could name at least one reason they fall short. Some 22% cited outside or political controversy.",
-   "source": "ESG Dive",
-   "url": "https://www.esgdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886034/"
-  },
-  {
-   "date": "2026-12-16",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Hero FinCorp's DhanCharcha financial literacy drive reached 16.65 lakh people in FY26",
-   "summary": "Run by the Raman Kant Munjal Foundation across 682 villages in eight states, the programme helped about 3 lakh people sign up for government financial schemes and worked with 500+ women ambassadors and 556 schools.",
-   "source": "The CSR Universe",
-   "url": "https://thecsruniverse.com/articles/hero-fincorp-s-dhancharcha-reaches-16-65-lakh-people-enables-over-3-lakh-government-scheme-adoptions-in-fy26"
-  },
-  {
-   "date": "2026-12-16",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "European Commission proposes a Circular Economy Act to lift recycling and simplify waste rules",
-   "summary": "The package is expected to add 42 million tonnes of recycling a year and cut companies' compliance costs by €3.8 billion annually. A new e-waste regulation would replace the WEEE Directive to recover more critical raw materials. The EU's circular material use rate was only 11.8% in 2023.",
-   "source": "ESG Today",
-   "url": "https://www.esgtoday.com/eu-commission-launches-circular-economy-act/"
   }
  ]
 }

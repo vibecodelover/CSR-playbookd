@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "bench": [
   {
    "big": "25%",
@@ -349,7 +349,7 @@
    "type": "Giving platform",
    "reg": "India",
    "does": "Online giving platform with NGO due-diligence profiles; used for employee giving and matching campaigns.",
-   "u": "https://givegrants.in"
+   "u": "https://give.do/givegrants/workplace-giving/"
   },
   {
    "n": "CAF India",
@@ -384,7 +384,7 @@
    "type": "Skills-based platform",
    "reg": "Global",
    "does": "Designs immersive and virtual skills-based volunteering and global pro bono programmes, including the SAP Social Sabbatical.",
-   "u": "https://pyxeraglobal.org/?p=47445"
+   "u": "https://www.pyxeraglobal.org/sap-social-sabbatical-2/"
   },
   {
    "n": "Taproot Foundation",
@@ -405,7 +405,7 @@
    "type": "Network & research",
    "reg": "Global",
    "does": "The global network of companies running workforce volunteering; members in 70+ countries; led civil-society planning for IVY 2026.",
-   "u": "https://www.iave.org/?p=3522"
+   "u": "https://www.iave.org/iavewp/wp-content/uploads/2026/03/GCVC-Brochure-MARCH-2026.pdf"
   },
   {
    "n": "Points of Light",
@@ -540,6 +540,86 @@
   }
  ],
  "cases": [
+  {
+   "co": "Aditya Birla Fashion & Retail — Project Gyanarjan",
+   "reg": "India",
+   "model": "Long-running employee volunteering programme supporting girl students with exam preparation, run through store and office teams across cities",
+   "sdg": 4,
+   "stats": [
+    [
+     "5,431",
+     "employee volunteers across 55+ cities gave 24,873 hours in FY 2025-26"
+    ],
+    [
+     "3 lakh+",
+     "volunteering hours since 2016"
+    ],
+    [
+     "13,764",
+     "girl students supported since inception"
+    ]
+   ],
+   "why": "One focused cause that fits a retail workforce spread across many cities lets volunteers join locally and compounds impact year after year.",
+   "src": [
+    [
+     "Aditya Birla Group — International Volunteer Day stories",
+     "https://www.adityabirla.com/media/stories/volunteers-across-borders-celebrating-global-employee-impact-on-international-volunteer-day/"
+    ]
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "co": "Thomson Reuters — Global Volunteer Day",
+   "reg": "Global (incl. India)",
+   "model": "One coordinated company-wide day of service each year (fifth edition in 2026), with local offices choosing hands-on projects with nonprofits",
+   "sdg": 2,
+   "stats": [
+    [
+     "1,300+",
+     "employees in 16 countries volunteered with 80+ nonprofits in 2026"
+    ],
+    [
+     "24,500+",
+     "hunger-free meals prepared by teams in India"
+    ],
+    [
+     "68",
+     "blood donations and 300+ school bags for rural students in India"
+    ]
+   ],
+   "why": "A single shared date creates company-wide momentum, while local choice of projects keeps each office's activity relevant to its community.",
+   "src": [
+    [
+     "Thomson Reuters — Global Volunteer Day 2026",
+     "https://www.thomsonreuters.com/en-us/posts/our-purpose/stronger-together-the-impact-of-global-volunteer-day-2026/"
+    ]
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "co": "Goodera — Namma Bengaluru Day of Service (multi-company)",
+   "reg": "India",
+   "model": "Platform-run joint day of service on 3 Dec 2026 around International Volunteer Day, pooling several companies' employees with local NGOs",
+   "sdg": 11,
+   "stats": [
+    [
+     "500+",
+     "corporate volunteers in one day in Bengaluru"
+    ],
+    [
+     "4 + 4",
+     "companies (Amazon, Arrow, Mimecast, Wells Fargo) working with four NGO partners"
+    ]
+   ],
+   "why": "Pooling companies through one intermediary lets smaller teams join a city-scale event without each having to source and vet NGO partners.",
+   "src": [
+    [
+     "Outlook Business — Namma Bengaluru Day of Service",
+     "https://www.outlookbusiness.com/spotlight/news-wire/goodera-brings-bengalurus-corporate-community-together-for-namma-bengaluru-day-of-service"
+    ]
+   ],
+   "added": "2027-01-01"
+  },
   {
    "co": "Oracle India — Oracle Volunteers",
    "reg": "India",
@@ -837,12 +917,16 @@
    "sdg": 11,
    "stats": [
     [
-     "5.1 lakh",
-     "person-hours by 71,283 volunteers in FY25"
+     "4.77 lakh",
+     "person-hours by 74,704 unique volunteers group-wide in FY26 (3.50 lakh via Esops, 1.27 lakh via MySeva)"
     ],
     [
-     "37,357",
-     "volunteers on Mahindra Volunteering Day, 5 Dec 2024"
+     "34,401",
+     "volunteers gave 74,878 person-hours on Mahindra Volunteering Day, 5 Dec 2025"
+    ],
+    [
+     "5.1 lakh",
+     "person-hours by 71,283 volunteers in FY25"
     ],
     [
      "53.9 lakh+",
@@ -851,6 +935,10 @@
    ],
    "why": "A named platform with a 20-year history, an annual day tied to International Volunteer Day, and credit for volunteering employees do on their own.",
    "src": [
+    [
+     "M&M Integrated Annual Report FY26",
+     "https://www.mahindra.com/annual-report-FY2026/94/"
+    ],
     [
      "M&M Annual Report FY25",
      "https://www.mahindra.com/annual-report-FY2025/84/"
@@ -971,6 +1059,10 @@
     [
      "10 M+",
      "all-time volunteer hours (2025)"
+    ],
+    [
+     "1,700+",
+     "India volunteers across 6 hubs gave 3,000+ hours in the Peace & Joy 2025 drive"
     ]
    ],
    "why": "Generous, simple policy; employee-led impact councils run local programmes; milestone-linked grants.",
@@ -982,6 +1074,10 @@
     [
      "Salesforce news",
      "https://www.salesforce.com/news/?p=91579"
+    ],
+    [
+     "Salesforce India — Peace & Joy 2025",
+     "https://www.salesforce.com/in/news/stories/peace-joy-2025-purpose-in-action-impact-at-scale/"
     ]
    ]
   },
@@ -1054,7 +1150,7 @@
   [
    "Project costs can count",
    "Costs of the community project itself (materials, kits, NGO costs) can be CSR if the activity fits Schedule VII and runs through an eligible channel.",
-   "https://www.mca.gov.in",
+   "https://ca2013.com/schedule/schedule7-3/",
    "Schedule VII & Rule 4"
   ],
   [
@@ -1155,7 +1251,7 @@
   ],
   [
    "GivingTuesday",
-   "1 December 2026"
+   "30 November 2027"
   ],
   [
    "International Volunteer Day",

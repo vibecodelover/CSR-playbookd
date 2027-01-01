@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Regulatory changes, enforcement orders and pending bills. Pending bills are NOT law until passed and notified.",
  "items": [
+  {
+   "date": "2026-12-31",
+   "type": "Rule",
+   "status": "Draft",
+   "title": "Draft CSR Rules and new Schedule VII still not notified: explainer sets out six changes NGOs should prepare for",
+   "summary": "MCA's draft amendments (public notice of 11 Nov 2026; comments closed 11 Dec) remain unnotified at year-end. A new explainer lists what would change for implementing agencies: a replacement Schedule VII adding areas such as mental health, climate action and e-waste; no CSR credit for one-off events, corpus gifts or a company's own products; revised Rule 4 eligibility tied to the Income-tax Act, 2025; voluntary surrender or cancellation of CSR-1 registration; 30-day reporting of CSR-1 changes; and impact assessment becoming voluntary. None of this applies until it is published in the Gazette.",
+   "source": "TaxGuru",
+   "url": "https://taxguru.in/company-law/mca-draft-csr-amendments-2026-six-key-changes-ngos-must-know.html"
+  },
   {
    "date": "2026-12-30",
    "type": "Bill",
@@ -532,15 +541,6 @@
    "summary": "PMLA case: trusts allegedly took CSR from ~40 PSUs and banks and recycled funds via shell entities.",
    "source": "Enforcement Directorate",
    "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/63cd2884-4d87-4619-b05a-cd1f3183ad08_PR_CSR%20case_3.pdf"
-  },
-  {
-   "date": "2026-09-21",
-   "type": "Global",
-   "status": "In force",
-   "title": "EU revised ESRS and voluntary standard for non-CSRD companies published in the Official Journal",
-   "summary": "Delegated Regulations (EU) 2026/1563 (simplified ESRS, in force 10 Nov 2026, mandatory for financial years from 1 Jan 2027) and 2026/1560 (voluntary standard for out-of-scope companies) complete Omnibus I. Relevant to Indian groups with EU subsidiaries or EU customers asking for ESG data.",
-   "source": "Linklaters",
-   "url": "https://sustainablefutures.linklaters.com/post/102o1ou/eu-csrd-revised-esrs-and-voluntary-reporting-standard-are-published-in-the-offic"
   }
  ]
 }

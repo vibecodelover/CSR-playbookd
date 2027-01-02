@@ -1,7 +1,34 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "Curated daily. Headlines are paraphrased; open the source for the full story.",
  "items": [
+  {
+   "date": "2027-01-01",
+   "tag": "ESG",
+   "region": "India",
+   "title": "India puts 255 iron and steel units under carbon market emission targets",
+   "summary": "The Environment Ministry has notified greenhouse gas emission intensity targets for 255 iron and steel entities under the Carbon Credit Trading Scheme, taking the number of covered industrial entities to 745. Units that miss their targets must buy or surrender certificates for the shortfall, while those that beat them can earn tradable credits.",
+   "source": "Oneindia",
+   "url": "https://www.oneindia.com/business/india-brings-255-steel-companies-under-carbon-market-rules-sets-emission-reduction-targets-8305985.html"
+  },
+  {
+   "date": "2026-12-31",
+   "tag": "CSR",
+   "region": "India",
+   "title": "M3M Foundation says its programmes have reached five million people since 2019",
+   "summary": "In a year-end review, M3M Foundation reports work across 1,349 villages in 21 states and 4 Union Territories, including 2,474 scholarships and skilling or enterprise support for 15,000 young people. It also cites 439 medals for its Lakshya sports scholars, 26 million cooked meals and 6.5 lakh trees planted, and targets 5.5 million lives by end-2027.",
+   "source": "India CSR",
+   "url": "https://indiacsr.in/seven-years-five-million-lives-m3m-foundation-closes-landmark-2026/"
+  },
+  {
+   "date": "2026-12-31",
+   "tag": "ESG",
+   "region": "Global",
+   "title": "EU carbon border levy extends to Iceland and Norway from 1 January 2027",
+   "summary": "Following an EEA Joint Committee decision that took effect in November 2026, the EU's Carbon Border Adjustment Mechanism now also applies in Iceland and Norway. The explainer notes Indian exporters of covered goods such as steel and aluminium should check whether their EEA shipments and importers now fall under CBAM reporting and costs.",
+   "source": "ABC Live",
+   "url": "https://abclive.in/2026/12/31/cbam-expands-to-eea-what-indian-exporters-should-understand-karan-dinesh-singh-rawat"
+  },
   {
    "date": "2026-12-31",
    "tag": "ESG",
@@ -694,33 +721,6 @@
    "summary": "Frontier buyers including Stripe, Shopify, H&M Group and Anthropic will pay Canada's Arca $84 million to remove about 170,771 tonnes of CO2 between 2031 and 2039, with Google adding a prepurchase. It is the first offtake under Frontier's $915 million Growth AMC.",
    "source": "ESG Today",
    "url": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/"
-  },
-  {
-   "date": "2026-12-18",
-   "tag": "CSR",
-   "region": "India",
-   "title": "VisionSpring Foundation passes 7.5 lakh eye screenings for weavers and artisans",
-   "summary": "A report from eight years of work across 18 states and UTs found 78% of weavers screened needed glasses, and 89% of those fitted were wearing spectacles for the first time. A Clear Vision Certification for craft enterprises was also launched.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/visionspring-foundation-weavers-artisans-vision-care/"
-  },
-  {
-   "date": "2026-12-18",
-   "tag": "CSR",
-   "region": "India",
-   "title": "Iron Lady Foundation to build five Anganwadi centres in Rajasthan's Sirohi district",
-   "summary": "Under an MoU with the Rajasthan government signed on 17 December, the foundation will fund five prefabricated Anganwadi centres at an estimated Rs 1.40 crore, one in Sirohi town and four in village panchayats.",
-   "source": "India CSR",
-   "url": "https://indiacsr.in/iron-lady-foundation-anganwadi-centres-sirohi-rajasthan/"
-  },
-  {
-   "date": "2026-12-17",
-   "tag": "ESG",
-   "region": "Global",
-   "title": "S&P tracker: 35 jurisdictions have now adopted ISSB standards",
-   "summary": "S&P Global's year-end review counts 35 jurisdictions that have adopted the ISSB's sustainability disclosure standards as of early December, with 13 more planning to. It also notes the ISSB's nature proposal at COP17 took the form of a practice statement and that Brazil moved to a comply-or-explain approach.",
-   "source": "S&P Global",
-   "url": "https://www.spglobal.com/sustainable1/en/insights/research-reports/issb-q4-2026"
   }
  ]
 }
